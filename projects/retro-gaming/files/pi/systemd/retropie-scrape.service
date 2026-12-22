@@ -1,0 +1,9 @@
+[Unit]
+Description=Scrape RetroPie game metadata and artwork
+After=network-online.target retropie-sync.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/home/pi/bin/retropie-scrape.sh
+TimeoutStartSec=3600

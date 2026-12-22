@@ -1,0 +1,30 @@
+parameter,saved_expression,value_mm,what_it_sets
+lb_total_depth,40 mm,40,Overall depth (Toyota v12 uses 30 mm)
+lb_wall_thickness,layer height x 4 x 2,1.6,Wall thickness
+lb_base_black_height,lb_wall_thickness,1.6,Black back panel
+lb_base_reflective_height,lb_wall_thickness / 2,0.8,Reflective layer inside the back
+lb_base_frame_base_height,dc_socket_nut_od + lb_base_reflective_height,16.7,Lower part of the frame that holds the socket
+lb_base_frame_accent_strip_height,remaining depth,18.9,Lit band around the side (8.9 mm on the 30 mm Toyota box)
+lb_base_frame_top_height,2 mm,2,Top rim of the frame
+lb_faceplate_thickness,lb_wall_thickness / 2,0.8,Faceplate
+lb_faceplate_border_width,10 mm,10,Border around the artwork
+lb_clearance,0.2 mm,0.2,Clearance added to mating parts and sockets
+dc_socket_hole_od,10.8 mm + lb_clearance,11.0,Hole for the DC socket
+dc_socket_nut_od,15.7 mm + lb_clearance,15.9,Room for the socket nut
+dc_socket_depth,25.1 mm,25.1,Depth behind the socket
+momentary_switch_hole_od,12 mm,12,Hole for the push button
+momentary_switch_nut_od,14 mm,14,Room for the button nut
+pcb_width,58.42 mm,58.42,Controller board width
+pcb_length,57.00 mm,57,Controller board length
+pcb_mount_hole_od,3.5 mm,3.5,Board mounting holes
+pcb_mount_hole_inset,2.54 mm x 1.5,3.81,Hole centre to board edge
+pcb_m3_insert_hole_od,4.35 mm,4.35,Hole for an M3 heat-set insert
+pcb_m3_insert_hole_height,5 mm,5,Insert hole depth
+pcb_m3_insert_wall_thickness,lb_wall_thickness,1.6,Wall around each insert
+keyhole_od,9 mm,9,Wall-hanging keyhole
+heyhole_slot_width,5 mm,5,Keyhole slot width (spelled this way in the file)
+keyhole_slotlength,18 mm,18,Keyhole slot length
+printer_layer_height,0.2 mm,0.2,Layer height the walls are based on
+printer_num_top_bottom_layers,4,,Solid layers the walls are based on (a count)
+printer_buildplate_width,255 mm,255,Largest box width
+printer_buildplate_length,225 mm,225,Largest box length

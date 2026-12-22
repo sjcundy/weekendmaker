@@ -1,0 +1,6 @@
+[Unit]
+Description=Ensure EmulationStation is running
+
+[Service]
+Type=oneshot
+ExecStart=/home/pi/bin/retropie-es-ensure.sh

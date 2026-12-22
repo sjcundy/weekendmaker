@@ -1,0 +1,10 @@
+On this game,Wire,Trace or connection,Drawing reference
+D1+,Red,Single-cell positive to PCB+,510
+D1−,White,"Single-cell negative to SW_2_AB, the bridged pair of switch tabs",The single-cell return
+D2+,Yellow,Four-cell positive to SW_3_B,The 3 V branch and switched connection to D1−
+D2−,Black on the PCB branch,Four-cell return to PCB−,512
+Tone contact,Two blue wires,Contact pair across PCB_1 and PCB_2,262
+Speaker,Yellow and white,"Yellow to PCB_3, white to PCB_4",506
+Motor gear contact,Green and black,"Green to PCB_5A, black to the motor’s black-wire tie point",384
+Lamp,Two white wires,Workbook maps the lamp leads to PCB_5B and PCB_6,505
+Motor and tie point,Red and black,The teardown photo shows the red motor lead and the board’s black return attached to the same brass contact. The motor’s black lead ties to SW_3_A and the gear-contact return. Confirm both on your game before rewiring.,184

@@ -1,0 +1,20 @@
+Name,Unit,Expression,Value,Comments,Favorite
+main_thickness,mm,2.0 mm,2.00,Main bracket thickness,false
+mount_hole_dia,mm,6.5 mm,6.50,Mounting hole diameter,false
+fork_slot_width,mm,6.8 mm,6.80,Fork slot width,false
+overall_length,mm,250 mm,250.00,Overall length,false
+hole_center_to_fork_center,mm,overall_length - ( eyelet_outside_dia / 2 ),241.00,Hole to fork center distance,false
+max_body_width,mm,20 mm + main_thickness * 2,24.00,Max body width,false
+eyelet_end_width,mm,23.0 mm,23.00,Eyelet end width,false
+eyelet_outside_dia,mm,18.0 mm,18.00,Eyelet outer diameter,false
+eyelet_end_rise,mm,30 mm,30.00,Eyelet rise,false
+eyelet_bend_angle,deg,55 deg,55.0,Eyelet bend angle,false
+outside_bend_radius,mm,main_thickness * 2,4.00,,false
+inside_bend_radius,mm,main_thickness * 1,2.00,,false
+eyelet_width,mm,18 mm,18.00,,false
+fork_slot_depth,mm,25 mm,25.00,,false
+side_flange,mm,6 mm,6.00,,false
+battery_length,mm,198 mm,198.00,,false
+battery_tab_width,mm,25 mm,25.00,,false
+rivet_diameter,mm,3.4 mm,3.40,,false
+rivet_spacing,mm,10 mm,10.00,,false

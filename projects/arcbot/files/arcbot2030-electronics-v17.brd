@@ -1,0 +1,1284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="9.7.0">
+<drawing>
+<settings>
+<setting alwaysvectorfont="no"/>
+<setting verticaltext="up"/>
+</settings>
+<grid distance="50" unitdist="mil" unit="mm" style="lines" multiple="1" display="yes" altdistance="5" altunitdist="mil" altunit="mm"/>
+<layers>
+<layer number="1" name="Top" blackcolor="0xccc90d0c" whitecolor="0xccc90d0c" coloredcolor="0xccc90d0c" blackhighlight="0xccc90000" whitehighlight="0xccc90000" coloredhighlight="0xccc90000" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="16" name="Bottom" blackcolor="0xcc0696d7" whitecolor="0xcc0696d7" coloredcolor="0xcc0696d7" blackhighlight="0xcc0097d7" whitehighlight="0xcc0097d7" coloredhighlight="0xcc0097d7" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="17" name="Pads" blackcolor="0xcc3ddc97" whitecolor="0xcc0dab76" coloredcolor="0xcc0dab76" blackhighlight="0xcc00dc79" whitehighlight="0xcc00ab6f" coloredhighlight="0xcc00ab6f" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="18" name="Vias" blackcolor="0xcc3ddc97" whitecolor="0xcc0dab76" coloredcolor="0xcc0dab76" blackhighlight="0xcc00dc79" whitehighlight="0xcc00ab6f" coloredhighlight="0xcc00ab6f" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="19" name="Unrouted" blackcolor="0xccc8c832" whitecolor="0xbbc8c832" coloredcolor="0xbbc8c832" blackhighlight="0xccc8c800" whitehighlight="0xbbc8c800" coloredhighlight="0xbbc8c800" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="20" name="BoardOutline" blackcolor="0xcceec643" whitecolor="0xcceec643" coloredcolor="0xcceec643" blackhighlight="0xcceeb300" whitehighlight="0xcceeb300" coloredhighlight="0xcceeb300" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="21" name="SilkscreenTop" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="22" name="SilkscreenBottom" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="23" name="OriginsTop" blackcolor="0xccafd134" whitecolor="0xccafd134" coloredcolor="0xccafd134" blackhighlight="0xcca7d100" whitehighlight="0xcca7d100" coloredhighlight="0xcca7d100" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="24" name="OriginsBottom" blackcolor="0xccafd134" whitecolor="0xccafd134" coloredcolor="0xccafd134" blackhighlight="0xcca7d100" whitehighlight="0xcca7d100" coloredhighlight="0xcca7d100" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="25" name="NamesTop" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="26" name="NamesBottom" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="27" name="ValuesTop" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="no" active="yes" locked="no"/>
+<layer number="28" name="ValuesBottom" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="29" name="SolderMaskTop" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="3" visible="no" active="yes" locked="no"/>
+<layer number="30" name="SolderMaskBottom" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="6" visible="no" active="yes" locked="no"/>
+<layer number="31" name="StencilTop" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="4" visible="no" active="yes" locked="no"/>
+<layer number="32" name="StencilBottom" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="5" visible="no" active="yes" locked="no"/>
+<layer number="33" name="FinishTop" blackcolor="0xccc8c832" whitecolor="0xbbc8c832" coloredcolor="0xbbc8c832" blackhighlight="0xccc8c800" whitehighlight="0xbbc8c800" coloredhighlight="0xbbc8c800" fill="3" visible="no" active="yes" locked="no"/>
+<layer number="34" name="FinishBottom" blackcolor="0xccc8c832" whitecolor="0xbbc8c832" coloredcolor="0xbbc8c832" blackhighlight="0xccc8c800" whitehighlight="0xbbc8c800" coloredhighlight="0xbbc8c800" fill="6" visible="no" active="yes" locked="no"/>
+<layer number="35" name="GlueTop" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="4" visible="no" active="yes" locked="no"/>
+<layer number="36" name="GlueBottom" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="5" visible="no" active="yes" locked="no"/>
+<layer number="37" name="TestTop" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="no" active="yes" locked="no"/>
+<layer number="38" name="TestBottom" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="no" active="yes" locked="no"/>
+<layer number="39" name="ComponentExcludeTop" blackcolor="0xccc90d0c" whitecolor="0xccc90d0c" coloredcolor="0xccc90d0c" blackhighlight="0xccc90000" whitehighlight="0xccc90000" coloredhighlight="0xccc90000" fill="11" visible="yes" active="yes" locked="no"/>
+<layer number="40" name="ComponentExcludeBottom" blackcolor="0xcc0696d7" whitecolor="0xcc0696d7" coloredcolor="0xcc0696d7" blackhighlight="0xcc0097d7" whitehighlight="0xcc0097d7" coloredhighlight="0xcc0097d7" fill="11" visible="yes" active="yes" locked="no"/>
+<layer number="41" name="RestrictTop" blackcolor="0xccc90d0c" whitecolor="0xccc90d0c" coloredcolor="0xccc90d0c" blackhighlight="0xccc90000" whitehighlight="0xccc90000" coloredhighlight="0xccc90000" fill="10" visible="yes" active="yes" locked="no"/>
+<layer number="42" name="RestrictBottom" blackcolor="0xcc0696d7" whitecolor="0xcc0696d7" coloredcolor="0xcc0696d7" blackhighlight="0xcc0097d7" whitehighlight="0xcc0097d7" coloredhighlight="0xcc0097d7" fill="10" visible="yes" active="yes" locked="no"/>
+<layer number="43" name="RestrictVias" blackcolor="0xcc3ddc97" whitecolor="0xcc0dab76" coloredcolor="0xcc0dab76" blackhighlight="0xcc00dc79" whitehighlight="0xcc00ab6f" coloredhighlight="0xcc00ab6f" fill="10" visible="yes" active="yes" locked="no"/>
+<layer number="44" name="Drills" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="no" active="yes" locked="no"/>
+<layer number="45" name="Holes" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="46" name="Milling" blackcolor="0xcc32c8c8" whitecolor="0xb432c8c8" coloredcolor="0xb432c8c8" blackhighlight="0xcc00c8c8" whitehighlight="0xb400c8c8" coloredhighlight="0xb400c8c8" fill="1" visible="no" active="yes" locked="no"/>
+<layer number="47" name="Measures" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="no" active="yes" locked="no"/>
+<layer number="48" name="Document" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="49" name="Reference" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="51" name="DocumentTop" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="52" name="DocumentBottom" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="yes" active="yes" locked="no"/>
+<layer number="88" name="SimResults" blackcolor="0xb40000ff" whitecolor="0xcc8252c2" coloredcolor="0xcc8252c2" blackhighlight="0xb40000ff" whitehighlight="0xcc5100c2" coloredhighlight="0xcc5100c2" fill="1" visible="no" active="no" locked="no"/>
+<layer number="89" name="SimProbes" blackcolor="0xb40000ff" whitecolor="0xcc8252c2" coloredcolor="0xcc8252c2" blackhighlight="0xb40000ff" whitehighlight="0xcc5100c2" coloredhighlight="0xcc5100c2" fill="1" visible="no" active="no" locked="no"/>
+<layer number="90" name="Modules" blackcolor="0xccffba08" whitecolor="0xccffba08" coloredcolor="0xccffba08" blackhighlight="0xccffb700" whitehighlight="0xccffb700" coloredhighlight="0xccffb700" fill="1" visible="no" active="no" locked="no"/>
+<layer number="91" name="Nets" blackcolor="0xcc3ddc97" whitecolor="0xcc0dab76" coloredcolor="0xcc0dab76" blackhighlight="0xcc00dc79" whitehighlight="0xcc00ab6f" coloredhighlight="0xcc00ab6f" fill="1" visible="no" active="no" locked="no"/>
+<layer number="92" name="Busses" blackcolor="0xcc0696d7" whitecolor="0xcc0696d7" coloredcolor="0xcc0696d7" blackhighlight="0xcc0097d7" whitehighlight="0xcc0097d7" coloredhighlight="0xcc0097d7" fill="1" visible="no" active="no" locked="no"/>
+<layer number="93" name="Pins" blackcolor="0xcc3ddc97" whitecolor="0xcc0dab76" coloredcolor="0xcc0dab76" blackhighlight="0xcc00dc79" whitehighlight="0xcc00ab6f" coloredhighlight="0xcc00ab6f" fill="1" visible="no" active="no" locked="no"/>
+<layer number="94" name="Symbols" blackcolor="0xccc90d0c" whitecolor="0xccc90d0c" coloredcolor="0xccc90d0c" blackhighlight="0xccc90000" whitehighlight="0xccc90000" coloredhighlight="0xccc90000" fill="1" visible="no" active="no" locked="no"/>
+<layer number="95" name="Names" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="no" active="no" locked="no"/>
+<layer number="96" name="Values" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="no" active="no" locked="no"/>
+<layer number="97" name="Info" blackcolor="0xccc8c8c8" whitecolor="0xbb808080" coloredcolor="0xbb808080" blackhighlight="0xccc8c8c8" whitehighlight="0xbb808080" coloredhighlight="0xbb808080" fill="1" visible="no" active="no" locked="no"/>
+<layer number="98" name="Guide" blackcolor="0xccc8c832" whitecolor="0xbbc8c832" coloredcolor="0xbbc8c832" blackhighlight="0xccc8c800" whitehighlight="0xbbc8c800" coloredhighlight="0xbbc8c800" fill="1" visible="no" active="no" locked="no"/>
+</layers>
+<board>
+<plain>
+<wire x1="10.16" y1="0" x2="68.631" y2="0.127" width="0" layer="20"/>
+<wire x1="68.631" y1="0.127" x2="68.631" y2="61.077" width="0" layer="20"/>
+<wire x1="68.631" y1="61.077" x2="10.16" y2="60.95" width="0" layer="20"/>
+<wire x1="10.16" y1="60.95" x2="10.16" y2="0" width="0" layer="20"/>
+<hole x="12.7" y="58.42" drill="2.25"/>
+<hole x="12.7" y="2.54" drill="2.25"/>
+<hole x="66.04" y="58.42" drill="2.25"/>
+<hole x="66.04" y="2.54" drill="2.25"/>
+<text x="21.59" y="6.35" size="1.778" layer="25" rot="R90" align="center">+</text>
+<text x="21.59" y="13.97" size="1.778" layer="25" rot="R90" align="center">+</text>
+<text x="21.59" y="21.59" size="1.778" layer="25" rot="R90" align="center">+</text>
+<text x="21.59" y="29.21" size="1.778" layer="25" rot="R90" align="center">+</text>
+<text x="21.59" y="36.83" size="1.778" layer="25" rot="R90" align="center">+</text>
+<text x="21.59" y="44.45" size="1.778" layer="25" rot="R90" align="center">+</text>
+<text x="21.59" y="52.07" size="1.778" layer="25" rot="R90" align="center">+</text>
+<text x="55.88" y="54.61" size="1.778" layer="25" rot="R90" align="center">+</text>
+<text x="55.88" y="39.37" size="1.778" layer="25" rot="R90" align="center">+</text>
+<text x="55.88" y="3.81" size="1.778" layer="25" rot="R90" align="center">+</text>
+<text x="20.32" y="8.89" size="1.778" layer="25" rot="R90" align="center">_</text>
+<text x="20.32" y="16.51" size="1.778" layer="25" rot="R90" align="center">_</text>
+<text x="20.32" y="24.13" size="1.778" layer="25" rot="R90" align="center">_</text>
+<text x="20.32" y="31.75" size="1.778" layer="25" rot="R90" align="center">_</text>
+<text x="20.32" y="39.37" size="1.778" layer="25" rot="R90" align="center">_</text>
+<text x="20.32" y="46.99" size="1.778" layer="25" rot="R90" align="center">_</text>
+<text x="20.32" y="54.61" size="1.778" layer="25" rot="R270" align="center">_</text>
+<text x="54.61" y="52.07" size="1.778" layer="25" rot="R90" align="center">_</text>
+<text x="54.61" y="29.21" size="1.778" layer="25" rot="R90" align="center">_</text>
+<text x="54.61" y="21.59" size="1.778" layer="25" rot="R90" align="center">_</text>
+<text x="54.61" y="13.97" size="1.778" layer="25" rot="R90" align="center">_</text>
+<text x="54.61" y="8.89" size="1.778" layer="25" rot="R90" align="center">_</text>
+<text x="54.61" y="36.83" size="1.778" layer="25" rot="R90" align="center">_</text>
+<text x="55.88" y="6.35" size="0.8128" layer="25" rot="R90" align="center">DATA</text>
+<text x="55.88" y="16.51" size="1.778" layer="25" rot="R90" align="center">+</text>
+<text x="55.88" y="24.13" size="1.778" layer="25" rot="R90" align="center">+</text>
+<text x="55.88" y="31.75" size="1.778" layer="25" rot="R90" align="center">+</text>
+<text x="55.88" y="44.45" size="0.8128" layer="25" rot="R90" align="center">SDA</text>
+<text x="55.88" y="41.91" size="0.8128" layer="25" rot="R90" align="center">SCL</text>
+<text x="29.21" y="54.61" size="1.27" layer="25" align="center">220</text>
+<text x="29.21" y="46.99" size="1.27" layer="25" align="center">220</text>
+<text x="29.21" y="39.37" size="1.27" layer="25" align="center">220</text>
+<text x="29.21" y="31.75" size="1.27" layer="25" align="center">220</text>
+<text x="29.21" y="24.13" size="1.27" layer="25" align="center">220</text>
+<text x="29.21" y="16.51" size="1.27" layer="25" align="center">220</text>
+<text x="29.21" y="8.89" size="1.27" layer="25" align="center">220</text>
+<text x="29.21" y="1.27" size="1.27" layer="25" align="center">220</text>
+<text x="46.99" y="44.45" size="1.27" layer="25" rot="R180" align="center">10K</text>
+<text x="45.72" y="21.59" size="1.27" layer="25" rot="R90" align="center">ARDUINO UNO</text>
+<text x="44.45" y="57.15" size="1.778" layer="25" align="center">WeekendMaker</text>
+<text x="45.72" y="53.34" size="1.778" layer="25" align="center">ARCBOT 2030</text>
+</plain>
+<libraries>
+<library name="Tinkercad" urn="urn:adsk.eagle:library:30890021">
+<packages>
+<package name="RESAD1016W63L850D250B" urn="urn:adsk.eagle:footprint:31513019/2" library_version="99" use_placeholder="yes">
+<description>Axial Resistor, 10.16 mm pitch, 8.50 mm body length, 2.50 mm body diameter
+ &lt;p&gt;Axial Resistor package with 10.16 mm pitch (lead spacing), 0.63 mm lead diameter, 8.50 mm body length and 2.50 mm body diameter&lt;/p&gt;</description>
+<pad name="1" x="-5.08" y="0" drill="0.83" diameter="1.43"/>
+<pad name="2" x="5.08" y="0" drill="0.83" diameter="1.43"/>
+<wire x1="-4.25" y1="-1.25" x2="-4.25" y2="1.25" width="0.12" layer="21"/>
+<wire x1="-4.25" y1="1.25" x2="4.25" y2="1.25" width="0.12" layer="21"/>
+<wire x1="4.25" y1="1.25" x2="4.25" y2="-1.25" width="0.12" layer="21"/>
+<wire x1="4.25" y1="-1.25" x2="-4.25" y2="-1.25" width="0.12" layer="21"/>
+<wire x1="-4.25" y1="0" x2="-4.111" y2="0" width="0.12" layer="21"/>
+<wire x1="4.25" y1="0" x2="4.111" y2="0" width="0.12" layer="21"/>
+<wire x1="-4.25" y1="-1.25" x2="-4.25" y2="1.25" width="0.12" layer="51"/>
+<wire x1="-4.25" y1="1.25" x2="4.25" y2="1.25" width="0.12" layer="51"/>
+<wire x1="4.25" y1="1.25" x2="4.25" y2="-1.25" width="0.12" layer="51"/>
+<wire x1="4.25" y1="-1.25" x2="-4.25" y2="-1.25" width="0.12" layer="51"/>
+<text x="0" y="1.885" size="1.27" layer="25" align="bottom-center">&gt;NAME</text>
+<text x="0" y="-1.885" size="1.27" layer="27" align="top-center">&gt;VALUE</text>
+</package>
+</packages>
+<packages3d>
+<package3d name="RESAD1016W63L850D250B" urn="urn:adsk.eagle:package:31513020/2" type="model">
+<description>Axial Resistor, 10.16 mm pitch, 8.50 mm body length, 2.50 mm body diameter
+ &lt;p&gt;Axial Resistor package with 10.16 mm pitch (lead spacing), 0.63 mm lead diameter, 8.50 mm body length and 2.50 mm body diameter&lt;/p&gt;</description>
+<packageinstances>
+<packageinstance name="RESAD1016W63L850D250B"/>
+</packageinstances>
+</package3d>
+</packages3d>
+</library>
+<library name="WeekendMaker Electronics Library" urn="urn:adsk.wipprod:fs.file:vf.-S9Fr4FHTpijoftr6WOGPw">
+<packages>
+<package name="B4B-XH-A" urn="urn:adsk.eagle:footprint:24957617/2" library_version="2" use_placeholder="yes">
+<pad name="1" x="0" y="0" drill="0.84"/>
+<pad name="2" x="2.5" y="0" drill="0.84"/>
+<pad name="3" x="5" y="0" drill="0.84"/>
+<pad name="4" x="7.5" y="0" drill="0.84"/>
+<wire x1="-2.45" y1="3.45" x2="9.95" y2="3.45" width="0.1524" layer="21"/>
+<wire x1="-2.45" y1="-2.3" x2="9.95" y2="-2.3" width="0.1524" layer="21"/>
+<wire x1="-2.45" y1="3.45" x2="-2.45" y2="-2.3" width="0.1524" layer="21"/>
+<wire x1="9.95" y1="3.45" x2="9.95" y2="-2.3" width="0.1524" layer="21"/>
+<text x="2.54" y="5.08" size="1" layer="25" align="center">&gt;NAME</text>
+<text x="2.54" y="-3.81" size="1" layer="27" align="center">&gt;VALUE</text>
+</package>
+<package name="B2B-XH-A" urn="urn:adsk.eagle:footprint:24957611/2" library_version="2" use_placeholder="yes">
+<pad name="1" x="0" y="0" drill="0.84"/>
+<pad name="2" x="2.5" y="0" drill="0.84"/>
+<wire x1="-2.45" y1="2.35" x2="4.95" y2="2.35" width="0.1524" layer="21"/>
+<wire x1="-2.45" y1="2.35" x2="-2.45" y2="-3.4" width="0.1524" layer="21"/>
+<wire x1="4.95" y1="2.35" x2="4.95" y2="-3.4" width="0.1524" layer="21"/>
+<wire x1="-2.45" y1="-3.4" x2="4.95" y2="-3.4" width="0.1524" layer="21"/>
+<text x="1.27" y="3.81" size="1" layer="25" align="center">&gt;NAME</text>
+<text x="1.27" y="-5.08" size="1" layer="27" align="center">&gt;VALUE</text>
+</package>
+<package name="B3B-XH-A" urn="urn:adsk.eagle:footprint:24957616/2" library_version="2" use_placeholder="yes">
+<pad name="1" x="0" y="0" drill="0.84"/>
+<pad name="2" x="2.5" y="0" drill="0.84"/>
+<pad name="3" x="5" y="0" drill="0.84"/>
+<wire x1="-2.45" y1="3.45" x2="7.45" y2="3.45" width="0.1524" layer="21"/>
+<wire x1="-2.45" y1="-2.3" x2="7.45" y2="-2.3" width="0.1524" layer="21"/>
+<wire x1="-2.45" y1="3.45" x2="-2.45" y2="-2.3" width="0.1524" layer="21"/>
+<wire x1="7.45" y1="3.45" x2="7.45" y2="-2.3" width="0.1524" layer="21"/>
+<text x="1.27" y="5.08" size="1" layer="25" align="center">&gt;NAME</text>
+<text x="1.27" y="-3.81" size="1" layer="27" align="center">&gt;VALUE</text>
+</package>
+<package name="SHIELD_ARDUINO_NANO_HEADERS" library_version="4" use_placeholder="yes">
+<wire x1="-8.89" y1="21.59" x2="8.89" y2="21.59" width="0.127" layer="51"/>
+<wire x1="8.89" y1="21.59" x2="8.89" y2="-21.59" width="0.127" layer="51"/>
+<wire x1="8.89" y1="-21.59" x2="3" y2="-21.59" width="0.127" layer="51"/>
+<wire x1="3" y1="-21.59" x2="-2.97" y2="-21.59" width="0.127" layer="51"/>
+<wire x1="-2.97" y1="-21.59" x2="-8.89" y2="-21.59" width="0.127" layer="51"/>
+<wire x1="-8.89" y1="-21.59" x2="-8.89" y2="21.59" width="0.127" layer="51"/>
+<circle x="-10.2" y="17.8" radius="0.1" width="0.2" layer="21"/>
+<wire x1="-8.89" y1="21.59" x2="8.89" y2="21.59" width="0.127" layer="21"/>
+<wire x1="8.89" y1="21.59" x2="8.89" y2="-21.59" width="0.127" layer="21"/>
+<wire x1="8.89" y1="-21.59" x2="-8.89" y2="-21.59" width="0.127" layer="21"/>
+<wire x1="-8.89" y1="-21.59" x2="-8.89" y2="21.59" width="0.127" layer="21"/>
+<wire x1="-9.14" y1="21.84" x2="9.14" y2="21.84" width="0.05" layer="39"/>
+<wire x1="9.14" y1="21.84" x2="9.14" y2="-21.84" width="0.05" layer="39"/>
+<wire x1="-9.14" y1="-21.84" x2="-9.14" y2="21.84" width="0.05" layer="39"/>
+<text x="-9.2" y="21.9" size="1.778" layer="25">&gt;NAME</text>
+<text x="-9.3" y="-28.78" size="1.778" layer="27">&gt;VALUE</text>
+<circle x="-10.2" y="17.8" radius="0.1" width="0.2" layer="51"/>
+<wire x1="-2.97" y1="-21.59" x2="-2.97" y2="-23.495" width="0.127" layer="51"/>
+<wire x1="-2.97" y1="-23.495" x2="3" y2="-23.495" width="0.127" layer="51"/>
+<wire x1="3" y1="-23.495" x2="3" y2="-21.59" width="0.127" layer="51"/>
+<wire x1="-9.14" y1="-21.84" x2="-3.22" y2="-21.84" width="0.05" layer="39"/>
+<wire x1="-3.22" y1="-21.84" x2="-3.22" y2="-23.745" width="0.05" layer="39"/>
+<wire x1="-3.22" y1="-23.745" x2="3.25" y2="-23.745" width="0.05" layer="39"/>
+<wire x1="3.25" y1="-23.745" x2="3.25" y2="-21.84" width="0.05" layer="39"/>
+<wire x1="3.25" y1="-21.84" x2="9.14" y2="-21.84" width="0.05" layer="39"/>
+<pad name="1" x="-7.62" y="17.78" drill="0.9" diameter="1.8" shape="square" rot="R270"/>
+<pad name="2" x="-7.62" y="15.24" drill="0.9" diameter="1.8" rot="R270"/>
+<pad name="3" x="-7.62" y="12.7" drill="0.9" diameter="1.8" rot="R270"/>
+<pad name="4" x="-7.62" y="10.16" drill="0.9" diameter="1.8" rot="R270"/>
+<pad name="5" x="-7.62" y="7.62" drill="0.9" diameter="1.8" rot="R270"/>
+<pad name="6" x="-7.62" y="5.08" drill="0.9" diameter="1.8" rot="R270"/>
+<pad name="7" x="-7.62" y="2.54" drill="0.9" diameter="1.8" rot="R270"/>
+<pad name="8" x="-7.62" y="0" drill="0.9" diameter="1.8" rot="R270"/>
+<pad name="9" x="-7.62" y="-2.54" drill="0.9" diameter="1.8" rot="R270"/>
+<pad name="10" x="-7.62" y="-5.08" drill="0.9" diameter="1.8" rot="R270"/>
+<pad name="11" x="-7.62" y="-7.62" drill="0.9" diameter="1.8" rot="R270"/>
+<pad name="12" x="-7.62" y="-10.16" drill="0.9" diameter="1.8" rot="R270"/>
+<pad name="13" x="-7.62" y="-12.7" drill="0.9" diameter="1.8" rot="R270"/>
+<pad name="14" x="-7.62" y="-15.24" drill="0.9" diameter="1.8" rot="R270"/>
+<pad name="15" x="-7.62" y="-17.78" drill="0.9" diameter="1.8" rot="R270"/>
+<pad name="16" x="7.62" y="-17.78" drill="0.9" diameter="1.8" rot="R90"/>
+<pad name="17" x="7.62" y="-15.24" drill="0.9" diameter="1.8" rot="R90"/>
+<pad name="18" x="7.62" y="-12.7" drill="0.9" diameter="1.8" rot="R90"/>
+<pad name="19" x="7.62" y="-10.16" drill="0.9" diameter="1.8" rot="R90"/>
+<pad name="20" x="7.62" y="-7.62" drill="0.9" diameter="1.8" rot="R90"/>
+<pad name="21" x="7.62" y="-5.08" drill="0.9" diameter="1.8" rot="R90"/>
+<pad name="22" x="7.62" y="-2.54" drill="0.9" diameter="1.8" rot="R90"/>
+<pad name="23" x="7.62" y="0" drill="0.9" diameter="1.8" rot="R90"/>
+<pad name="24" x="7.62" y="2.54" drill="0.9" diameter="1.8" rot="R90"/>
+<pad name="25" x="7.62" y="5.08" drill="0.9" diameter="1.8" rot="R90"/>
+<pad name="26" x="7.62" y="7.62" drill="0.9" diameter="1.8" rot="R90"/>
+<pad name="27" x="7.62" y="10.16" drill="0.9" diameter="1.8" rot="R90"/>
+<pad name="28" x="7.62" y="12.7" drill="0.9" diameter="1.8" rot="R90"/>
+<pad name="29" x="7.62" y="15.24" drill="0.9" diameter="1.8" rot="R90"/>
+<pad name="30" x="7.62" y="17.78" drill="0.9" diameter="1.8" rot="R90"/>
+</package>
+</packages>
+<packages3d>
+<package3d name="B4B-XH-A" urn="urn:adsk.eagle:package:24957647/3" wip_urn="urn:adsk.wipprod:fs.file:vf.6QG-QY5PQAq4WIhLQSfYUg?version=4" type="model">
+<packageinstances>
+<packageinstance name="B4B-XH-A"/>
+</packageinstances>
+</package3d>
+<package3d name="B2B-XH-A" urn="urn:adsk.eagle:package:24957641/6" wip_urn="urn:adsk.wipprod:fs.file:vf.nwZSZiPaTsqPTaZ-Vv9_oA?version=3" locally_modified="yes" type="model">
+<packageinstances>
+<packageinstance name="B2B-XH-A"/>
+</packageinstances>
+</package3d>
+<package3d name="B3B-XH-A" urn="urn:adsk.eagle:package:24957646/3" wip_urn="urn:adsk.wipprod:fs.file:vf.lzgtYXt-R0O7FFoIqKcnYQ?version=3" type="model">
+<packageinstances>
+<packageinstance name="B3B-XH-A"/>
+</packageinstances>
+</package3d>
+<package3d name="SHIELD_ARDUINO_NANO_HEADERS" urn="" wip_urn="urn:adsk.wipprod:fs.file:vf.88anXwpaTCqtojHtpr3EMw?version=2" locally_modified="yes" type="model">
+<packageinstances>
+<packageinstance name="SHIELD_ARDUINO_NANO_HEADERS"/>
+</packageinstances>
+</package3d>
+</packages3d>
+</library>
+</libraries>
+<attributes>
+</attributes>
+<variantdefs>
+</variantdefs>
+<classes>
+<class number="0" name="default" width="0" drill="0">
+</class>
+</classes>
+<designrules name="Fusion Electronics Design Rules">
+<rules>
+<rulecategory type="Copper Clearance" manualdrc="yes" livedrc="yes"/>
+ <rulecategory type="Keepout Clearance" manualdrc="yes" livedrc="yes"/>
+ <rulecategory type="Solder-Mask Clearance" manualdrc="yes" livedrc="yes"/>
+ <rulecategory type="Dimension Clearance" manualdrc="yes" livedrc="yes"/>
+ <rulecategory type="Drill Distance" manualdrc="yes" livedrc="yes"/>
+ <rulecategory type="Restrict Clearance" manualdrc="yes" livedrc="yes"/>
+ <rulecategory type="Minimum Drill Size" manualdrc="yes" livedrc="yes"/>
+ <rulecategory type="Minimum Copper Width" manualdrc="yes" livedrc="yes"/>
+ <rulecategory type="Acute Angle" manualdrc="yes" livedrc="yes"/>
+ <rulecategory type="Air-Wire" manualdrc="yes" livedrc="yes"/>
+ <rulecategory type="Small Gap" manualdrc="yes" livedrc="yes"/>
+ <rulecategory type="Wire Stub" manualdrc="yes" livedrc="no"/>
+ <rulecategory type="Matched Lengths" manualdrc="yes" livedrc="yes"/>
+ <rulecategory type="Via Restrict Clearance" manualdrc="yes" livedrc="yes"/>
+ <rule type="Minimum Copper Width" builtin_ruleid="14" enabled="yes" priority="0" value="6mil" preferredvalue="6mil" check_polywidth="no" name="minimum-copper-width-1"/>
+ <rule type="Minimum Drill Size" builtin_ruleid="15" enabled="yes" priority="0" value="0.35mm" preferredvalue="0.35mm" name="minimum-drill-size-1"/>
+ <rule type="Acute Angle" builtin_ruleid="16" enabled="no" priority="0" name="acute-angle-1"/>
+ <rule type="Wire Stub" builtin_ruleid="17" enabled="yes" priority="0" name="wire-stub-1"/>
+ <rule type="Air-Wire" builtin_ruleid="19" enabled="yes" priority="0" name="air-wire-1"/>
+ <rule type="Matched Lengths" builtin_ruleid="20" enabled="yes" priority="0" tolerance="10mm" gapfactor="2.5" name="matched-lengths-1"/>
+ <rule type="Copper Clearance" builtin_ruleid="0" enabled="yes" priority="0" onescope="is_wire_polygon" otherscope="is_wire_polygon" value="0.25mm" preferredvalue="0.5mm" samesignal="no" name="copper-clearance-1"/>
+ <rule type="Copper Clearance" builtin_ruleid="1" enabled="yes" priority="1" onescope="is_wire_polygon" otherscope="is_pad_smd" value="0.25mm" preferredvalue="0.5mm" samesignal="no" name="copper-clearance-2"/>
+ <rule type="Copper Clearance" builtin_ruleid="2" enabled="yes" priority="2" onescope="is_wire_polygon" otherscope="is_via" value="0.25mm" preferredvalue="0.5mm" samesignal="no" name="copper-clearance-3"/>
+ <rule type="Copper Clearance" builtin_ruleid="3" enabled="yes" priority="3" onescope="is_pad_smd" otherscope="is_pad_smd" value="0.25mm" preferredvalue="0.5mm" samesignal="no" name="copper-clearance-4"/>
+ <rule type="Copper Clearance" builtin_ruleid="4" enabled="yes" priority="4" onescope="is_pad_smd" otherscope="is_via" value="0.25mm" preferredvalue="0.5mm" samesignal="no" name="copper-clearance-5"/>
+ <rule type="Copper Clearance" builtin_ruleid="5" enabled="yes" priority="5" onescope="is_via" otherscope="is_via" value="0.25mm" preferredvalue="0.5mm" samesignal="no" name="copper-clearance-6"/>
+ <rule type="Copper Clearance" builtin_ruleid="6" enabled="yes" priority="6" onescope="is_smd" otherscope="is_pad" value="0.25mm" preferredvalue="0.5mm" samesignal="yes" name="copper-clearance-7"/>
+ <rule type="Copper Clearance" builtin_ruleid="7" enabled="yes" priority="7" onescope="is_smd" otherscope="is_via" value="0.25mm" preferredvalue="0.5mm" samesignal="yes" name="copper-clearance-8"/>
+ <rule type="Copper Clearance" builtin_ruleid="8" enabled="yes" priority="8" onescope="is_smd" otherscope="is_smd" value="0.25mm" preferredvalue="0.5mm" samesignal="yes" name="copper-clearance-9"/>
+ <rule type="Dimension Clearance" builtin_ruleid="9" enabled="yes" priority="0" value="40mil" preferredvalue="40mil" name="dimension-clearance-1"/>
+ <rule type="Via Restrict Clearance" builtin_ruleid="21" enabled="yes" priority="0" value="0mil" preferredvalue="0mil" name="via-restrict-clearance-1"/>
+ <rule type="Restrict Clearance" builtin_ruleid="10" enabled="yes" priority="0" value="0mil" preferredvalue="0mil" name="restrict-clearance-1"/>
+ <rule type="Small Gap" builtin_ruleid="18" enabled="yes" priority="0" name="small-gap-1"/>
+ <rule type="Solder-Mask Clearance" builtin_ruleid="11" enabled="no" priority="0" value="0mil" preferredvalue="0mil" check_name="yes" check_value="no" name="solder-mask-clearance-1"/>
+ <rule type="Drill Distance" builtin_ruleid="12" enabled="yes" priority="0" value="6mil" preferredvalue="6mil" name="drill-distance-1"/>
+ <rule type="Keepout Clearance" builtin_ruleid="13" enabled="yes" priority="0" value="0mil" preferredvalue="0mil" name="keepout-clearance-1"/>
+ </rules>
+<param name="mdWireWire" value="0.25mm"/>
+<param name="mdWirePad" value="0.25mm"/>
+<param name="mdWireVia" value="0.25mm"/>
+<param name="mdPadPad" value="0.25mm"/>
+<param name="mdPadVia" value="0.25mm"/>
+<param name="mdViaVia" value="0.25mm"/>
+<param name="mdSmdPad" value="0.25mm"/>
+<param name="mdSmdVia" value="0.25mm"/>
+<param name="mdSmdSmd" value="0.25mm"/>
+<param name="mdCopperDimension" value="40mil"/>
+<param name="mdDrill" value="6mil"/>
+<param name="msWidth" value="6mil"/>
+<param name="msDrill" value="0.35mm"/>
+<param name="dpMaxLengthDifference" value="10mm"/>
+<param name="dpGapFactor" value="2.5"/>
+<description language="de">&lt;b&gt;Fusion Electronics Design Rules&lt;/b&gt;
+&lt;p&gt;
+Die Standard-Design-Rules sind so gewählt, dass sie für 
+die meisten Anwendungen passen. Sollte ihre Platine 
+besondere Anforderungen haben, treffen Sie die erforderlichen
+Einstellungen hier und speichern die Design Rules unter 
+einem neuen Namen ab.</description>
+<description language="en">&lt;b&gt;Fusion Electronics Design Rules&lt;/b&gt;
+&lt;p&gt;
+The default Design Rules have been set to cover
+a wide range of applications. Your particular design
+may have different requirements, so please make the
+necessary adjustments and save your customized
+design rules under a new name.</description>
+<param name="layerSetup" value="(1*16)"/>
+<param name="mtCopper" value="0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm"/>
+<param name="mtIsolate" value="1.5mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm"/>
+<param name="mdViaViaSameLayer" value="6mil"/>
+<param name="mnLayersViaInSmd" value="2"/>
+<param name="mdSmdStop" value="0mil"/>
+<param name="msMicroVia" value="9.99mm"/>
+<param name="msBlindViaRatio" value="0.5"/>
+<param name="rvPadTop" value="0.25"/>
+<param name="rvPadInner" value="0.25"/>
+<param name="rvPadBottom" value="0.25"/>
+<param name="rvViaOuter" value="0.25"/>
+<param name="rvViaInner" value="0.25"/>
+<param name="rvMicroViaOuter" value="0.25"/>
+<param name="rvMicroViaInner" value="0.25"/>
+<param name="rlMinPadTop" value="10mil"/>
+<param name="rlMaxPadTop" value="20mil"/>
+<param name="rlMinPadInner" value="10mil"/>
+<param name="rlMaxPadInner" value="20mil"/>
+<param name="rlMinPadBottom" value="10mil"/>
+<param name="rlMaxPadBottom" value="20mil"/>
+<param name="rlMinViaOuter" value="8mil"/>
+<param name="rlMaxViaOuter" value="20mil"/>
+<param name="rlMinViaInner" value="8mil"/>
+<param name="rlMaxViaInner" value="20mil"/>
+<param name="rlMinMicroViaOuter" value="4mil"/>
+<param name="rlMaxMicroViaOuter" value="20mil"/>
+<param name="rlMinMicroViaInner" value="4mil"/>
+<param name="rlMaxMicroViaInner" value="20mil"/>
+<param name="psTop" value="-1"/>
+<param name="psBottom" value="-1"/>
+<param name="psFirst" value="-1"/>
+<param name="psElongationLong" value="100"/>
+<param name="psElongationOffset" value="100"/>
+<param name="mvStopFrame" value="1"/>
+<param name="mvCreamFrame" value="0"/>
+<param name="mlMinStopFrame" value="4mil"/>
+<param name="mlMaxStopFrame" value="4mil"/>
+<param name="mlMinCreamFrame" value="0mil"/>
+<param name="mlMaxCreamFrame" value="0mil"/>
+<param name="mlViaStopLimit" value="0mil"/>
+<param name="srRoundness" value="0"/>
+<param name="srMinRoundness" value="0mil"/>
+<param name="srMaxRoundness" value="0mil"/>
+<param name="slThermalIsolate" value="10mil"/>
+<param name="slThermalsForVias" value="0"/>
+<param name="checkAngle" value="0"/>
+<param name="checkRestrict" value="1"/>
+<param name="checkStop" value="0"/>
+<param name="checkValues" value="0"/>
+<param name="checkNames" value="1"/>
+<param name="checkWireStubs" value="1"/>
+<param name="checkPolygonWidth" value="0"/>
+<param name="useDiameter" value="13"/>
+<param name="removeAnnularRing" value="0"/>
+<param name="maxErrors" value="50"/>
+<layerstackup name="Default Layer Stack" type="Standard Stackup" display_unit="mic" roughness_model="0">
+ <layerdef type="Signal" id="{4df1f656-3753-4f2f-8ac6-4c5a77df6dc6}" layer="1" name="Top" locally_modified_material="yes">
+ <material name="User Defined" thickness="0.035mm" weight="1oz" process="Electro Deposited" source="User"/>
+</layerdef>
+ <layerdef type="Core" id="{0207c891-c18c-4d5e-a9ad-cf9c31e9b60b}" layer="1" name="Dielectric-1" locally_modified_material="yes">
+ <material name="User Defined" construction="" thickness="1.5mm" resin="50%" dielectric_constant_1g="4.5" dissipation_factor_1g="0.02" glass_transition_temperature="125degC" source="User"/>
+</layerdef>
+ <layerdef type="Signal" id="{147bf061-22f8-4774-8ba7-bc7925bcfda6}" layer="16" name="Bottom" locally_modified_material="yes">
+ <material name="User Defined" thickness="0.035mm" weight="1oz" process="Electro Deposited" source="User"/>
+</layerdef>
+ <viadef name="Thru 1:16" startlayer="1" stoplayer="16" complement="no"/>
+ </layerstackup>
+ </designrules>
+<autorouter>
+<pass name="Default">
+<param name="RoutingGrid" value="50mil"/>
+<param name="AutoGrid" value="1"/>
+<param name="Efforts" value="2"/>
+<param name="TopRouterVariant" value="1"/>
+<param name="tpViaShape" value="round"/>
+<param name="PrefDir.1" value="a"/>
+<param name="PrefDir.2" value="0"/>
+<param name="PrefDir.3" value="0"/>
+<param name="PrefDir.4" value="0"/>
+<param name="PrefDir.5" value="0"/>
+<param name="PrefDir.6" value="0"/>
+<param name="PrefDir.7" value="0"/>
+<param name="PrefDir.8" value="0"/>
+<param name="PrefDir.9" value="0"/>
+<param name="PrefDir.10" value="0"/>
+<param name="PrefDir.11" value="0"/>
+<param name="PrefDir.12" value="0"/>
+<param name="PrefDir.13" value="0"/>
+<param name="PrefDir.14" value="0"/>
+<param name="PrefDir.15" value="0"/>
+<param name="PrefDir.16" value="a"/>
+<param name="cfVia" value="8"/>
+<param name="cfNonPref" value="5"/>
+<param name="cfChangeDir" value="2"/>
+<param name="cfOrthStep" value="2"/>
+<param name="cfDiagStep" value="3"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="1"/>
+<param name="cfMalusStep" value="1"/>
+<param name="cfPadImpact" value="4"/>
+<param name="cfSmdImpact" value="4"/>
+<param name="cfBusImpact" value="0"/>
+<param name="cfHugging" value="3"/>
+<param name="cfAvoid" value="4"/>
+<param name="cfPolygon" value="10"/>
+<param name="cfBase.1" value="0"/>
+<param name="cfBase.2" value="1"/>
+<param name="cfBase.3" value="1"/>
+<param name="cfBase.4" value="1"/>
+<param name="cfBase.5" value="1"/>
+<param name="cfBase.6" value="1"/>
+<param name="cfBase.7" value="1"/>
+<param name="cfBase.8" value="1"/>
+<param name="cfBase.9" value="1"/>
+<param name="cfBase.10" value="1"/>
+<param name="cfBase.11" value="1"/>
+<param name="cfBase.12" value="1"/>
+<param name="cfBase.13" value="1"/>
+<param name="cfBase.14" value="1"/>
+<param name="cfBase.15" value="1"/>
+<param name="cfBase.16" value="0"/>
+<param name="mnVias" value="20"/>
+<param name="mnSegments" value="9999"/>
+<param name="mnExtdSteps" value="9999"/>
+<param name="mnRipupLevel" value="10"/>
+<param name="mnRipupSteps" value="100"/>
+<param name="mnRipupTotal" value="100"/>
+</pass>
+<pass name="Follow-me" refer="Default" active="yes">
+</pass>
+<pass name="Busses" refer="Default" active="yes">
+<param name="cfNonPref" value="4"/>
+<param name="cfBusImpact" value="4"/>
+<param name="cfHugging" value="0"/>
+<param name="mnVias" value="0"/>
+</pass>
+<pass name="Route" refer="Default" active="yes">
+</pass>
+<pass name="Optimize1" refer="Default" active="yes">
+<param name="cfVia" value="99"/>
+<param name="cfExtdStep" value="10"/>
+<param name="cfHugging" value="1"/>
+<param name="mnExtdSteps" value="1"/>
+<param name="mnRipupLevel" value="0"/>
+</pass>
+<pass name="Optimize2" refer="Optimize1" active="yes">
+<param name="cfNonPref" value="0"/>
+<param name="cfChangeDir" value="6"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="2"/>
+<param name="cfMalusStep" value="2"/>
+<param name="cfPadImpact" value="2"/>
+<param name="cfSmdImpact" value="2"/>
+<param name="cfHugging" value="0"/>
+</pass>
+<pass name="Optimize3" refer="Optimize2" active="yes">
+<param name="cfChangeDir" value="8"/>
+<param name="cfPadImpact" value="0"/>
+<param name="cfSmdImpact" value="0"/>
+</pass>
+<pass name="Optimize4" refer="Optimize3" active="yes">
+<param name="cfChangeDir" value="25"/>
+</pass>
+</autorouter>
+<elements>
+<element name="BLUE_1" library="WeekendMaker Electronics Library" library_urn="urn:adsk.wipprod:fs.file:vf.-S9Fr4FHTpijoftr6WOGPw" package="B2B-XH-A" package3d_urn="urn:adsk.wipprod:fs.file:vf.nwZSZiPaTsqPTaZ-Vv9_oA?version=3" value="JST-XH-2PIN" x="16.51" y="52.07" smashed="yes" rot="R90">
+<attribute name="CATEGORY" value="Header " x="22.86" y="119.38" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="DESCRIPTION" value="Connector Header Through Hole 2 position 0.098&quot; (2.50mm) " x="22.86" y="119.38" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MANUFACTURER" value="JST Sales America Inc. " x="22.86" y="119.38" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MPN" value="B2B-XH-A(LF)(SN) " x="22.86" y="119.38" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="NAME" x="12.7" y="53.34" size="1" layer="25" rot="R90" align="center"/>
+<attribute name="OPERATING_TEMPERATURE" value="-25°C ~ 85°C" x="22.86" y="119.38" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="PART_STATUS" value="ACTIVE" x="22.86" y="119.38" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="PITCH" value="0.098&quot; (2.50mm) " x="22.86" y="119.38" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="ROHS_COMPLIANCE" value="ROHS3 Compliant " x="22.86" y="119.38" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SERIES" value="XH" x="22.86" y="119.38" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SUB_CATEGORY" value="Rectangular Connectors " x="22.86" y="119.38" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="TYPE" value="Header, Male Pin, Board to Cable/Wire, Through Hole" x="22.86" y="119.38" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="VALUE" x="21.59" y="53.34" size="1" layer="27" rot="R90" align="center" display="off"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="BLUE_2" library="WeekendMaker Electronics Library" library_urn="urn:adsk.wipprod:fs.file:vf.-S9Fr4FHTpijoftr6WOGPw" package="B2B-XH-A" package3d_urn="urn:adsk.wipprod:fs.file:vf.nwZSZiPaTsqPTaZ-Vv9_oA?version=3" value="JST-XH-2PIN" x="60.96" y="54.61" smashed="yes" rot="R270">
+<attribute name="CATEGORY" value="Header " x="0" y="35.56" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="DESCRIPTION" value="Connector Header Through Hole 2 position 0.098&quot; (2.50mm) " x="0" y="35.56" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="MANUFACTURER" value="JST Sales America Inc. " x="0" y="35.56" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="MPN" value="B2B-XH-A(LF)(SN) " x="0" y="35.56" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="NAME" x="64.77" y="53.34" size="1" layer="25" rot="R270" align="center"/>
+<attribute name="OPERATING_TEMPERATURE" value="-25°C ~ 85°C" x="0" y="35.56" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="PART_STATUS" value="ACTIVE" x="0" y="35.56" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="PITCH" value="0.098&quot; (2.50mm) " x="0" y="35.56" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="ROHS_COMPLIANCE" value="ROHS3 Compliant " x="0" y="35.56" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="SERIES" value="XH" x="0" y="35.56" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="SUB_CATEGORY" value="Rectangular Connectors " x="0" y="35.56" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="TYPE" value="Header, Male Pin, Board to Cable/Wire, Through Hole" x="0" y="35.56" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="VALUE" x="55.88" y="53.34" size="1" layer="27" rot="R270" align="center" display="off"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="DHT22" library="WeekendMaker Electronics Library" library_urn="urn:adsk.wipprod:fs.file:vf.-S9Fr4FHTpijoftr6WOGPw" package="B3B-XH-A" package3d_urn="urn:adsk.wipprod:fs.file:vf.lzgtYXt-R0O7FFoIqKcnYQ?version=3" value="JST-XH-3PIN" x="60.96" y="3.81" smashed="yes" rot="R90">
+<attribute name="CATEGORY" value="Header " x="66.04" y="60.96" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="DESCRIPTION" value="Connector Header Through Hole 3 position 0.098&quot; (2.50mm)" x="66.04" y="60.96" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MANUFACTURER" value="JST Sales America Inc. " x="66.04" y="60.96" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MPN" value="B3B-XH-A(LF)(SN)" x="66.04" y="60.96" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="NAME" x="64.77" y="6.35" size="1" layer="25" rot="R90" align="center"/>
+<attribute name="PART_STATUS" value="ACTIVE" x="66.04" y="60.96" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="PITCH" value="0.098&quot; (2.50mm) " x="66.04" y="60.96" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="ROHS_COMPLIANCE" value="ROHS3 Compliant " x="66.04" y="60.96" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SERIES" value="XH" x="66.04" y="60.96" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SUB_CATEGORY" value="Rectangular Connectors " x="66.04" y="60.96" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="TYPE" value="Header, Male Pin, Board to Cable/Wire, Through Hole" x="66.04" y="60.96" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="VALUE" x="55.88" y="5.08" size="1" layer="27" rot="R90" align="center" display="off"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+<pad name="3">
+</pad>
+</element>
+<element name="GREEN_1" library="WeekendMaker Electronics Library" library_urn="urn:adsk.wipprod:fs.file:vf.-S9Fr4FHTpijoftr6WOGPw" package="B2B-XH-A" package3d_urn="urn:adsk.wipprod:fs.file:vf.nwZSZiPaTsqPTaZ-Vv9_oA?version=3" value="JST-XH-2PIN" x="16.51" y="36.83" smashed="yes" rot="R90">
+<attribute name="CATEGORY" value="Header " x="77.47" y="66.04" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="DESCRIPTION" value="Connector Header Through Hole 2 position 0.098&quot; (2.50mm) " x="77.47" y="66.04" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MANUFACTURER" value="JST Sales America Inc. " x="77.47" y="66.04" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MPN" value="B2B-XH-A(LF)(SN) " x="77.47" y="66.04" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="NAME" x="12.7" y="38.1" size="1" layer="25" rot="R90" align="center"/>
+<attribute name="OPERATING_TEMPERATURE" value="-25°C ~ 85°C" x="77.47" y="66.04" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="PART_STATUS" value="ACTIVE" x="77.47" y="66.04" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="PITCH" value="0.098&quot; (2.50mm) " x="77.47" y="66.04" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="ROHS_COMPLIANCE" value="ROHS3 Compliant " x="77.47" y="66.04" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SERIES" value="XH" x="77.47" y="66.04" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SUB_CATEGORY" value="Rectangular Connectors " x="77.47" y="66.04" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="TYPE" value="Header, Male Pin, Board to Cable/Wire, Through Hole" x="77.47" y="66.04" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="VALUE" x="21.59" y="38.1" size="1" layer="27" rot="R90" align="center" display="off"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="GREEN_2" library="WeekendMaker Electronics Library" library_urn="urn:adsk.wipprod:fs.file:vf.-S9Fr4FHTpijoftr6WOGPw" package="B2B-XH-A" package3d_urn="urn:adsk.wipprod:fs.file:vf.nwZSZiPaTsqPTaZ-Vv9_oA?version=3" value="JST-XH-2PIN" x="16.51" y="44.45" smashed="yes" rot="R90">
+<attribute name="CATEGORY" value="Header " x="77.47" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="DESCRIPTION" value="Connector Header Through Hole 2 position 0.098&quot; (2.50mm) " x="77.47" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MANUFACTURER" value="JST Sales America Inc. " x="77.47" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MPN" value="B2B-XH-A(LF)(SN) " x="77.47" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="NAME" x="12.7" y="45.72" size="1" layer="25" rot="R90" align="center"/>
+<attribute name="OPERATING_TEMPERATURE" value="-25°C ~ 85°C" x="77.47" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="PART_STATUS" value="ACTIVE" x="77.47" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="PITCH" value="0.098&quot; (2.50mm) " x="77.47" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="ROHS_COMPLIANCE" value="ROHS3 Compliant " x="77.47" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SERIES" value="XH" x="77.47" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SUB_CATEGORY" value="Rectangular Connectors " x="77.47" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="TYPE" value="Header, Male Pin, Board to Cable/Wire, Through Hole" x="77.47" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="VALUE" x="21.59" y="45.72" size="1" layer="27" rot="R90" align="center" display="off"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="R1" library="Tinkercad" library_urn="urn:adsk.eagle:library:30890021" package="RESAD1016W63L850D250B" package3d_urn="urn:adsk.eagle:package:31513020/2" value="220" x="29.21" y="3.81" smashed="yes">
+<attribute name="NAME" x="29.21" y="5.695" size="1.27" layer="25" align="bottom-center"/>
+<attribute name="VALUE" x="29.21" y="1.925" size="1.27" layer="27" align="top-center"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="R2" library="Tinkercad" library_urn="urn:adsk.eagle:library:30890021" package="RESAD1016W63L850D250B" package3d_urn="urn:adsk.eagle:package:31513020/2" value="220" x="29.21" y="11.43" smashed="yes">
+<attribute name="NAME" x="29.21" y="13.315" size="1.27" layer="25" align="bottom-center"/>
+<attribute name="VALUE" x="29.21" y="9.545" size="1.27" layer="27" align="top-center"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="R3" library="Tinkercad" library_urn="urn:adsk.eagle:library:30890021" package="RESAD1016W63L850D250B" package3d_urn="urn:adsk.eagle:package:31513020/2" value="220" x="29.21" y="19.05" smashed="yes">
+<attribute name="NAME" x="29.21" y="20.935" size="1.27" layer="25" align="bottom-center"/>
+<attribute name="VALUE" x="29.21" y="17.165" size="1.27" layer="27" align="top-center"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="R4" library="Tinkercad" library_urn="urn:adsk.eagle:library:30890021" package="RESAD1016W63L850D250B" package3d_urn="urn:adsk.eagle:package:31513020/2" value="220" x="29.21" y="26.67" smashed="yes">
+<attribute name="NAME" x="29.21" y="28.555" size="1.27" layer="25" align="bottom-center"/>
+<attribute name="VALUE" x="29.21" y="24.785" size="1.27" layer="27" align="top-center"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="R5" library="Tinkercad" library_urn="urn:adsk.eagle:library:30890021" package="RESAD1016W63L850D250B" package3d_urn="urn:adsk.eagle:package:31513020/2" value="220" x="29.21" y="34.29" smashed="yes">
+<attribute name="NAME" x="29.21" y="36.175" size="1.27" layer="25" align="bottom-center"/>
+<attribute name="VALUE" x="29.21" y="32.405" size="1.27" layer="27" align="top-center"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="R6" library="Tinkercad" library_urn="urn:adsk.eagle:library:30890021" package="RESAD1016W63L850D250B" package3d_urn="urn:adsk.eagle:package:31513020/2" value="220" x="29.21" y="41.91" smashed="yes">
+<attribute name="NAME" x="29.21" y="43.795" size="1.27" layer="25" align="bottom-center"/>
+<attribute name="VALUE" x="29.21" y="40.025" size="1.27" layer="27" align="top-center"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="R7" library="Tinkercad" library_urn="urn:adsk.eagle:library:30890021" package="RESAD1016W63L850D250B" package3d_urn="urn:adsk.eagle:package:31513020/2" value="220" x="29.21" y="49.53" smashed="yes">
+<attribute name="NAME" x="29.21" y="51.415" size="1.27" layer="25" align="bottom-center"/>
+<attribute name="VALUE" x="29.21" y="47.645" size="1.27" layer="27" align="top-center"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="R8" library="Tinkercad" library_urn="urn:adsk.eagle:library:30890021" package="RESAD1016W63L850D250B" package3d_urn="urn:adsk.eagle:package:31513020/2" value="220" x="29.21" y="57.15" smashed="yes">
+<attribute name="NAME" x="29.21" y="59.035" size="1.27" layer="25" align="bottom-center"/>
+<attribute name="VALUE" x="29.21" y="55.265" size="1.27" layer="27" align="top-center"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="R9" library="Tinkercad" library_urn="urn:adsk.eagle:library:30890021" package="RESAD1016W63L850D250B" package3d_urn="urn:adsk.eagle:package:31513020/2" value="10k" x="46.9890625" y="47.544" smashed="yes">
+<attribute name="NAME" x="46.9890625" y="49.429" size="1.27" layer="25" align="bottom-center"/>
+<attribute name="VALUE" x="46.9890625" y="45.659" size="1.27" layer="27" align="top-center"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="RED_1" library="WeekendMaker Electronics Library" library_urn="urn:adsk.wipprod:fs.file:vf.-S9Fr4FHTpijoftr6WOGPw" package="B2B-XH-A" package3d_urn="urn:adsk.wipprod:fs.file:vf.nwZSZiPaTsqPTaZ-Vv9_oA?version=3" value="JST-XH-2PIN" x="16.51" y="21.59" smashed="yes" rot="R90">
+<attribute name="CATEGORY" value="Header " x="77.47" y="71.12" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="DESCRIPTION" value="Connector Header Through Hole 2 position 0.098&quot; (2.50mm) " x="77.47" y="71.12" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MANUFACTURER" value="JST Sales America Inc. " x="77.47" y="71.12" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MPN" value="B2B-XH-A(LF)(SN) " x="77.47" y="71.12" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="NAME" x="12.7" y="22.86" size="1" layer="25" rot="R90" align="center"/>
+<attribute name="OPERATING_TEMPERATURE" value="-25°C ~ 85°C" x="77.47" y="71.12" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="PART_STATUS" value="ACTIVE" x="77.47" y="71.12" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="PITCH" value="0.098&quot; (2.50mm) " x="77.47" y="71.12" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="ROHS_COMPLIANCE" value="ROHS3 Compliant " x="77.47" y="71.12" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SERIES" value="XH" x="77.47" y="71.12" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SUB_CATEGORY" value="Rectangular Connectors " x="77.47" y="71.12" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="TYPE" value="Header, Male Pin, Board to Cable/Wire, Through Hole" x="77.47" y="71.12" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="VALUE" x="21.59" y="22.86" size="1" layer="27" rot="R90" align="center" display="off"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="RED_2" library="WeekendMaker Electronics Library" library_urn="urn:adsk.wipprod:fs.file:vf.-S9Fr4FHTpijoftr6WOGPw" package="B2B-XH-A" package3d_urn="urn:adsk.wipprod:fs.file:vf.nwZSZiPaTsqPTaZ-Vv9_oA?version=3" value="JST-XH-2PIN" x="16.51" y="29.21" smashed="yes" rot="R90">
+<attribute name="CATEGORY" value="Header " x="77.47" y="88.9" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="DESCRIPTION" value="Connector Header Through Hole 2 position 0.098&quot; (2.50mm) " x="77.47" y="88.9" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MANUFACTURER" value="JST Sales America Inc. " x="77.47" y="88.9" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MPN" value="B2B-XH-A(LF)(SN) " x="77.47" y="88.9" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="NAME" x="12.7" y="30.48" size="1" layer="25" rot="R90" align="center"/>
+<attribute name="OPERATING_TEMPERATURE" value="-25°C ~ 85°C" x="77.47" y="88.9" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="PART_STATUS" value="ACTIVE" x="77.47" y="88.9" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="PITCH" value="0.098&quot; (2.50mm) " x="77.47" y="88.9" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="ROHS_COMPLIANCE" value="ROHS3 Compliant " x="77.47" y="88.9" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SERIES" value="XH" x="77.47" y="88.9" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SUB_CATEGORY" value="Rectangular Connectors " x="77.47" y="88.9" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="TYPE" value="Header, Male Pin, Board to Cable/Wire, Through Hole" x="77.47" y="88.9" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="VALUE" x="21.59" y="30.48" size="1" layer="27" rot="R90" align="center" display="off"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="SSD1306" library="WeekendMaker Electronics Library" library_urn="urn:adsk.wipprod:fs.file:vf.-S9Fr4FHTpijoftr6WOGPw" package="B4B-XH-A" package3d_urn="urn:adsk.wipprod:fs.file:vf.6QG-QY5PQAq4WIhLQSfYUg?version=4" value="JST-XH-4PIN" x="60.96" y="36.83" smashed="yes" rot="R90">
+<attribute name="CATEGORY" value="Header" x="66.04" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="DSECRIPTION" value="Connector Header Through Hole 4 position 0.098&quot; (2.50mm) " x="66.04" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MANUFACTURER" value="JST Sales America Inc." x="66.04" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MPN" value="B4B-XH-A(LF)(SN)" x="66.04" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="NAME" x="64.77" y="40.64" size="1" layer="25" rot="R90" align="center"/>
+<attribute name="OPERATING_TEMPERATURE" value="-25 C to 85 C" x="66.04" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="PART_STATUS" value="ACTIVE" x="66.04" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="PITCH" value="0.098&quot; (2.50mm) " x="66.04" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="ROHS_COMPLIANCE" value="ROHS3 Compliant " x="66.04" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SERIES" value="XH" x="66.04" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SUB_CATEGORY" value="Rectangular Connectors " x="66.04" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="TYPE" value="Header, Male Pin, Board to Cable/Wire, Through Hole" x="66.04" y="83.82" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="VALUE" x="55.88" y="39.37" size="1" layer="27" rot="R90" align="center" display="off"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+<pad name="3">
+</pad>
+<pad name="4">
+</pad>
+</element>
+<element name="SW520D" library="WeekendMaker Electronics Library" library_urn="urn:adsk.wipprod:fs.file:vf.-S9Fr4FHTpijoftr6WOGPw" package="B2B-XH-A" package3d_urn="urn:adsk.wipprod:fs.file:vf.nwZSZiPaTsqPTaZ-Vv9_oA?version=3" value="JST-XH-2PIN" x="60.96" y="16.51" smashed="yes" rot="R270">
+<attribute name="CATEGORY" value="Header " x="-11.43" y="-2.54" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="DESCRIPTION" value="Connector Header Through Hole 2 position 0.098&quot; (2.50mm) " x="-11.43" y="-2.54" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="MANUFACTURER" value="JST Sales America Inc. " x="-11.43" y="-2.54" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="MPN" value="B2B-XH-A(LF)(SN) " x="-11.43" y="-2.54" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="NAME" x="64.77" y="15.24" size="1" layer="25" rot="R270" align="center"/>
+<attribute name="OPERATING_TEMPERATURE" value="-25°C ~ 85°C" x="-11.43" y="-2.54" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="PART_STATUS" value="ACTIVE" x="-11.43" y="-2.54" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="PITCH" value="0.098&quot; (2.50mm) " x="-11.43" y="-2.54" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="ROHS_COMPLIANCE" value="ROHS3 Compliant " x="-11.43" y="-2.54" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="SERIES" value="XH" x="-11.43" y="-2.54" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="SUB_CATEGORY" value="Rectangular Connectors " x="-11.43" y="-2.54" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="TYPE" value="Header, Male Pin, Board to Cable/Wire, Through Hole" x="-11.43" y="-2.54" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="VALUE" x="55.88" y="15.24" size="1" layer="27" rot="R270" align="center" display="off"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="SW_MODE" library="WeekendMaker Electronics Library" library_urn="urn:adsk.wipprod:fs.file:vf.-S9Fr4FHTpijoftr6WOGPw" package="B2B-XH-A" package3d_urn="urn:adsk.wipprod:fs.file:vf.nwZSZiPaTsqPTaZ-Vv9_oA?version=3" value="JST-XH-2PIN" x="60.96" y="24.13" smashed="yes" rot="R270">
+<attribute name="CATEGORY" value="Header " x="-11.43" y="-5.08" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="DESCRIPTION" value="Connector Header Through Hole 2 position 0.098&quot; (2.50mm) " x="-11.43" y="-5.08" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="MANUFACTURER" value="JST Sales America Inc. " x="-11.43" y="-5.08" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="MPN" value="B2B-XH-A(LF)(SN) " x="-11.43" y="-5.08" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="NAME" x="64.77" y="22.86" size="1" layer="25" rot="R270" align="center"/>
+<attribute name="OPERATING_TEMPERATURE" value="-25°C ~ 85°C" x="-11.43" y="-5.08" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="PART_STATUS" value="ACTIVE" x="-11.43" y="-5.08" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="PITCH" value="0.098&quot; (2.50mm) " x="-11.43" y="-5.08" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="ROHS_COMPLIANCE" value="ROHS3 Compliant " x="-11.43" y="-5.08" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="SERIES" value="XH" x="-11.43" y="-5.08" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="SUB_CATEGORY" value="Rectangular Connectors " x="-11.43" y="-5.08" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="TYPE" value="Header, Male Pin, Board to Cable/Wire, Through Hole" x="-11.43" y="-5.08" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="VALUE" x="55.88" y="22.86" size="1" layer="27" rot="R270" align="center" display="off"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="SW_PWR" library="WeekendMaker Electronics Library" library_urn="urn:adsk.wipprod:fs.file:vf.-S9Fr4FHTpijoftr6WOGPw" package="B2B-XH-A" package3d_urn="urn:adsk.wipprod:fs.file:vf.nwZSZiPaTsqPTaZ-Vv9_oA?version=3" value="JST-XH-2PIN" x="60.96" y="31.75" smashed="yes" rot="R270">
+<attribute name="CATEGORY" value="Header " x="-11.43" y="-7.62" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="DESCRIPTION" value="Connector Header Through Hole 2 position 0.098&quot; (2.50mm) " x="-11.43" y="-7.62" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="MANUFACTURER" value="JST Sales America Inc. " x="-11.43" y="-7.62" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="MPN" value="B2B-XH-A(LF)(SN) " x="-11.43" y="-7.62" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="NAME" x="64.77" y="30.48" size="1" layer="25" rot="R270" align="center"/>
+<attribute name="OPERATING_TEMPERATURE" value="-25°C ~ 85°C" x="-11.43" y="-7.62" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="PART_STATUS" value="ACTIVE" x="-11.43" y="-7.62" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="PITCH" value="0.098&quot; (2.50mm) " x="-11.43" y="-7.62" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="ROHS_COMPLIANCE" value="ROHS3 Compliant " x="-11.43" y="-7.62" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="SERIES" value="XH" x="-11.43" y="-7.62" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="SUB_CATEGORY" value="Rectangular Connectors " x="-11.43" y="-7.62" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="TYPE" value="Header, Male Pin, Board to Cable/Wire, Through Hole" x="-11.43" y="-7.62" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="VALUE" x="55.88" y="30.48" size="1" layer="27" rot="R270" align="center" display="off"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="TB1" library="WeekendMaker Electronics Library" library_urn="urn:adsk.wipprod:fs.file:vf.-S9Fr4FHTpijoftr6WOGPw" package="SHIELD_ARDUINO_NANO_HEADERS" package3d_urn="urn:adsk.wipprod:fs.file:vf.88anXwpaTCqtojHtpr3EMw?version=2" value="ARDUINO_NANOSHIELD_ARDUINO_NANO_HEADERS" x="45.72" y="21.59" smashed="yes">
+<attribute name="NAME" x="36.52" y="43.49" size="1.778" layer="25" display="off"/>
+<attribute name="VALUE" x="46.58" y="13.13" size="1.778" layer="27" rot="R90"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+<pad name="3">
+</pad>
+<pad name="4">
+</pad>
+<pad name="5">
+</pad>
+<pad name="6">
+</pad>
+<pad name="7">
+</pad>
+<pad name="8">
+</pad>
+<pad name="9">
+</pad>
+<pad name="10">
+</pad>
+<pad name="11">
+</pad>
+<pad name="12">
+</pad>
+<pad name="13">
+</pad>
+<pad name="14">
+</pad>
+<pad name="15">
+</pad>
+<pad name="16">
+</pad>
+<pad name="17">
+</pad>
+<pad name="18">
+</pad>
+<pad name="19">
+</pad>
+<pad name="20">
+</pad>
+<pad name="21">
+</pad>
+<pad name="22">
+</pad>
+<pad name="23">
+</pad>
+<pad name="24">
+</pad>
+<pad name="25">
+</pad>
+<pad name="26">
+</pad>
+<pad name="27">
+</pad>
+<pad name="28">
+</pad>
+<pad name="29">
+</pad>
+<pad name="30">
+</pad>
+</element>
+<element name="WHITE_1" library="WeekendMaker Electronics Library" library_urn="urn:adsk.wipprod:fs.file:vf.-S9Fr4FHTpijoftr6WOGPw" package="B2B-XH-A" package3d_urn="urn:adsk.wipprod:fs.file:vf.nwZSZiPaTsqPTaZ-Vv9_oA?version=3" value="JST-XH-2PIN" x="16.51" y="6.35" smashed="yes" rot="R90">
+<attribute name="CATEGORY" value="Header " x="88.9" y="55.88" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="DESCRIPTION" value="Connector Header Through Hole 2 position 0.098&quot; (2.50mm) " x="88.9" y="55.88" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MANUFACTURER" value="JST Sales America Inc. " x="88.9" y="55.88" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MPN" value="B2B-XH-A(LF)(SN) " x="88.9" y="55.88" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="NAME" x="12.7" y="7.62" size="1" layer="25" rot="R90" align="center"/>
+<attribute name="OPERATING_TEMPERATURE" value="-25°C ~ 85°C" x="88.9" y="55.88" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="PART_STATUS" value="ACTIVE" x="88.9" y="55.88" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="PITCH" value="0.098&quot; (2.50mm) " x="88.9" y="55.88" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="ROHS_COMPLIANCE" value="ROHS3 Compliant " x="88.9" y="55.88" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SERIES" value="XH" x="88.9" y="55.88" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SUB_CATEGORY" value="Rectangular Connectors " x="88.9" y="55.88" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="TYPE" value="Header, Male Pin, Board to Cable/Wire, Through Hole" x="88.9" y="55.88" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="VALUE" x="21.59" y="7.62" size="1" layer="27" rot="R90" align="center" display="off"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+<element name="WHITE_2" library="WeekendMaker Electronics Library" library_urn="urn:adsk.wipprod:fs.file:vf.-S9Fr4FHTpijoftr6WOGPw" package="B2B-XH-A" package3d_urn="urn:adsk.wipprod:fs.file:vf.nwZSZiPaTsqPTaZ-Vv9_oA?version=3" value="JST-XH-2PIN" x="16.51" y="13.97" smashed="yes" rot="R90">
+<attribute name="CATEGORY" value="Header " x="88.9" y="73.66" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="DESCRIPTION" value="Connector Header Through Hole 2 position 0.098&quot; (2.50mm) " x="88.9" y="73.66" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MANUFACTURER" value="JST Sales America Inc. " x="88.9" y="73.66" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="MPN" value="B2B-XH-A(LF)(SN) " x="88.9" y="73.66" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="NAME" x="12.7" y="15.24" size="1" layer="25" rot="R90" align="center"/>
+<attribute name="OPERATING_TEMPERATURE" value="-25°C ~ 85°C" x="88.9" y="73.66" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="PART_STATUS" value="ACTIVE" x="88.9" y="73.66" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="PITCH" value="0.098&quot; (2.50mm) " x="88.9" y="73.66" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="ROHS_COMPLIANCE" value="ROHS3 Compliant " x="88.9" y="73.66" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SERIES" value="XH" x="88.9" y="73.66" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="SUB_CATEGORY" value="Rectangular Connectors " x="88.9" y="73.66" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="TYPE" value="Header, Male Pin, Board to Cable/Wire, Through Hole" x="88.9" y="73.66" size="1.778" layer="27" rot="R90" display="off"/>
+<attribute name="VALUE" x="21.59" y="15.24" size="1" layer="27" rot="R90" align="center" display="off"/>
+<pad name="1">
+</pad>
+<pad name="2">
+</pad>
+</element>
+</elements>
+<signals>
+<signal name="3V3">
+<contactref element="TB1" pad="17"/>
+</signal>
+<signal name="AREF">
+<contactref element="TB1" pad="18"/>
+</signal>
+<signal name="GND">
+<contactref element="TB1" pad="4"/>
+<contactref element="TB1" pad="29"/>
+<contactref element="DHT22" pad="3"/>
+<contactref element="SSD1306" pad="1"/>
+<contactref element="SW520D" pad="2"/>
+<contactref element="SW_PWR" pad="2"/>
+<contactref element="SW_MODE" pad="2"/>
+<contactref element="WHITE_1" pad="2"/>
+<contactref element="WHITE_2" pad="2"/>
+<contactref element="RED_1" pad="2"/>
+<contactref element="RED_2" pad="2"/>
+<contactref element="GREEN_1" pad="2"/>
+<contactref element="GREEN_2" pad="2"/>
+<contactref element="BLUE_1" pad="2"/>
+<contactref element="BLUE_2" pad="2"/>
+<wire x1="60.9994" y1="13.7004" x2="60.9994" y2="9.1336" width="0.1524" layer="1"/>
+<wire x1="60.9994" y1="9.1336" x2="60.96" y2="8.81" width="0.1524" layer="1"/>
+<wire x1="60.9994" y1="13.7004" x2="60.96" y2="14.01" width="0.1524" layer="1"/>
+<wire x1="60.6732" y1="22.5078" x2="60.6732" y2="21.8554" width="0.1524" layer="1"/>
+<wire x1="59.6946" y1="23.4864" x2="60.6732" y2="22.5078" width="0.1524" layer="1"/>
+<wire x1="59.6946" y1="28.0532" x2="59.6946" y2="23.4864" width="0.1524" layer="1"/>
+<wire x1="60.6732" y1="29.0318" x2="59.6946" y2="28.0532" width="0.1524" layer="1"/>
+<wire x1="60.6732" y1="21.8554" x2="60.96" y2="21.63" width="0.1524" layer="1"/>
+<wire x1="60.6732" y1="29.0318" x2="60.96" y2="29.25" width="0.1524" layer="1"/>
+<wire x1="60.6732" y1="33.2724" x2="60.6732" y2="36.5344" width="0.1524" layer="16"/>
+<wire x1="59.6946" y1="32.2938" x2="60.6732" y2="33.2724" width="0.1524" layer="16"/>
+<wire x1="59.6946" y1="30.3366" x2="59.6946" y2="32.2938" width="0.1524" layer="16"/>
+<wire x1="60.6732" y1="29.358" x2="59.6946" y2="30.3366" width="0.1524" layer="16"/>
+<wire x1="60.6732" y1="36.5344" x2="60.96" y2="36.83" width="0.1524" layer="16"/>
+<wire x1="60.6732" y1="29.358" x2="60.96" y2="29.25" width="0.1524" layer="16"/>
+<wire x1="60.9994" y1="47.299" x2="60.9994" y2="51.8658" width="0.1524" layer="16"/>
+<wire x1="62.9566" y1="45.3418" x2="60.9994" y2="47.299" width="0.1524" layer="16"/>
+<wire x1="62.9566" y1="38.8178" x2="62.9566" y2="45.3418" width="0.1524" layer="16"/>
+<wire x1="60.9994" y1="36.8606" x2="62.9566" y2="38.8178" width="0.1524" layer="16"/>
+<wire x1="60.9994" y1="51.8658" x2="60.96" y2="52.11" width="0.1524" layer="16"/>
+<wire x1="60.9994" y1="36.8606" x2="60.96" y2="36.83" width="0.1524" layer="16"/>
+<wire x1="57.7374" y1="41.1012" x2="53.4968" y2="36.8606" width="0.1524" layer="16"/>
+<wire x1="57.7374" y1="44.037" x2="57.7374" y2="41.1012" width="0.1524" layer="16"/>
+<wire x1="60.9994" y1="47.299" x2="57.7374" y2="44.037" width="0.1524" layer="16"/>
+<wire x1="53.4968" y1="36.8606" x2="53.34" y2="36.83" width="0.1524" layer="16"/>
+<wire x1="60.6732" y1="15.0052" x2="60.6732" y2="14.0266" width="0.1524" layer="1"/>
+<wire x1="59.6946" y1="15.9838" x2="60.6732" y2="15.0052" width="0.1524" layer="1"/>
+<wire x1="59.6946" y1="20.5506" x2="59.6946" y2="15.9838" width="0.1524" layer="1"/>
+<wire x1="60.6732" y1="21.5292" x2="59.6946" y2="20.5506" width="0.1524" layer="1"/>
+<wire x1="60.6732" y1="14.0266" x2="60.96" y2="14.01" width="0.1524" layer="1"/>
+<wire x1="60.6732" y1="21.5292" x2="60.96" y2="21.63" width="0.1524" layer="1"/>
+<wire x1="16.31" y1="12.3956" x2="16.31" y2="9.1336" width="0.1524" layer="1"/>
+<wire x1="15.0052" y1="13.7004" x2="16.31" y2="12.3956" width="0.1524" layer="1"/>
+<wire x1="15.0052" y1="15.0052" x2="15.0052" y2="13.7004" width="0.1524" layer="1"/>
+<wire x1="16.31" y1="16.31" x2="15.0052" y2="15.0052" width="0.1524" layer="1"/>
+<wire x1="16.31" y1="9.1336" x2="16.51" y2="8.85" width="0.1524" layer="1"/>
+<wire x1="16.31" y1="16.31" x2="16.51" y2="16.47" width="0.1524" layer="1"/>
+<wire x1="17.941" y1="22.5078" x2="16.6362" y2="23.8126" width="0.1524" layer="16"/>
+<wire x1="17.941" y1="17.941" x2="17.941" y2="22.5078" width="0.1524" layer="16"/>
+<wire x1="16.6362" y1="16.6362" x2="17.941" y2="17.941" width="0.1524" layer="16"/>
+<wire x1="16.6362" y1="23.8126" x2="16.51" y2="24.09" width="0.1524" layer="16"/>
+<wire x1="16.6362" y1="16.6362" x2="16.51" y2="16.47" width="0.1524" layer="16"/>
+<wire x1="16.31" y1="35.2296" x2="16.31" y2="31.9676" width="0.1524" layer="1"/>
+<wire x1="15.0052" y1="36.5344" x2="16.31" y2="35.2296" width="0.1524" layer="1"/>
+<wire x1="15.0052" y1="37.8392" x2="15.0052" y2="36.5344" width="0.1524" layer="1"/>
+<wire x1="16.31" y1="39.144" x2="15.0052" y2="37.8392" width="0.1524" layer="1"/>
+<wire x1="16.31" y1="31.9676" x2="16.51" y2="31.71" width="0.1524" layer="1"/>
+<wire x1="16.31" y1="39.144" x2="16.51" y2="39.33" width="0.1524" layer="1"/>
+<wire x1="17.941" y1="45.3418" x2="16.6362" y2="46.6466" width="0.1524" layer="16"/>
+<wire x1="17.941" y1="40.775" x2="17.941" y2="45.3418" width="0.1524" layer="16"/>
+<wire x1="16.6362" y1="39.4702" x2="17.941" y2="40.775" width="0.1524" layer="16"/>
+<wire x1="16.6362" y1="46.6466" x2="16.51" y2="46.95" width="0.1524" layer="16"/>
+<wire x1="16.6362" y1="39.4702" x2="16.51" y2="39.33" width="0.1524" layer="16"/>
+<wire x1="16.6362" y1="53.823" x2="16.6362" y2="54.4754" width="0.1524" layer="16"/>
+<wire x1="17.941" y1="52.5182" x2="16.6362" y2="53.823" width="0.1524" layer="16"/>
+<wire x1="17.941" y1="48.2776" x2="17.941" y2="52.5182" width="0.1524" layer="16"/>
+<wire x1="16.6362" y1="46.9728" x2="17.941" y2="48.2776" width="0.1524" layer="16"/>
+<wire x1="16.6362" y1="54.4754" x2="16.51" y2="54.57" width="0.1524" layer="16"/>
+<wire x1="16.6362" y1="46.9728" x2="16.51" y2="46.95" width="0.1524" layer="16"/>
+<wire x1="16.6362" y1="31.6414" x2="17.941" y2="31.6414" width="0.1524" layer="16"/>
+<wire x1="17.941" y1="31.6414" x2="37.8392" y2="31.6414" width="0.1524" layer="16"/>
+<wire x1="37.8392" y1="31.6414" x2="38.1" y2="31.75" width="0.1524" layer="16"/>
+<wire x1="16.6362" y1="31.6414" x2="16.51" y2="31.71" width="0.1524" layer="16"/>
+<wire x1="16.6362" y1="27.4008" x2="16.6362" y2="24.1388" width="0.1524" layer="16"/>
+<wire x1="17.941" y1="28.7056" x2="16.6362" y2="27.4008" width="0.1524" layer="16"/>
+<wire x1="17.941" y1="31.6414" x2="17.941" y2="28.7056" width="0.1524" layer="16"/>
+<wire x1="16.6362" y1="24.1388" x2="16.51" y2="24.09" width="0.1524" layer="16"/>
+<wire x1="54.4754" y1="51.8658" x2="60.6732" y2="51.8658" width="0.1524" layer="1"/>
+<wire x1="39.7964" y1="37.1868" x2="54.4754" y2="51.8658" width="0.1524" layer="1"/>
+<wire x1="39.7964" y1="33.5986" x2="39.7964" y2="37.1868" width="0.1524" layer="1"/>
+<wire x1="38.1654" y1="31.9676" x2="39.7964" y2="33.5986" width="0.1524" layer="1"/>
+<wire x1="60.6732" y1="51.8658" x2="60.96" y2="52.11" width="0.1524" layer="1"/>
+<wire x1="38.1654" y1="31.9676" x2="38.1" y2="31.75" width="0.1524" layer="1"/>
+</signal>
+<signal name="D2">
+<contactref element="TB1" pad="5"/>
+<contactref element="DHT22" pad="2"/>
+<contactref element="R9" pad="2"/>
+<wire x1="62.9566" y1="8.4812" x2="60.9994" y2="6.524" width="0.1524" layer="1"/>
+<wire x1="62.9566" y1="45.3418" x2="62.9566" y2="8.4812" width="0.1524" layer="1"/>
+<wire x1="60.9994" y1="47.299" x2="62.9566" y2="45.3418" width="0.1524" layer="1"/>
+<wire x1="52.192" y1="47.299" x2="60.9994" y2="47.299" width="0.1524" layer="1"/>
+<wire x1="60.9994" y1="6.524" x2="60.96" y2="6.31" width="0.1524" layer="1"/>
+<wire x1="52.192" y1="47.299" x2="52.0690625" y2="47.544" width="0.1524" layer="1"/>
+<wire x1="51.8658" y1="43.0584" x2="38.1654" y2="29.358" width="0.1524" layer="1"/>
+<wire x1="51.8658" y1="47.299" x2="51.8658" y2="43.0584" width="0.1524" layer="1"/>
+<wire x1="38.1654" y1="29.358" x2="38.1" y2="29.21" width="0.1524" layer="1"/>
+<wire x1="51.8658" y1="47.299" x2="52.0690625" y2="47.544" width="0.1524" layer="1"/>
+</signal>
+<signal name="D13/SCK">
+<contactref element="TB1" pad="16"/>
+<contactref element="R8" pad="2"/>
+<wire x1="34.5772" y1="51.2134" x2="34.5772" y2="57.085" width="0.1524" layer="16"/>
+<wire x1="50.8872" y1="34.9034" x2="34.5772" y2="51.2134" width="0.1524" layer="16"/>
+<wire x1="50.8872" y1="6.1978" x2="50.8872" y2="34.9034" width="0.1524" layer="16"/>
+<wire x1="53.1706" y1="3.9144" x2="50.8872" y2="6.1978" width="0.1524" layer="16"/>
+<wire x1="34.5772" y1="57.085" x2="34.29" y2="57.15" width="0.1524" layer="16"/>
+<wire x1="53.1706" y1="3.9144" x2="53.34" y2="3.81" width="0.1524" layer="16"/>
+</signal>
+<signal name="+5V">
+<contactref element="TB1" pad="27"/>
+<contactref element="DHT22" pad="1"/>
+<contactref element="SSD1306" pad="2"/>
+<contactref element="R9" pad="1"/>
+<wire x1="42.0798" y1="44.6894" x2="42.0798" y2="47.299" width="0.1524" layer="16"/>
+<wire x1="51.5396" y1="35.2296" x2="42.0798" y2="44.6894" width="0.1524" layer="16"/>
+<wire x1="51.5396" y1="33.5986" x2="51.5396" y2="35.2296" width="0.1524" layer="16"/>
+<wire x1="53.1706" y1="31.9676" x2="51.5396" y2="33.5986" width="0.1524" layer="16"/>
+<wire x1="42.0798" y1="47.299" x2="41.9090625" y2="47.544" width="0.1524" layer="16"/>
+<wire x1="53.1706" y1="31.9676" x2="53.34" y2="31.75" width="0.1524" layer="16"/>
+<wire x1="60.6732" y1="4.5668" x2="60.6732" y2="3.9144" width="0.1524" layer="1"/>
+<wire x1="59.0422" y1="6.1978" x2="60.6732" y2="4.5668" width="0.1524" layer="1"/>
+<wire x1="59.0422" y1="37.513" x2="59.0422" y2="6.1978" width="0.1524" layer="1"/>
+<wire x1="60.6732" y1="39.144" x2="59.0422" y2="37.513" width="0.1524" layer="1"/>
+<wire x1="60.6732" y1="3.9144" x2="60.96" y2="3.81" width="0.1524" layer="1"/>
+<wire x1="60.6732" y1="39.144" x2="60.96" y2="39.33" width="0.1524" layer="1"/>
+<wire x1="58.3898" y1="36.8606" x2="53.4968" y2="31.9676" width="0.1524" layer="16"/>
+<wire x1="58.3898" y1="43.7108" x2="58.3898" y2="36.8606" width="0.1524" layer="16"/>
+<wire x1="60.347" y1="45.668" x2="58.3898" y2="43.7108" width="0.1524" layer="16"/>
+<wire x1="61.6518" y1="45.668" x2="60.347" y2="45.668" width="0.1524" layer="16"/>
+<wire x1="62.3042" y1="45.0156" x2="61.6518" y2="45.668" width="0.1524" layer="16"/>
+<wire x1="62.3042" y1="40.775" x2="62.3042" y2="45.0156" width="0.1524" layer="16"/>
+<wire x1="60.9994" y1="39.4702" x2="62.3042" y2="40.775" width="0.1524" layer="16"/>
+<wire x1="53.4968" y1="31.9676" x2="53.34" y2="31.75" width="0.1524" layer="16"/>
+<wire x1="60.9994" y1="39.4702" x2="60.96" y2="39.33" width="0.1524" layer="16"/>
+</signal>
+<signal name="D3">
+<contactref element="TB1" pad="6"/>
+<contactref element="SW520D" pad="1"/>
+<wire x1="60.6732" y1="15.6576" x2="60.6732" y2="16.31" width="0.1524" layer="16"/>
+<wire x1="55.1278" y1="10.1122" x2="60.6732" y2="15.6576" width="0.1524" layer="16"/>
+<wire x1="55.1278" y1="3.262" x2="55.1278" y2="10.1122" width="0.1524" layer="16"/>
+<wire x1="54.1492" y1="2.2834" x2="55.1278" y2="3.262" width="0.1524" layer="16"/>
+<wire x1="52.5182" y1="2.2834" x2="54.1492" y2="2.2834" width="0.1524" layer="16"/>
+<wire x1="40.4488" y1="14.3528" x2="52.5182" y2="2.2834" width="0.1524" layer="16"/>
+<wire x1="40.4488" y1="24.1388" x2="40.4488" y2="14.3528" width="0.1524" layer="16"/>
+<wire x1="38.1654" y1="26.4222" x2="40.4488" y2="24.1388" width="0.1524" layer="16"/>
+<wire x1="60.6732" y1="16.31" x2="60.96" y2="16.51" width="0.1524" layer="16"/>
+<wire x1="38.1654" y1="26.4222" x2="38.1" y2="26.67" width="0.1524" layer="16"/>
+</signal>
+<signal name="D4">
+<contactref element="TB1" pad="7"/>
+<contactref element="SW_PWR" pad="1"/>
+<wire x1="60.9994" y1="34.9034" x2="60.9994" y2="31.9676" width="0.1524" layer="1"/>
+<wire x1="62.3042" y1="36.2082" x2="60.9994" y2="34.9034" width="0.1524" layer="1"/>
+<wire x1="62.3042" y1="45.0156" x2="62.3042" y2="36.2082" width="0.1524" layer="1"/>
+<wire x1="61.6518" y1="45.668" x2="62.3042" y2="45.0156" width="0.1524" layer="1"/>
+<wire x1="57.4112" y1="45.668" x2="61.6518" y2="45.668" width="0.1524" layer="1"/>
+<wire x1="39.7964" y1="28.0532" x2="57.4112" y2="45.668" width="0.1524" layer="1"/>
+<wire x1="39.7964" y1="25.7698" x2="39.7964" y2="28.0532" width="0.1524" layer="1"/>
+<wire x1="38.1654" y1="24.1388" x2="39.7964" y2="25.7698" width="0.1524" layer="1"/>
+<wire x1="60.9994" y1="31.9676" x2="60.96" y2="31.75" width="0.1524" layer="1"/>
+<wire x1="38.1654" y1="24.1388" x2="38.1" y2="24.13" width="0.1524" layer="1"/>
+</signal>
+<signal name="D5">
+<contactref element="TB1" pad="8"/>
+<contactref element="SW_MODE" pad="1"/>
+<wire x1="62.3042" y1="22.5078" x2="60.9994" y2="23.8126" width="0.1524" layer="16"/>
+<wire x1="62.3042" y1="12.0694" x2="62.3042" y2="22.5078" width="0.1524" layer="16"/>
+<wire x1="55.7802" y1="5.5454" x2="62.3042" y2="12.0694" width="0.1524" layer="16"/>
+<wire x1="55.7802" y1="2.9358" x2="55.7802" y2="5.5454" width="0.1524" layer="16"/>
+<wire x1="54.4754" y1="1.631" x2="55.7802" y2="2.9358" width="0.1524" layer="16"/>
+<wire x1="52.192" y1="1.631" x2="54.4754" y2="1.631" width="0.1524" layer="16"/>
+<wire x1="39.7964" y1="14.0266" x2="52.192" y2="1.631" width="0.1524" layer="16"/>
+<wire x1="39.7964" y1="19.8982" x2="39.7964" y2="14.0266" width="0.1524" layer="16"/>
+<wire x1="38.1654" y1="21.5292" x2="39.7964" y2="19.8982" width="0.1524" layer="16"/>
+<wire x1="60.9994" y1="23.8126" x2="60.96" y2="24.13" width="0.1524" layer="16"/>
+<wire x1="38.1654" y1="21.5292" x2="38.1" y2="21.59" width="0.1524" layer="16"/>
+</signal>
+<signal name="D6">
+<contactref element="TB1" pad="9"/>
+<contactref element="R1" pad="2"/>
+<wire x1="34.251" y1="9.4598" x2="34.251" y2="3.9144" width="0.1524" layer="16"/>
+<wire x1="32.9462" y1="10.7646" x2="34.251" y2="9.4598" width="0.1524" layer="16"/>
+<wire x1="32.9462" y1="14.0266" x2="32.9462" y2="10.7646" width="0.1524" layer="16"/>
+<wire x1="37.8392" y1="18.9196" x2="32.9462" y2="14.0266" width="0.1524" layer="16"/>
+<wire x1="34.251" y1="3.9144" x2="34.29" y2="3.81" width="0.1524" layer="16"/>
+<wire x1="37.8392" y1="18.9196" x2="38.1" y2="19.05" width="0.1524" layer="16"/>
+</signal>
+<signal name="D7">
+<contactref element="TB1" pad="10"/>
+<contactref element="R2" pad="2"/>
+<wire x1="34.5772" y1="13.048" x2="34.5772" y2="11.7432" width="0.1524" layer="16"/>
+<wire x1="37.8392" y1="16.31" x2="34.5772" y2="13.048" width="0.1524" layer="16"/>
+<wire x1="34.5772" y1="11.7432" x2="34.29" y2="11.43" width="0.1524" layer="16"/>
+<wire x1="37.8392" y1="16.31" x2="38.1" y2="16.51" width="0.1524" layer="16"/>
+</signal>
+<signal name="D8">
+<contactref element="TB1" pad="11"/>
+<contactref element="R3" pad="2"/>
+<wire x1="34.5772" y1="17.2886" x2="34.5772" y2="18.9196" width="0.1524" layer="1"/>
+<wire x1="37.8392" y1="14.0266" x2="34.5772" y2="17.2886" width="0.1524" layer="1"/>
+<wire x1="34.5772" y1="18.9196" x2="34.29" y2="19.05" width="0.1524" layer="1"/>
+<wire x1="37.8392" y1="14.0266" x2="38.1" y2="13.97" width="0.1524" layer="1"/>
+</signal>
+<signal name="D9">
+<contactref element="TB1" pad="12"/>
+<contactref element="R4" pad="2"/>
+<wire x1="34.251" y1="20.8768" x2="34.251" y2="26.4222" width="0.1524" layer="1"/>
+<wire x1="32.9462" y1="19.572" x2="34.251" y2="20.8768" width="0.1524" layer="1"/>
+<wire x1="32.9462" y1="16.6362" x2="32.9462" y2="19.572" width="0.1524" layer="1"/>
+<wire x1="37.8392" y1="11.7432" x2="32.9462" y2="16.6362" width="0.1524" layer="1"/>
+<wire x1="34.251" y1="26.4222" x2="34.29" y2="26.67" width="0.1524" layer="1"/>
+<wire x1="37.8392" y1="11.7432" x2="38.1" y2="11.43" width="0.1524" layer="1"/>
+</signal>
+<signal name="D10">
+<contactref element="TB1" pad="13"/>
+<contactref element="R5" pad="2"/>
+<wire x1="34.251" y1="29.6842" x2="34.251" y2="34.251" width="0.1524" layer="1"/>
+<wire x1="31.6414" y1="27.0746" x2="34.251" y2="29.6842" width="0.1524" layer="1"/>
+<wire x1="31.6414" y1="12.0694" x2="31.6414" y2="27.0746" width="0.1524" layer="1"/>
+<wire x1="34.5772" y1="9.1336" x2="31.6414" y2="12.0694" width="0.1524" layer="1"/>
+<wire x1="37.8392" y1="9.1336" x2="34.5772" y2="9.1336" width="0.1524" layer="1"/>
+<wire x1="34.251" y1="34.251" x2="34.29" y2="34.29" width="0.1524" layer="1"/>
+<wire x1="37.8392" y1="9.1336" x2="38.1" y2="8.89" width="0.1524" layer="1"/>
+</signal>
+<signal name="D11/MOSI">
+<contactref element="TB1" pad="14"/>
+<contactref element="R6" pad="2"/>
+<wire x1="34.5772" y1="35.882" x2="34.5772" y2="41.7536" width="0.1524" layer="1"/>
+<wire x1="35.882" y1="34.5772" x2="34.5772" y2="35.882" width="0.1524" layer="1"/>
+<wire x1="35.882" y1="30.3366" x2="35.882" y2="34.5772" width="0.1524" layer="1"/>
+<wire x1="32.2938" y1="26.7484" x2="35.882" y2="30.3366" width="0.1524" layer="1"/>
+<wire x1="32.2938" y1="15.3314" x2="32.2938" y2="26.7484" width="0.1524" layer="1"/>
+<wire x1="36.2082" y1="11.417" x2="32.2938" y2="15.3314" width="0.1524" layer="1"/>
+<wire x1="36.2082" y1="8.155" x2="36.2082" y2="11.417" width="0.1524" layer="16"/>
+<wire x1="37.8392" y1="6.524" x2="36.2082" y2="8.155" width="0.1524" layer="16"/>
+<wire x1="34.5772" y1="41.7536" x2="34.29" y2="41.91" width="0.1524" layer="1"/>
+<wire x1="37.8392" y1="6.524" x2="38.1" y2="6.35" width="0.1524" layer="16"/>
+<via x="36.2082" y="11.417" extent="1-16" drill="0.35">
+</via>
+</signal>
+<signal name="D12/MISO">
+<contactref element="TB1" pad="15"/>
+<contactref element="R7" pad="2"/>
+<wire x1="34.251" y1="43.7108" x2="34.251" y2="49.2562" width="0.1524" layer="1"/>
+<wire x1="30.989" y1="40.4488" x2="34.251" y2="43.7108" width="0.1524" layer="1"/>
+<wire x1="30.989" y1="10.7646" x2="30.989" y2="40.4488" width="0.1524" layer="1"/>
+<wire x1="37.8392" y1="3.9144" x2="30.989" y2="10.7646" width="0.1524" layer="1"/>
+<wire x1="34.251" y1="49.2562" x2="34.29" y2="49.53" width="0.1524" layer="1"/>
+<wire x1="37.8392" y1="3.9144" x2="38.1" y2="3.81" width="0.1524" layer="1"/>
+</signal>
+<signal name="A4">
+<contactref element="TB1" pad="23"/>
+<contactref element="SSD1306" pad="4"/>
+<wire x1="60.6732" y1="43.3846" x2="60.6732" y2="44.037" width="0.1524" layer="16"/>
+<wire x1="59.0422" y1="41.7536" x2="60.6732" y2="43.3846" width="0.1524" layer="16"/>
+<wire x1="59.0422" y1="27.4008" x2="59.0422" y2="41.7536" width="0.1524" layer="16"/>
+<wire x1="53.4968" y1="21.8554" x2="59.0422" y2="27.4008" width="0.1524" layer="16"/>
+<wire x1="60.6732" y1="44.037" x2="60.96" y2="44.33" width="0.1524" layer="16"/>
+<wire x1="53.4968" y1="21.8554" x2="53.34" y2="21.59" width="0.1524" layer="16"/>
+</signal>
+<signal name="A5">
+<contactref element="TB1" pad="24"/>
+<contactref element="SSD1306" pad="3"/>
+<wire x1="60.6732" y1="41.1012" x2="60.6732" y2="41.7536" width="0.1524" layer="1"/>
+<wire x1="55.1278" y1="35.5558" x2="60.6732" y2="41.1012" width="0.1524" layer="1"/>
+<wire x1="55.1278" y1="25.7698" x2="55.1278" y2="35.5558" width="0.1524" layer="1"/>
+<wire x1="53.4968" y1="24.1388" x2="55.1278" y2="25.7698" width="0.1524" layer="1"/>
+<wire x1="60.6732" y1="41.7536" x2="60.96" y2="41.83" width="0.1524" layer="1"/>
+<wire x1="53.4968" y1="24.1388" x2="53.34" y2="24.13" width="0.1524" layer="1"/>
+</signal>
+<signal name="N$1">
+<contactref element="R2" pad="1"/>
+<contactref element="WHITE_2" pad="1"/>
+<wire x1="21.8554" y1="13.7004" x2="16.6362" y2="13.7004" width="0.1524" layer="1"/>
+<wire x1="23.8126" y1="11.7432" x2="21.8554" y2="13.7004" width="0.1524" layer="1"/>
+<wire x1="16.6362" y1="13.7004" x2="16.51" y2="13.97" width="0.1524" layer="1"/>
+<wire x1="23.8126" y1="11.7432" x2="24.13" y2="11.43" width="0.1524" layer="1"/>
+</signal>
+<signal name="N$2">
+<contactref element="R1" pad="1"/>
+<contactref element="WHITE_1" pad="1"/>
+<wire x1="21.5292" y1="6.1978" x2="16.6362" y2="6.1978" width="0.1524" layer="1"/>
+<wire x1="23.8126" y1="3.9144" x2="21.5292" y2="6.1978" width="0.1524" layer="1"/>
+<wire x1="16.6362" y1="6.1978" x2="16.51" y2="6.35" width="0.1524" layer="1"/>
+<wire x1="23.8126" y1="3.9144" x2="24.13" y2="3.81" width="0.1524" layer="1"/>
+</signal>
+<signal name="N$3">
+<contactref element="R3" pad="1"/>
+<contactref element="RED_1" pad="1"/>
+<wire x1="21.5292" y1="21.5292" x2="16.6362" y2="21.5292" width="0.1524" layer="1"/>
+<wire x1="23.8126" y1="19.2458" x2="21.5292" y2="21.5292" width="0.1524" layer="1"/>
+<wire x1="16.6362" y1="21.5292" x2="16.51" y2="21.59" width="0.1524" layer="1"/>
+<wire x1="23.8126" y1="19.2458" x2="24.13" y2="19.05" width="0.1524" layer="1"/>
+</signal>
+<signal name="N$4">
+<contactref element="R4" pad="1"/>
+<contactref element="RED_2" pad="1"/>
+<wire x1="21.5292" y1="29.0318" x2="16.6362" y2="29.0318" width="0.1524" layer="1"/>
+<wire x1="23.8126" y1="26.7484" x2="21.5292" y2="29.0318" width="0.1524" layer="1"/>
+<wire x1="16.6362" y1="29.0318" x2="16.51" y2="29.21" width="0.1524" layer="1"/>
+<wire x1="23.8126" y1="26.7484" x2="24.13" y2="26.67" width="0.1524" layer="1"/>
+</signal>
+<signal name="N$5">
+<contactref element="R5" pad="1"/>
+<contactref element="GREEN_1" pad="1"/>
+<wire x1="21.8554" y1="36.5344" x2="16.6362" y2="36.5344" width="0.1524" layer="1"/>
+<wire x1="23.8126" y1="34.5772" x2="21.8554" y2="36.5344" width="0.1524" layer="1"/>
+<wire x1="16.6362" y1="36.5344" x2="16.51" y2="36.83" width="0.1524" layer="1"/>
+<wire x1="23.8126" y1="34.5772" x2="24.13" y2="34.29" width="0.1524" layer="1"/>
+</signal>
+<signal name="N$6">
+<contactref element="R6" pad="1"/>
+<contactref element="GREEN_2" pad="1"/>
+<wire x1="21.5292" y1="44.3632" x2="16.6362" y2="44.3632" width="0.1524" layer="1"/>
+<wire x1="23.8126" y1="42.0798" x2="21.5292" y2="44.3632" width="0.1524" layer="1"/>
+<wire x1="16.6362" y1="44.3632" x2="16.51" y2="44.45" width="0.1524" layer="1"/>
+<wire x1="23.8126" y1="42.0798" x2="24.13" y2="41.91" width="0.1524" layer="1"/>
+</signal>
+<signal name="N$7">
+<contactref element="R7" pad="1"/>
+<contactref element="BLUE_1" pad="1"/>
+<wire x1="21.5292" y1="51.8658" x2="16.6362" y2="51.8658" width="0.1524" layer="1"/>
+<wire x1="23.8126" y1="49.5824" x2="21.5292" y2="51.8658" width="0.1524" layer="1"/>
+<wire x1="16.6362" y1="51.8658" x2="16.51" y2="52.07" width="0.1524" layer="1"/>
+<wire x1="23.8126" y1="49.5824" x2="24.13" y2="49.53" width="0.1524" layer="1"/>
+</signal>
+<signal name="N$8">
+<contactref element="R8" pad="1"/>
+<contactref element="BLUE_2" pad="1"/>
+<wire x1="26.4222" y1="54.8016" x2="60.6732" y2="54.8016" width="0.1524" layer="1"/>
+<wire x1="24.1388" y1="57.085" x2="26.4222" y2="54.8016" width="0.1524" layer="1"/>
+<wire x1="60.6732" y1="54.8016" x2="60.96" y2="54.61" width="0.1524" layer="1"/>
+<wire x1="24.1388" y1="57.085" x2="24.13" y2="57.15" width="0.1524" layer="1"/>
+</signal>
+</signals>
+<mfgpreviewcolors>
+<mfgpreviewcolor name="soldermaskcolor" color="0xC8008000"/>
+<mfgpreviewcolor name="silkscreencolor" color="0xFFFEFEFE"/>
+<mfgpreviewcolor name="backgroundcolor" color="0xFF282828"/>
+<mfgpreviewcolor name="coppercolor" color="0xFFFFBF00"/>
+<mfgpreviewcolor name="substratecolor" color="0xFF786E46"/>
+</mfgpreviewcolors>
+</board>
+</drawing>
+<compatibility>
+<note version="8.2" severity="warning">
+Since Version 8.2, EAGLE supports online libraries. The ids
+of those online libraries will not be understood (or retained)
+with this version.
+</note>
+<note version="8.3" severity="warning">
+Since Version 8.3, EAGLE supports URNs for individual library
+assets (packages, symbols, and devices). The URNs of those assets
+will not be understood (or retained) with this version.
+</note>
+<note version="8.3" severity="warning">
+Since Version 8.3, EAGLE supports the association of 3D packages
+with devices in libraries, schematics, and board files. Those 3D
+packages will not be understood (or retained) with this version.
+</note>
+<note version="9.7" minversion="9.7.0" severity="warning">
+Since Version 9.7.0 new layer stackup definition has been added,
+which will not be loaded with this version.
+</note>
+<note version="9.7" minversion="9.7.0" severity="warning">
+Since Version 9.7.0 new active CAMJOB file name has been added,
+which will not be loaded with this version.
+</note>
+<note version="9.7" minversion="9.7.0" severity="warning">
+Since Version 9.7.0 board construction lines has been added,
+which will not be loaded with this version.
+</note>
+<note version="9.7" minversion="9.7.0" severity="warning">
+Since Version 9.7.0 new design rule definitions have been added,
+which will not be loaded with this version.
+</note>
+</compatibility>
+</eagle>

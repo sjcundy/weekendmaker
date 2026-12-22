@@ -1,0 +1,9 @@
+[Unit]
+Description=Bidirectional RetroPie ROM sync with OneDrive
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=pi
+ExecStart=/home/pi/bin/retropie-sync.sh

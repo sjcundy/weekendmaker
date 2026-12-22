@@ -1,0 +1,21 @@
+Component,Qty,Board reference,Optional
+WM WLED PCB,1,WLED Controller,no
+JST-XH-2PIN Male (Opt),1,SW1,yes
+JST-XH-3PIN Male (1xOpt),2,"LED, SW2|PIR",1 of 2
+TERM-BLK-2P,1,DC1 Power,no
+MP1584 Buck Converter,1,MP1584,no
+Headers - 2PIN,4,MP1584,no
+Resistor - 0805 - 150ohm,1,R1,no
+Capacitor - Radial - 1000uF,1,C1,no
+Capacitor - 0805 - 0.1uF,3,"C2,C3,C4",no
+Capacitor - 0805 - 10uF,1,C5,no
+WeMos D1 Mini - ESP8266,1,WEMOS_D1_Mini,no
+SMD - SN74AHCT125DR,1,SN74,no
+JST-XH-2PIN Fem (Opt),1,,yes
+JST-XH-3PIN Fem (1xOpt),2,,1 of 2
+Momentary Push Btn (Opt),2,,yes
+PIR (Opt - Replace 1x Btn),1,,yes
+DC Plug,1,,no
+WS2812B LED Strip (62max),1,,no
+20AWG Cable (Power/LED),5,,no
+22AWG Cable (Opt Btn/PIR),5,,yes

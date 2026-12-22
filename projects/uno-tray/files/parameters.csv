@@ -1,0 +1,5 @@
+bb_width,mm,164.75 mm
+bb_height,mm,8.5 mm
+clearance,mm,max_clearance / 2
+thickness,mm,2.4 mm
+max_clearance,mm,0.7 mm

@@ -1,0 +1,9 @@
+[Unit]
+Description=RetroPie config and save backup to OneDrive
+After=network-online.target retropie-scrape.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=pi
+ExecStart=/home/pi/bin/retropie-backup.sh

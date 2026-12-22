@@ -1,0 +1,25 @@
+﻿Factory pin,Function,Factory colour in my sheet,Factory colour on Toyota diagram,My plug and pin,My wire colour,AWG,Goes to,Label I printed,Note
+R1A-01,Amplifier turn-on,P-L (Pink-Blue),P-L,10P-01,Blue,20,S11-01,AMP+ (P-L: R1A-1),Turns on external amplifier
+R1A-02,ILL+ (Illumination Dimmer +),G (Green),not on this diagram,10P-02,White,20,J2-4,ILL+ (G: R1A-2),From tail-light control to radio illumination Dash Light Dimmer Circuit
+R1A-03,B+ (Power),L-O (Blue-Orange),L-O,10P-03,Yellow,16,S11-03,B+ (L-O: R1A-3),Battery constant (memory)
+R1A-04,MUTE,B (Black),B,10P-05,Black,20,S11-04,MUTE (B: R1A-4),
+R1A-05,Front left + low level,W (White),W,6P-1,White,20,S11-05,FL+ LOW (W: R1A-5),To Amp
+R1A-06,Front right + low level,R (Red),R,6P-2,Blue,20,S11-06,FR+ LOW (R: R1A-6),To Amp
+R1A-07,ANT (Antenna) +,B-R (Black-Red),G-B,10P-06,Blue,20,,ANT+ (B-R: R1A-7),"Power antenna trigger. My sheet gives S11-07 here, but Toyota shows S11-7 as the accessory feed"
+R1A-08,ILL- (Illumination Dimmer -),W-G (White-Green),not on this diagram,10P-07,Black,20,R4-3 (J/B-3->3C->I7),ILL- (W-G: R1A-8),Illumination Ground
+R1A-09,ACC (Accessory Power),GR-R (Gray-Red),GR-R,10P-08,Blue,16,S11-09,ACC (GR-R: R1A-9),Ignition-switched power
+R1A-10,Ground (main),BR (Brown),BR,10P-04,Black,16,S11-10,GND MAIN (BR: R1A-10),Primary chassis ground
+R1A-11,Ground (secondary signal ground),G (Green),G,6P-3,Green,20,S11-11,GND SIG (G: R1A-11),Secondary chassis ground (amp/radio shared)
+R1A-12,Beep,Y (Yellow),Y,10P-10,Yellow,20,S11-12,BEEP (Y: R1A-12),Key/alert chime
+R1A-13,Rear left + low level,BR (Brown),BR,6P-4,Green,20,S11-13,RL+ LOW (BR: R1A-13),To Amp
+R1A-14,Rear right + low level,L (Blue),L,6P-5,Orange,20,S11-14,RR+ LOW (L: R1A-14),To Amp
+S10-01,Front right + speaker level,LG (Light Green,LG,8P-2,Blue,18,IJ1 (B17),FR+ HIGH (L: S10-1),"Junction: Passenger kick panel, Splice: Driver Door entry. The colour code on my label belongs to the other wire of this pair"
+S10-02,Front left + speaker level,P (Pink),P,8P-1,White,18,(B22) IF1 (B14),FL+ HIGH (V: S10-2),"Junction: Driver kick panel, Splice: Driver Firewall/Passenger Door Entry. The colour code on my label belongs to the other wire of this pair"
+S10-03,Rear right + speaker level,R (Red),R,8P-4,Orange,18,(B21),RR+ HIGH (W: S10-3),Splice: Center Firewall. The colour code on my label belongs to the other wire of this pair
+S10-04,Rear left + speaker level,B (Black),B,8P-3,Green,18,IE4,RL+ HIGH (Y: S10-4),Junction: Driver kick panel. The colour code on my label belongs to the other wire of this pair
+S10-05,Front right - speaker level,L (Blue),L,8P-6,Black,18,(B22) IJ1 (B17),FR- HIGH (L-G: S10-5),"Junction: Passenger kick panel, Splice: Driver Firewall/Driver Door Entry. The colour code on my label belongs to the other wire of this pair"
+S10-06,Front left - speaker level,V (Violet),V,8P-5,Black,18,(B22) IF1 (B14),FL- HIGH (P: S10-6),"Junction: Driver kick panel, Splice: Driver Firewall/Passenger Door Entry. The colour code on my label belongs to the other wire of this pair"
+S10-07,E (Ground),BR (Brown),BR,,,16,,GND MAIN,
+S10-08,B+ (battery feed to the amplifier),L-G (Blue-Green),R,,,16,,B+,Toyota shows red. My main sheet says blue-green
+S10-09,Rear right - speaker level,W (White),W,8P-8,Black,18,(B21),RR- HIGH (R: S10-9),Splice: Center Firewall. The colour code on my label belongs to the other wire of this pair
+S10-10,Rear left - speaker level,Y (Yellow),Y,8P-7,Black,18,(B22) IE4,RL- HIGH (B: S10-10),Junction: Driver kick panel. The colour code on my label belongs to the other wire of this pair

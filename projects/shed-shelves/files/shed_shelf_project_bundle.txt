@@ -1,0 +1,95 @@
+
+Project: 8x12 Shed Shelving Build (Three Shelves, Heavy Duty)
+
+---
+
+Bill of Materials (BOM)
+
+Lumber:
+- 2x4x8' SPF Studs: 18 pieces
+- 3/4" Plywood Sheets (4x8'): 3 sheets
+
+Screws:
+- 3" Construction Screws (e.g., #9 or #10 wood screws): 1–2 lb box
+- 1-5/8" Wood Screws (e.g., #8 wood screws): 1 lb box
+
+Tools Required:
+- Drill/Driver
+- 1/8" Drill Bit (for pilot holes)
+- Circular Saw/Table Saw (for plywood cuts)
+- Tape Measure
+- Carpenter's Square
+- Pencil/Marker
+- Level
+
+---
+
+Cut List
+
+Per Shelf:
+- 2 pcs - 2x4 @ 89" (Front and Rear Rails)
+- 2 pcs - 2x4 @ 33" (Side Rails)
+- 5 pcs - 2x4 @ 33" (Cross Supports)
+- 1 pcs - 3/4" Plywood @ 89" x 36" (Shelf Top)
+
+Ledgers (shared among shelves):
+- 1 pcs - 2x4 @ 89" (Back Ledger per shelf)
+- 2 pcs - 2x4 @ 36" (Side Ledgers per shelf)
+
+Multiply frame parts by 3 shelves.
+
+---
+
+Assembly Instructions
+
+Step 1: Build Shelf Frames
+- Assemble a rectangle using two 89" 2x4s (front and back) and two 33" 2x4s (sides).
+- Insert five 33" 2x4 cross supports between front and back rails, spaced approximately 16" on center.
+- Attach all joints with 5 screws per connection:
+  - 2 screws through top edge
+  - 2 screws through bottom edge
+  - 1 screw centered between top and bottom screws
+
+Step 2: Install Ledgers
+- Attach a 2x4 ledger horizontally to the shed studs at shelf height.
+- Use 2 screws into each wall stud through the ledger.
+- Optional: Install side ledgers on left and right walls (2x4 @ 36" each).
+
+Step 3: Mount Shelf Frames
+- Place shelf frames on top of the ledgers.
+- Attach shelf frames to shed studs with 2 screws per stud through the rear and sides.
+
+Step 4: Attach Plywood Tops
+- Place cut plywood sheets (89"x36") on top of each frame.
+- Secure plywood to the frame with 1-5/8" wood screws:
+  - Screw every 8-12" along edges
+  - Add one or two rows of screws across the middle cross supports.
+
+Step 5: Pre-Drilling Tips
+- For 2x4 framing joints: Pre-drill 1/8" pilot holes to avoid splitting wood.
+- No need to pre-drill for plywood to frame unless working with very dense plywood.
+
+---
+
+Summary of Fastener Use
+Task | Screw Size | Quantity
+- Frame joints (corners + cross braces) | 3" screws | 5 per joint
+- Ledger board to wall studs | 3" screws | 2 per stud
+- Shelf frame to wall studs | 3" screws | 2 per stud
+- Plywood top to frame | 1-5/8" screws | 1 every 8-12" around edges and supports
+
+---
+
+Plywood Cutting Layout:
+- Each 4x8 sheet will yield one shelf top (89"x36") with a strip of scrap leftover.
+- Total: 3 full plywood sheets needed.
+
+2x4 Cutting Layout:
+- First 6 boards: Each cut once at 89" (one cut per board).
+- Remaining boards: Cut into two pieces of 33" each (with some scrap remaining).
+
+(See included diagrams for visual layout.)
+
+---
+
+End of Document

@@ -1,0 +1,41 @@
+$PACKAGES
+'CAP-SMD_BD6.3-L6.6-W6.6-FD' ! 'CAP-SMD_BD6.3-L6.6-W6.6-FD' ! 100uF ; C1 
+,
+        'CONN-TH_3P-P3.50_KF396R-3.5-3P' ! 'CONN-TH_3P-P3.50_KF396R-3.5-3P' ! '{Value}' ,
+        ; J1 J2 
+'SMB_L4.3-W3.6-LS5.3-RD' ! 'SMB_L4.3-W3.6-LS5.3-RD' ! '{Value}' ; D1 
+'SMB_L4.4-W3.6-LS5.3-BI' ! 'SMB_L4.4-W3.6-LS5.3-BI' ! '{Value}' ; D2 
+,
+        'SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL' ! 'SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL' ! '{Value}' ,
+        ; U1 
+,
+        'SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR' ! 'SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR' ! '{Value}' ,
+        ; U2 
+'Test-Point-0.5mm' ! 'Test-Point-0.5mm' ! '{Value}' ; TP1 TP2 TP3 TP4 
+,
+        'TO-252-2_L6.6-W6.2-P4.57-LS9.0-BL' ! 'TO-252-2_L6.6-W6.2-P4.57-LS9.0-BL' ! '{Value}' ,
+        ; Q1 
+C0805 ! C0805 ! 100nF ; C2 C5 
+C0805 ! C0805 ! 10nF ; C3 C4 
+R0805 ! R0805 ! '100Ω' ; R6 
+R0805 ! R0805 ! '10kΩ' ; R1 R2 
+R0805 ! R0805 ! '20kΩ' ; R4 
+R0805 ! R0805 ! '22Ω' ; R3 
+R0805 ! R0805 ! '5.6kΩ' ; R5 
+$A_PROPERTIES
+$NETS
+'+5V' ; C5.1 J2.3 TP2.1 U1.2 U1.14 U1.15 U2.5 
+'BUF_OUT' ; R2.1 U2.1 U2.4 
+'DIM_OUT' ; J1.3 Q1.3 R6.1 TP4.1 
+'FREQ_CT' ; C3.1 U1.5 
+'FREQ_RT' ; R5.1 U1.6 
+'POT_WIPER' ; J2.2 U2.3 
+'PWM_OUT' ; R3.1 U1.9 
+DTC ; R2.2 R4.1 U1.4 
+GATE ; Q1.1 R1.1 R3.2 TP1.1 
+GND ; C1.2 C2.2 C3.2 C4.2 C5.2 D1.2 D2.1 J1.2 J2.1 Q1.2 R1.2 R4.2 R5.2 TP3.1 ,
+        U1.1 U1.3 U1.7 U1.13 U1.16 U2.2 
+SNUB ; C4.1 R6.2 
+VCC ; C1.1 C2.1 D1.1 D2.2 J1.1 U1.8 U1.12 
+$SCHEDULE
+$END
