@@ -42,6 +42,7 @@ Newest first in each group. The year is when I finished the work or published th
 - [Piano-playing Santa](projects/piano-santa-repair/README.md): corroded contacts, a broken wire and a hidden button (2026)
 - [Samsung fridge cooling failure](projects/samsung-fridge-cooling/README.md): two wrong guesses, then catching it while it failed (2026)
 - [ASUS Vivobook 16 battery](projects/asus-vivobook-battery/README.md): replacing a laptop battery pack (2026)
+- [Sony Handycam](projects/sony-handycam/README.md): white LCD, failed tape mechanism and clock battery (2026)
 - [Tomy Atomic Pinball](projects/tomy-atomic-pinball/README.md): restoring my childhood game and running it on USB-C (2026)
 
 ### Watches
