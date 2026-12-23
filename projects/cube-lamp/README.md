@@ -102,7 +102,10 @@ My notes say I also connected it to Alexa.
 | [Cube Lamp - ESP32 Base.3mf](files/Cube%20Lamp%20-%20ESP32%20Base.3mf) | Cura project | June 14, 2022 | Bottom base for the ESP32 board |
 | [Cube Lamp - Holocron Lamp Shade.3mf](files/Cube%20Lamp%20-%20Holocron%20Lamp%20Shade.3mf) | Cura project | June 14, 2022 | Holocron cover |
 | [Cube Lamp - Holocron Cover ESP32 WS2812B LED.3mf](files/Cube%20Lamp%20-%20Holocron%20Cover%20ESP32%20WS2812B%20LED.3mf) | 3MF model | June 2022 | All 15 parts together, with no slicer settings. Has the older 100 mm diffuser |
-| Fusion designs: covers v6, and diffuser v3 and v4 | Fusion | June and July 2022 | Editable designs. Left out: private. They have a folder path from my computer saved inside and need a clean export first |
+| [cube-lamp-parts-v4.step](files/cube-lamp-parts-v4.step) | STEP | v4, exported December 23, 2026 | The whole lamp as solid parts, to edit in any CAD program |
+| [cube-lamp-covers-v6.step](files/cube-lamp-covers-v6.step) | STEP | v6, exported December 23, 2026 | The Holocron cover, and a Star Wars cover that may not be finished |
+| [led-channel-early-v3.step](files/led-channel-early-v3.step) | STEP | v3, exported December 23, 2026 | An early LED channel and diffuser. Superseded |
+| Fusion designs: covers v6, and diffuser v3 and v4 | Fusion | June and July 2022 | Left out: private. They have a folder path from my computer saved inside. The STEP files above have the same shapes |
 
 The same print files are on [Printables](https://www.printables.com/model/226037-cube-lamp-holocron-cover).
 

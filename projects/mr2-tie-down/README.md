@@ -103,7 +103,7 @@ I closed the job on June 24, 2026, with the bracket installed and working. I hav
 | [parameters-2026-04-23.csv](files/parameters-2026-04-23.csv) | CSV | April 23, 2026 | Superseded. 250 mm design in 2.0 mm steel. |
 | [tie-down-2mm-assembly-2026-04-23.step](files/tie-down-2mm-assembly-2026-04-23.step) | STEP | April 23, 2026 | Superseded. Both parts in 2.0 mm steel. |
 | [parameters-2026-04-15-superseded.csv](files/parameters-2026-04-15-superseded.csv) | CSV | April 15, 2026 | Superseded. The 195 mm design. Don't build from it. |
-| Fusion model | F3D | v19 | Left out: private. My export holds personal file paths. A clean copy is still to come. |
+| Fusion model | F3D | v19 | Left out: private. It has a folder path from my computer saved inside. The two STEP files above have the same parts. |
 
 The two current STEP files came from the saved v19 model. I haven't compared them with the exact files I uploaded for either order.
 

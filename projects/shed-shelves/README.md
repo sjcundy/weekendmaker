@@ -107,7 +107,8 @@ I compared the plan, both cut drawings and the receipt, and added up the cuts ag
 | [shed_shelf_project_bundle.txt](files/shed_shelf_project_bundle.txt) | Text | April 13, 2025 | The same plan as text, with the screw pattern |
 | [2x4_cutting_layout.png](files/2x4_cutting_layout.png) | PNG | April 13, 2025 | Old 2×4 drawing for 96 inch boards. It has no ledgers. Use the drawing on this page |
 | [plywood_cutting_layout_fixed.png](files/plywood_cutting_layout_fixed.png) | PNG | April 13, 2025 | How to cut each plywood sheet |
-| Shed model, version 13 | Fusion F3D | v13 | Left out: private. The file has private details inside that I can't remove without opening it in Fusion |
+| [shed-8x12-v13.step](files/shed-8x12-v13.step) | STEP | v13, exported December 23, 2026 | The shed and its framing in 3D, for checking the space. It doesn't show all three shelves |
+| Shed model, version 13 | Fusion F3D | v13 | Left out: private. It has private details saved inside |
 
 ## Not recorded
 

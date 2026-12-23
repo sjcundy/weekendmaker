@@ -22,7 +22,7 @@ The factory amplifier in my 1991 MR2 had failed, and the wiring behind the radio
 
 | Item | Exact product and size | Status |
 | --- | --- | --- |
-| Head unit | [Sony XAV-AX3200](https://helpguide.sony.net/ev/xav-ax32/v1/en/contents/TP1000428673.html), 6.95 inch, with Android Auto. Model from memory | Fitted |
+| Head unit | [Sony XAV-AX3200](https://helpguide.sony.net/ev/xav-ax32/v1/en/contents/TP1000428673.html), 6.95 inch, with Android Auto | Fitted |
 | Door speakers | NVX NSP65, 6.5 inch coaxial | Fitted |
 | Rear speakers | NVX NSP35, 3.5 inch coaxial | Fitted |
 | Door tweeters | Factory | Kept |

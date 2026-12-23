@@ -183,12 +183,19 @@ The PCB and schematic agree on all 13 parts, eight nets and 46 pad connections. 
 | [controller-bom.csv](files/controller-bom.csv) | Controller, wiring and strip parts list | Matches PCB v39 |
 | [controller-wiring.md](files/controller-wiring.md) | Connector pinouts and WLED settings | From schematic v21 |
 | [enclosure-parameters-template-v8.csv](files/enclosure-parameters-template-v8.csv) | Enclosure sizes and the formulas behind them | Template v8 |
+| [lightbox-toyota-v12.step](files/lightbox-toyota-v12.step) | Toyota enclosure and faceplate as solid parts, without the circuit board | v12, exported December 23, 2026 |
+| [lightbox-parker-record-label-v5.step](files/lightbox-parker-record-label-v5.step) | Parker Record Label enclosure and faceplate as solid parts, without the circuit board | v5, exported December 23, 2026 |
+| [lightbox-flames-v6.step](files/lightbox-flames-v6.step) | Flames enclosure and faceplate as solid parts, without the circuit board | v6, exported December 23, 2026 |
+| [lightbox-kia-grumpy-cat-v5.step](files/lightbox-kia-grumpy-cat-v5.step) | Kia Grumpy Cat Rev 2 enclosure and faceplate as solid parts, without the circuit board | v5, exported December 23, 2026 |
+| [lightbox-cat-v5.step](files/lightbox-cat-v5.step) | Cat enclosure and faceplate as solid parts, without the circuit board | v5, exported December 23, 2026 |
+| [lightbox-edmonton-oilers-v6.step](files/lightbox-edmonton-oilers-v6.step) | Edmonton Oilers enclosure and faceplate as solid parts, without the circuit board | v6, exported December 23, 2026 |
+| [lightbox-yau-bing-v21.step](files/lightbox-yau-bing-v21.step) | Yau Bing enclosure and faceplate as solid parts, without the circuit board | v21, exported December 23, 2026 |
 
 Left out:
 
-- **Fusion enclosure designs (template and seven boxes):** private. The saved files contain personal computer details and need a clean export.
+- **Fusion enclosure designs (template and seven boxes):** private. They have personal computer details saved inside. The STEP files have the shapes of the seven boxes. The template is only sketches, so its sizes are in the parameters file.
 - **PCB and schematic:** third party. They include library parts whose sharing terms I haven't confirmed.
-- **Artwork files:** third party. The logos and characters belong to their owners.
+- **Separate artwork files:** third party. The faceplates in the STEP files show the same logos and characters, which belong to their owners.
 
 ## Not recorded
 

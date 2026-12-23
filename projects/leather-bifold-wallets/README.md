@@ -223,7 +223,8 @@ Use the first two groups to make a wallet. The rest is the source, the earlier t
 | [six-pocket-holes-base-pocket.svg](files/six-pocket-holes-base-pocket.svg) | SVG | Dec 23, 2023 | Same, right-hand base. Flip it for the left. |
 | [six-pocket-holes-t-pocket.svg](files/six-pocket-holes-t-pocket.svg) | SVG | Dec 23, 2023 | Same |
 | [six-pocket-holes-top-pocket.svg](files/six-pocket-holes-top-pocket.svg) | SVG | Dec 23, 2023 | Same, right-hand pocket. Flip it for the left. |
-| Angled wallet model, version 6 | Fusion | v6 | Left out: private. It has my Autodesk account number saved inside. The SVG pieces above are the same design |
+| [angled-wallet-v6.step](files/angled-wallet-v6.step) | STEP | v6, exported December 23, 2026 | The six angled pieces as solid parts, to edit in any CAD program |
+| Angled wallet model, version 6 | Fusion | v6 | Left out: private. It has my Autodesk account number saved inside. The STEP file above has the same pieces |
 | [six-pocket-wallet-v3.f3d](files/six-pocket-wallet-v3.f3d) | Fusion | v3 | Native model for the six-pocket wallet |
 | [large-wallet-v3.f3d](files/large-wallet-v3.f3d) | Fusion | v3 | A variation of the angled model with the card width and height swapped. I have no record of making one. |
 | [angled-flat-templates-v23.f3d](files/angled-flat-templates-v23.f3d) | Fusion | v23, Sept 30, 2023 | Flat templates and a printed frame |

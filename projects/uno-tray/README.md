@@ -77,8 +77,9 @@ I made two versions. In v4 the breadboard bay is 0.35 mm wider and the Uno sits 
 | [Right v4](files/Right%20-%20Elegoo%20Arduino%20Uno%20R3%20Breadboard%20Workspace%20v4.3mf) | Cura project | v4, May 3, 2022 | Mirror image of the left tray |
 | [Left, earlier](files/Left%20-%20Elegoo%20Arduino%20Uno%20R3%20Breadboard%20Workspace%20-%20earlier.3mf) · [Right, earlier](files/Right%20-%20Elegoo%20Arduino%20Uno%20R3%20Breadboard%20Workspace%20-%20earlier.3mf) | Cura project | May 1, 2022 | Superseded by v4. Saved with 0.12 mm layers |
 | [parameters.csv](files/parameters.csv) | CSV | 2022 | The Fusion parameters: breadboard size, thickness and clearance |
-| Revised Elegoo Arduino Uno Workspace v5.f3d | Fusion | Left out: private | Editable design. This copy has personal details saved in it, so I need to export a clean one |
-| PCB Mount - Elegoo Arduino Uno R3 v3.f3d | Fusion | Left out: private | Separate Uno mount I used as a reference. Same reason |
+| [uno-workspace-v5.step](files/uno-workspace-v5.step) | STEP | v5, exported December 23, 2026 | Both trays as solid parts, to edit in any CAD program |
+| [uno-pcb-mount-v3.step](files/uno-pcb-mount-v3.step) | STEP | v3, exported December 23, 2026 | Separate Uno mount I used as a reference, with its screws |
+| Fusion designs for both | Fusion | Left out: private | They have personal details saved in them. The STEP files have the same shapes |
 
 I also posted the tray on [Printables](https://www.printables.com/model/183371-elegoo-arduino-uno-r3-and-breadboard-workspace) and [Thangs](https://thangs.com/designer/sjcundy/3d-model/Elegoo%20Arduino%20Uno%20R3%20and%20Breadboard%20Workspace-64496).
 

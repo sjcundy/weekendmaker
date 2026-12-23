@@ -151,7 +151,8 @@ Mine is still good, and the buttons work through the leather. I don't have a rec
 | [case-outline.svg](files/case-outline.svg) | SVG, 54.85 × 109.30 mm | Mar 2, 2024 | Outline, stitch holes, fob line and strap slot. It also has a second outline without the tab. Delete that one before cutting. |
 | [strap.svg](files/strap.svg) | SVG, 20 × 120 mm | Mar 2, 2024 | Strap outline, three holes and a decorative line 3 mm in |
 | [key-fob-model-v12.f3d](files/key-fob-model-v12.f3d) | Fusion | v12, exported December 23, 2026 | My model of the fob, editable |
-| Mould model | Fusion | v5 | Left out: private. It has a photo with location data saved inside |
+| [key-fob-mould-v5.step](files/key-fob-mould-v5.step) | STEP | v5, exported December 23, 2026 | The mould and the fob shape, as solid parts |
+| Mould model | Fusion | v5 | Left out: private. It has a photo with location data saved inside. The STEP file has the same shapes |
 
 ## Not recorded
 
