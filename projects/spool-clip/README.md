@@ -12,7 +12,7 @@ My filament rolls could just sit on an old DVD shelf, but I wanted a steadier pl
 - **Spool:** the seat is a 100 mm radius, for a 200 mm spool. The design allows for a spool 68 mm wide.
 - **Flat surfaces:** the clip can also just sit on a flat surface.
 
-My original listings say the clip fits ½ × 1 inch wood. That doesn't match the design or either print file, so don't use it to check your rail. I never recorded the actual size of the rail or the shelf's model, and the shelf is gone now.
+My listings used to say the clip fits ½ × 1 inch wood. That was wrong, and I've corrected them. I never recorded the actual size of the rail or the shelf's model, and the shelf is gone now.
 
 ## Design dimensions
 

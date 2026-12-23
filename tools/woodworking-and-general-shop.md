@@ -27,8 +27,8 @@ These are the wood tools, plus the general tools I use across projects. **Used**
 
 | Tool | Size | Status |
 | --- | --- | --- |
-| Workbenches | 2 | On hand |
-| Bora PM-5093 supports | 2 | On hand |
+| DeWalt DWST11556 folding workbenches | 2 | On hand |
+| Bora Portamate roller stands | 2 | On hand |
 | Stanley clamps | 2 | On hand |
 | Adjustable bar clamps | 6 in, 2 | On hand |
 | Quick-grip mini clamps | One set | On hand |
@@ -81,6 +81,7 @@ I borrowed a circular saw for the shed shelves, so it isn't on this list.
 | Dremel Stylo+ | Small corded rotary tool. Bought in March 2022 | Used with a burnishing bit on my [folded card holders](https://github.com/sjcundy/weekendmaker/blob/main/projects/folded-card-holders/README.md) |
 | Dremel Versa | Cleaning tool | On hand |
 | Bernzomatic ST500 torch | | On hand |
+| Bernzomatic ST2200T micro torch | Butane | On hand |
 
 ## Drilling
 
@@ -95,8 +96,8 @@ I borrowed a circular saw for the shed shelves, so it isn't on this list.
 | Milwaukee SHOCKWAVE RED HELIX drill bits | 48-89-4670, titanium, 15 pieces | On hand |
 | Milwaukee SHOCKWAVE drive adapters | 49-66-6742, for changing between 1/4, 3/8 and 1/2 in drive | On hand |
 | Milwaukee SHOCKWAVE driver bit set | 48-32-5125, 18 pieces | On hand |
-| Bosch drill bit set | | On hand |
-| Diablo bit and blade set | 14 pieces | On hand |
+| Bosch GT2000 glass and tile bits | 4 pieces | On hand |
+| Diablo DS0014SC reciprocating saw blades | 14 pieces | On hand |
 | DeWalt bit set | 100 pieces | On hand |
 | Ryobi Forstner bits | 8 pieces | On hand |
 | Ryobi countersinks | 5 pieces, 2 sets | On hand |
@@ -118,7 +119,8 @@ I haven't written down the individual router, Forstner or hole saw sizes.
 | Nut driver set | 14 pieces | On hand |
 | Ratcheting T-handle set | 27 pieces | On hand |
 | Metric T-handle hex keys | 10 pieces | On hand |
-| Milwaukee pliers and adjustable wrench | The wrench is 8 in, with wide jaws | On hand |
+| Milwaukee 7-in-1 combination pliers | 48-22-3078, 2 pairs | On hand |
+| Milwaukee adjustable wrench | 8 in, with wide jaws | On hand |
 | Craftsman long nose pliers | 8 in | On hand |
 | ImpressArt side cutters | For metal stamping and jewellery work | On hand |
 | Hammer, mallet and pry bar | One of each | On hand |
@@ -142,6 +144,7 @@ Sockets, ratchets, impact wrenches and extractors are on the [automotive](automo
 | Milwaukee safety glasses | Anti-scratch | On hand |
 | Milwaukee wet/dry vacuum | | On hand |
 | Ryobi PCL705 vacuum | 18V | On hand |
+| Milwaukee M18 FUEL blower | 3017-20 | On hand |
 | Magnasonic ultrasonic cleaner | 20 oz (600 mL) | On hand |
 | DK SONIC ultrasonic cleaner | 6 L, 180 W, with heater | Used on the [MR2 shifter parts](https://github.com/sjcundy/weekendmaker/blob/main/projects/mr2-shifter-cables/README.md) |
 
@@ -152,6 +155,7 @@ Sockets, ratchets, impact wrenches and extractors are on the [automotive](automo
 | Work lights | Ryobi P705, one that runs on a DeWalt battery and one rechargeable | On hand |
 | Headlamps | Everbeam H6 Pro, LE and a KIDECCE pair | On hand |
 | Blukar flashlights | Rechargeable | Used to size a holder for my [Multiboard accessories](https://github.com/sjcundy/weekendmaker/blob/main/projects/multiboard/README.md) |
+| Husky TB-303B tool box | 20 in, 3 drawers | On hand |
 | Milwaukee PACKOUT | Tool boxes, crates, organizers and a 2-drawer unit | On hand |
 | Small parts cabinets | 9, 12, 30 and 39 drawers | On hand |
 | Craftsman organizer | 39 compartments | On hand |

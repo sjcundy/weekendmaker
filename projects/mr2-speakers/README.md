@@ -151,7 +151,7 @@ The tweeters share the door speaker's wires, so nothing extra is needed for them
 
 ### 6. Add a power antenna switch
 
-The new stereo didn't trigger the power antenna, so I added a switch for it.
+The new stereo didn't trigger the power antenna, so I added a switch for it. My videos from March 20, 2026 show the new stereo out, the old Sony back in the dash and the antenna up. I think I was checking that the old radio still raised it.
 
 1. I tried it first with a temporary switch, in March 2026.
 2. That was only a test, so I replaced it with a proper Toyota push button switch. It sits in one of the blank spots next to the fog light switch, so it looks like it belongs there.

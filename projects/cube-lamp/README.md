@@ -24,7 +24,7 @@ I built a small USB-powered cube lamp with my boys in June 2022. They wanted to 
 | Screws | Two M3 for the ESP32 board and four M3 to join the bases. I didn't record the lengths |
 | Printer | Elegoo Neptune 2S with a 0.4 mm nozzle |
 
-One line in my Printables listing says WS2818B. The strip I bought, the print file name and the Fusion parameters all say WS2812B, so I take the WS2818B as a typo. The strip and board above are the ones I bought in the weeks before the build. I didn't photograph the markings on the ones inside the lamp.
+The strip and board above are the ones I bought in the weeks before the build. I didn't photograph the markings on the ones inside the lamp.
 
 ## Design dimensions
 
@@ -64,6 +64,10 @@ Use the separate lamp diffuser file. It is 99.6 mm across, saved two days after 
 
 ## Put it together
 
+![Early light unit with two rows of four LEDs lit between square clear ends, wired to clip leads beside a pair of pliers.](media/early-light-test.webp)
+
+*May 22, 2022. An early version of the light, tested on clip leads. The ends are square here. The final brackets are round.*
+
 1. Cut four pieces of strip with four LEDs each, on the cut marks.
 2. Join them in a chain, output to input, with about 2 in of silicone wire between pieces. Leave 4 to 4½ in at the input end.
 3. Insulate the joints with heat shrink. Test the strip as you go, before it goes into the channels.
@@ -71,6 +75,11 @@ Use the separate lamp diffuser file. It is 99.6 mm across, saved two days after 
 5. Stand the four channels around the lower round bracket, feed the wire through the centre and fit the upper bracket. Its cover is optional.
 6. Run the wire through the lamp base. Mount the ESP32 board to its own base with two M3 screws.
 7. Connect the strip's power, ground and data to VIN, GND and D13. Those are the labels on my board, so check yours, and check that VIN is the 5 V from USB.
+
+   ![Close view of an ESP32 board in a breadboard, with VIN, GND and D13 at the bottom of the left pin row.](media/esp32-board-labels.webp)
+
+   *May 13, 2022. The board labels. VIN, GND and D13 are together at the USB end.*
+
 8. Join the two bases with four M3 screws. Set the diffuser on, then the cover.
 9. Install [WLED](https://install.wled.me/) and set it for 16 WS281x LEDs on GPIO 13. Set the current limit to suit your USB supply and start at low brightness.
 
