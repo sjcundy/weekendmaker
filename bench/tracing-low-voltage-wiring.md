@@ -9,6 +9,20 @@ Use this for battery-powered or externally supplied hobby electronics. Start wit
 3. Start from a known terminal. Test each candidate destination and record the wire colour, connector and pin at both ends. Record the position of any switch or contact. Repeat in each position that affects the path.
 4. If several points beep, read the resistance and compare with your shorted probes. Motors, lamps and parallel paths can also give a low reading. Where practical, unplug one end of the harness and repeat to distinguish a direct wire from a path through the circuit.
 
+## A worked example
+
+These rows are from the table I made for [Tomy Atomic Pinball](https://github.com/sjcundy/weekendmaker/blob/main/projects/tomy-atomic-pinball/README.md). The [full table](https://github.com/sjcundy/weekendmaker/blob/main/projects/tomy-atomic-pinball/files/harness-connections.csv) is with the article.
+
+| Connection | Wire | Where it goes |
+| --- | --- | --- |
+| D1+ | Red | Single-cell positive to PCB+ |
+| D1− | White | Single-cell negative to SW_2_AB, the bridged pair of switch tabs |
+| D2+ | Yellow | Four-cell positive to SW_3_B |
+| Speaker | Yellow and white | Yellow to PCB_3, white to PCB_4 |
+| Lamp | Two white wires | PCB_5B and PCB_6 |
+
+Colour alone isn't enough here. The game has two yellow wires and four white ones in these five rows, and both lamp wires are white. Label each one by position before you unplug it.
+
 ## Check before reconnecting
 
 Compare the trace with the diagram and recheck any disagreement on the unit. Mark inferred connections separately from ones you measured. Before applying power, check polarity, neighbouring pins and any returns the circuit requires to remain separate. Keep a copy of the final table with the project.

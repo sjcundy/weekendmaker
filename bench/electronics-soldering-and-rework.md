@@ -17,6 +17,26 @@ These are the methods I use for low-voltage hobby boards. Decide what you need t
 | Part with joints underneath, or a multi-pin part to remove | Hot air with a nozzle matched to the part. Assess surrounding plastic, light components and the board’s thermal mass before using preheat. |
 | Whole small board | Hot plate if the board fits the heated area and the assembly is suitable for plate reflow. Check the temperature at the work with a thermocouple and use the paste and part limits to choose the profile. |
 
+## Settings I start from
+
+These are for leaded Sn63/Pb37 solder on my equipment. Yours will differ, so adjust by how the joint behaves. The solder should flow within about 1 to 3 seconds.
+
+| Tool | Job | Setting |
+| --- | --- | --- |
+| C210 iron | Small surface-mount parts and jumper wire | 300 °C |
+| C210 iron | General surface-mount and drag soldering | 330 °C |
+| C245 iron | Through-hole, headers and wire to about 22 AWG | 330 °C |
+| C245 iron | Ground planes, connectors and 18 to 14 AWG wire | 360 °C |
+| C245 iron | Lugs and large tabs, with preheat and a short dwell | 400 °C |
+| Hot air | Small parts and spots near plastic | 320 °C, air 40 of 160 |
+| Hot air | Multi-pin chips, with preheat | 350 °C, air 60 of 160 |
+| Hot plate | Preheat before hot air | 150 to 180 °C |
+| Hot plate | Reflow a whole board with Sn63/Pb37 paste | 150 °C for 60 to 90 s, then 190 to 210 °C until the paste turns glossy |
+
+The paste melts at 183 °C, but the board lags behind the plate. ⚠️ I haven't checked my plate's real surface temperature with a thermocouple yet.
+
+Full tables: [iron](electronics-bench-reference.md#44-memory-presets-leaded-sn63pb37-unless-noted), [hot air](electronics-bench-reference.md#63-memory-presets) and [reflow sequence](electronics-bench-reference.md#8-smd-paste-and-place-reflow-sequence).
+
 ## Hand soldering and tip care
 
 Clean the tip with brass wool as needed and re-tin it so solder wets the working face. Park the iron in its cradle during pauses and leave fresh solder on the tip at shutdown. For a wire repair, follow the [wire-joint procedure](hand-soldering-wire-to-board.md) and check the connection before powering the board.

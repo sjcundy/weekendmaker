@@ -5,7 +5,7 @@ Use this for an accessible wire joint on an unpowered, low-voltage hobby board w
 ## Set up and identify the joint
 
 1. Remove batteries and unplug the board. Confirm the circuit is unpowered before handling it. Photograph the connector, wire position and both sides of the board. Identify the pad from the schematic or a [continuity trace](tracing-low-voltage-wiring.md), especially when several wires have the same colour.
-2. Secure the board under good light. Use a temperature-controlled iron, a suitable tip, electronics solder and compatible flux. Set up local fume extraction near the joint and keep your head clear of the plume. Keep the iron in its stand between steps. [HSE guidance on solder fumes](https://www.hse.gov.uk/asthma/solderers.htm)
+2. Secure the board under good light. Use a temperature-controlled iron, a suitable tip, electronics solder and compatible flux. Set up local fume extraction near the joint and keep your head clear of the plume. With leaded solder I start at 330 °C for wire to about 22 AWG and 360 °C for 18 to 14 AWG or a pad on a ground plane ([all presets](electronics-bench-reference.md#44-memory-presets-leaded-sn63pb37-unless-noted)). Keep the iron in its stand between steps. [HSE guidance on solder fumes](https://www.hse.gov.uk/asthma/solderers.htm)
 3. Inspect the pad and the wire. Clip back damaged strands if you have enough slack and expose only the length that needs to reach the joint. Arrange the wire so the finished joint will have support. Keep nearby insulation and connectors clear of the iron.
 
 ## Make and check the joint
