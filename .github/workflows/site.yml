@@ -26,7 +26,6 @@ jobs:
     timeout-minutes: 20
     permissions:
       contents: read
-      pages: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -52,14 +51,8 @@ jobs:
           restore-keys: photos-
       - name: Test the converter
         run: python site/test_convert.py
-      - name: Find the site's address
-        id: pages
-        if: github.event.repository.has_pages
-        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
       - name: Build and check
-        env:
-          ADDRESS: ${{ steps.pages.outputs.base_url || 'https://sjcundy.github.io/weekendmaker' }}
-        run: python site/build.py --base-url "$ADDRESS/"
+        run: python site/build.py --base-url https://weekendmaker.ca/
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         if: github.event.repository.has_pages
         with:

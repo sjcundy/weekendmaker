@@ -30,11 +30,11 @@
   const form = document.getElementById("search");
   if (!form) return;
   const box = form.elements.q, count = document.getElementById("count"), list = document.getElementById("results");
-  let engine, turn = 0, wait;
-  const load = () => engine ||= import(new URL(form.dataset.index + "pagefind.js", location.href).href)
+  let engine, tries = 0, turn = 0, wait;
+  const load = () => engine ||= import(new URL(form.dataset.index + "pagefind.js" + (tries ? "?try=" + tries : ""), location.href).href)
     .then(async p => { await p.options({ baseUrl: form.dataset.base }); return p; });
   const make = (tag, props) => Object.assign(document.createElement(tag), props);
-  async function run() {
+  async function run(again) {
     const words = box.value.trim(), mine = ++turn;
     history.replaceState(null, "", words ? "?q=" + encodeURIComponent(words) : location.pathname);
     if (!words) { list.replaceChildren(); count.textContent = ""; return; }
@@ -53,6 +53,9 @@
         return li;
       }));
     } catch {
+      if (mine !== turn) return;
+      engine = null; tries++; // start fresh: the site may have changed while its files were loading
+      if (!again) { wait = setTimeout(run, 1000, true); return; }
       count.textContent = "Search didn't load. Reload the page to try again.";
     }
   }
