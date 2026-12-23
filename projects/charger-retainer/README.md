@@ -1,4 +1,4 @@
-# A printed ring stand for a wireless charger
+# 3D printed ring stand for a round wireless charger
 
 My brother had a round VITAL wireless charging pad, and we thought it would look good set into something. In April 2022 I designed a stand shaped like the Green Lantern ring to hold it. It worked out better than planned, because the pad glows green while the phone is charging.
 

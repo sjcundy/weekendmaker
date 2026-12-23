@@ -1,4 +1,4 @@
-# Fixing a slow A/C leak on my MR2
+# 1991 MR2 Turbo slow A/C leak: UV dye and new Schrader valve cores
 
 The A/C in my 1991 Toyota MR2 Turbo stopped cooling every month or two each summer and needed topping up. On August 11, 2026 I looked at it under a UV light and found glowing dye on the body directly below a service port. I replaced the Schrader valve cores, the small spring valves inside the ports, in both service ports around August 12. After two weeks on a partial charge I noticed no loss of cooling or pressure, so I closed the job on August 26.
 
@@ -17,7 +17,7 @@ It isn't fully proven yet. The system still needs a full charge and a full summe
 - *Reference:* the Toyota manual (AC-2 and AC-3) says never to work in an enclosed area or near an open flame, never to heat a can, and to keep cans below 40 °C (104 °F).
 - Never open the high side while the engine is running.
 - **If your car still has R12 or R134a, don't release it.** Have an A/C shop recover it before you open a port. RED TEK's own guide also says not to vent refrigerants.
-- **Check the rules where you live.** In the United States, the EPA lists flammable refrigerants of this type as [unacceptable for replacing R12 in vehicle A/C](https://www.epa.gov/snap/unacceptable-substitute-refrigerants). I'm in Canada, where RED TEK is sold in auto parts stores.
+- **Check the rules where you live.** In the United States, the EPA lists flammable refrigerants of this type as [unacceptable for replacing R12 in vehicle A/C](https://www.epa.gov/snap/unacceptable-substitute-refrigerants). I'm in Canada, where RED TEK is sold in auto parts stores. Even so, [Ontario's guidance for car owners](https://ontario.ca/page/refrigerants-car-air-conditioners-owners) says the federal, provincial and territorial working group doesn't recommend hydrocarbon refrigerants in a system that wasn't designed for them. An MR2 wasn't, so my car goes against that advice.
 - Label the system. A shop that connects its R134a equipment to a hydrocarbon system can contaminate its machine.
 
 ## Who did what

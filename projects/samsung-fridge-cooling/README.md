@@ -1,4 +1,4 @@
-# Diagnosing a Samsung fridge that kept losing its cooling
+# Samsung RF220NCTASR fridge not cooling until it's restarted
 
 In June 2026 my Samsung French door fridge started warming up, freezer and fridge together, 12 to 18 hours after every restart. Unplugging it and plugging it back in brought the cooling back each time.
 

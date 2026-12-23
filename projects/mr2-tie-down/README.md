@@ -1,4 +1,4 @@
-# A custom battery tie-down for my 1991 Toyota MR2
+# 1991 MR2 battery tie-down: custom steel bracket with cut files
 
 I designed a battery tie-down for my 1991 Toyota MR2 Turbo (SW20), had SendCutSend cut and bend the two steel pieces, and installed it on the car. My notes list the original Toyota bar and its J-bolt as discontinued, so I drew my own. It was on the car by May 31, 2026, and I recorded the installation as working on June 24.
 

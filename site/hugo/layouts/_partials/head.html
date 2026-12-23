@@ -1,5 +1,5 @@
 {{- $title := printf "%s · WeekendMaker" .Title -}}
-{{- if .IsHome }}{{ $title = printf "WeekendMaker · %s" (strings.TrimSuffix "." .Params.tagline) }}{{ end -}}
+{{- if .IsHome }}{{ $title = printf "WeekendMaker · %s" site.Params.homeTitle }}{{ end -}}
 {{- $about := partial "description.html" . -}}
 {{- $card := partial "card-image.html" . -}}
 <meta charset="utf-8">

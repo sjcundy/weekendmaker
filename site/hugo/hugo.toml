@@ -15,8 +15,14 @@ codeFences = false
 [params]
 github = "https://github.com/sjcundy"
 repository = "https://github.com/sjcundy/weekendmaker"
-# The projects on the home page, in order.
-home = ["folded-card-holders", "mr2-shifter-cables", "gikfun", "tomy-atomic-pinball", "tool-holder", "fossil-blue"]
+# The home page: browser title, main heading, the two lines under it, and the search description.
+homeTitle = "Car and electronics repairs, wiring and free patterns"
+homeHeading = "Repairs, wiring tables and free patterns from my workshop"
+homeIntro = "I'm Steve Cundy, and I write up the jobs I finish. You get what was wrong, what I tried and what fixed it, with the part numbers, measurements and photos. Most of the things I design come with free patterns, print files or cut files."
+homeDescription = "Repairs to cars, electronics, watches and toys, with what fixed them, part numbers and wiring tables, plus free leather patterns and 3D print files."
+# The projects on the home page, in order. The first one's photo is also the home page's link preview.
+home = ["focus-idle", "samsung-fridge-cooling", "mr2-dash-leds", "sony-handycam", "tomy-atomic-pinball", "mr2-shifter-cables"]
+homeFiles = ["folded-card-holders", "mr2-tie-down", "grid-and-bin-storage"]
 # Articles whose tile is a drawing. It is shown whole, on white.
 drawings = ["explorer-belt", "retro-gaming", "shed-shelves", "voltbike-bracket"]
 

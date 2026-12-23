@@ -1,4 +1,4 @@
-# Converting the dash lights on my MR2 to LEDs
+# 1991 MR2 dash LED conversion: bulb list, sockets and polarity
 
 I changed the dash lamps in my 1991 Toyota MR2 Turbo from bulbs to LEDs. The gauge cluster was running on LEDs by October 18, 2025. Nothing had failed. In May 2026 I noticed three places still had bulbs (cigarette lighter, hazard switch and heater controls), and I changed those while the dash was apart that July. The factory dimmer still controls them, and I kept it after comparing it on the bench with one I built.
 

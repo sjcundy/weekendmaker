@@ -1,4 +1,4 @@
-# Proofing a Cricut cut or printed label
+# Cricut Print Then Cut labels and cut files: proof before you cut
 
 I use vector paths for a cut pattern or stencil and Print Then Cut for a printed label. Keep the editable source and name each proof with the revision and measured size.
 
@@ -14,6 +14,6 @@ I use vector paths for a cut pattern or stencil and Print Then Cut for a printed
 | Printed on | Koala waterproof inkjet paper, matte side | Waterproof printable vinyl |
 | Adhesive | Separate 3M 468MP sheet | Not recorded |
 | Cut with | Cricut Maker 3, standard blade and a standard material setting, print face up | Cricut, Print Then Cut |
-| Result | No lifting as of December 2026. The first set, on printable vinyl, lifted in the heat | Fitted to the game |
+| Result | No lifting as of December 2026. The first set, on printable vinyl, lifted in the heat | Fitted to the game, and it later started lifting |
 
 I didn't record the exact material setting or pressure for either one. Write yours down when a test cut works.

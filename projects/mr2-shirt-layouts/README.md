@@ -1,4 +1,4 @@
-# Making a 91 MR2 Turbo T-shirt
+# 91 MR2 Turbo T-shirt: one-colour iron-on vinyl layout
 
 I made a black T-shirt with a yellow vinyl MR2 on the front. It says TOYOTA across the top, with the emblem, a Mk2 MR2 and "91 MR2 TURBO" below. I laid it out in Cricut Design Space, cut it on my Cricut Maker 3, and it was finished by December 30, 2024.
 

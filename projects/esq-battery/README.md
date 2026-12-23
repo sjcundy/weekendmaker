@@ -1,4 +1,4 @@
-# Replacing the battery in an ESQ Swiss 100690
+# ESQ Swiss 100690 watch battery change and closing the snap-on back
 
 The watch had stopped, and the snap-back wouldn't go back on by hand after I opened it. I fitted a new 364 cell, cleaned the case and reused the original gasket. I then closed the back with a press. The watch is still running and keeping reasonable time.
 

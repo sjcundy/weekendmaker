@@ -1,4 +1,4 @@
-# First power-up of a low-voltage board
+# First power-up of a low-voltage circuit board
 
 I use this sequence for hobby boards designed for an external low-voltage DC supply. Use the board’s expected input range, steady current and startup behaviour to choose the setup. Mains-powered equipment and unknown power stages call for their own service procedure.
 

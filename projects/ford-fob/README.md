@@ -1,4 +1,4 @@
-# Making a wet-formed leather case for a Ford key fob
+# Wet-formed leather case for a five-button Ford key fob
 
 I made this leather case for my Ford key fob. The leather is wet formed, so it takes the shape of the fob and the button symbols stand out on the front. The two halves are glued and stitched, and a short strap with a screw holds the key ring.
 

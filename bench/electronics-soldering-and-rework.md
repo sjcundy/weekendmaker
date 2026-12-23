@@ -1,4 +1,4 @@
-# Electronics soldering, reflow and rework
+# Soldering, hot plate reflow and SMD rework
 
 These are the methods I use for low-voltage hobby boards. Decide what you need to heat, what is nearby and how you will inspect the work before choosing a tool. [Electronics bench tools](../tools/electronics-bench.md#soldering-stations)
 

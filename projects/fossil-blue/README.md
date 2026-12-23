@@ -1,4 +1,4 @@
-# Getting a Fossil Blue BQ-9003 running again
+# Fossil Blue BQ-9003 repair: battery, sapphire crystal and bracelet
 
 My Fossil Blue BQ-9003 had stopped, the bracelet was off and some of its pins were broken. I fixed it up in December 2026 as maintenance practice and kept the original case. It runs again with a fresh cell, a sapphire crystal and a repaired bracelet. The bezel stays on securely, but it still won't turn.
 

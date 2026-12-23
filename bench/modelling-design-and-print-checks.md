@@ -1,4 +1,4 @@
-# Modelling and print checks in Fusion
+# Fusion sizes for 3D printed parts: walls, screws and inserts
 
 This is how I set up a printed part in Fusion so I can change it after a test print, and what I check before I export it. The tables have the sizes I start from.
 

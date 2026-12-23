@@ -1,4 +1,4 @@
-# Two slow tire leaks that were both the valve stem
+# Slow tire leaks traced to the valve stem: 1991 MR2 and 2003 Focus
 
 I had two slow leaks in 2026, on two different cars, and both turned out to be the valve stem. The front right tire on my 1991 Toyota MR2 lost about 1 psi a day. The rear passenger tire on my son's 2003 Ford Focus was also going down. Both were fixed by September 22.
 

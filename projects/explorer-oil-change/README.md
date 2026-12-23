@@ -1,4 +1,4 @@
-# Changing the oil and filter on my Explorer
+# 2015 Ford Explorer 3.5 L V6 oil change: oil, filter and torque
 
 I changed the engine oil and filter on my 2015 Ford Explorer on August 24, 2026, at 200,000 km. It was 16,181 km and about nine months after the last change, which a shop did on November 16, 2025. I had gone over the vehicle the day before, and those readings are below.
 
@@ -22,7 +22,7 @@ Changing the filter made a noticeable mess. The filter sits close to the drive b
 | Amount | 5.7 L (6.0 US quarts) with a new filter | Owner's manual, page 387, and my notes |
 | Oil filter | Motorcraft FL-500S. If you use another brand, Ford says it should meet SAE/USCAR-36. | Owner's manual, page 391, and my notes |
 | Drain plug thread | M12 x 1.75 | A parts catalogue listing for this vehicle |
-| Drain plug torque | ⚠️ 22 ft-lb (30 Nm) is in my notes, probably from a Haynes manual. I couldn't confirm it. See step 6. | Unconfirmed |
+| Drain plug torque | 20 ft-lb (27 N·m) | [Ford Specs, 2011 to 2019 Explorer 3.5L](https://ford-specs.com/cars/2015/explorer3.5/torque-specs_engine.php) |
 
 I looked up the oil and filter before the job and bought them at Canadian Tire. I don't remember the brands, so the table shows what the engine needs and not proof of what I put in.
 
@@ -59,7 +59,7 @@ I didn't write down my steps, so this is **a reference procedure** and not a rec
 3. **Take off the plastic parts in the way.** Mine has a plastic piece under the engine, at the front of the car, that I have to remove. It brings air in, and I believe it's part of the trailer package. Page 315 describes a shield under the engine on some vehicles, held by four quick release fasteners, and that it has to come off for an oil change.
 4. **Loosen the oil filler cap,** put the pan under the drain plug and remove the plug. The oil comes out at an angle at first, so set the pan a little further out.
 5. **Let it drain until it only drips.** Look at the plug's threads and seal while you wait, and replace the plug if either is damaged.
-6. **Wipe the drain hole and refit the plug.** Start it by hand so you don't cross the threads. ⚠️ Get the torque from Ford's workshop manual. My notes say 22 ft-lb, probably from a Haynes manual, and the other figures I found ran from 20 to 26 ft-lb, none of them from Ford. The owner's manual doesn't give one.
+6. **Wipe the drain hole and refit the plug.** Start it by hand so you don't cross the threads. Tighten it to 20 ft-lb (27 N·m). My notes say 22 ft-lb, probably from a Haynes manual. The owner's manual doesn't give one.
 7. **Cover what is around the filter, then remove it.** This is where I made the mess. Keep oil off the drive belt and pulleys, put rags or a tray under the filter, and move the drain pan below it. Loosen it slowly, let it drain, and keep it upright on the way out.
 8. **Check that the old gasket came off with the old filter.** If it stays on the engine, the new filter seals against two gaskets and can dump its oil.
 9. **Fit the new filter.** Wipe the engine's sealing face and put a film of new oil on the gasket. Turn the filter by hand until the gasket touches, then about 3/4 turn more. That figure is from my notes. Go by the filter's own instructions if they differ.

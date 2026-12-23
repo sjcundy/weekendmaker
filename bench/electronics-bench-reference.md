@@ -1,12 +1,12 @@
-# Electronics Bench — Procedures & Reference
+# Electronics bench settings: soldering, hot air, hot plate and meters
 
-**Last updated:** 2026-12-22 (§12.9 oscilloscope added). Before that, 2026-12-11 (handles, tips, nozzles, standby, curve keys and Wanptek model confirmed by Steve; presets accepted; TS101 removed — returned; RustyMeter added)
+**Last updated:** December 23, 2026
 
 Operating procedures, preset tables, rework sequences and test-instrument guides
 for the bench. Equipment inventory is in
 [Electronics bench equipment and consumables](../tools/electronics-bench.md). Use the project parts list for components. [Testing transistors and MOSFETs](electronics-transistor-diode-tests.md) is a separate bench note.
 
-Steve accepted the iron, hot-air and power-supply presets on 2026-12-11. These are starting points for his equipment. The curve settings were accepted as reference settings, and the profile still needs setup and testing. ⚠️ marks tentative values or checks. Use the equipment manual and part limits for the actual job.
+The iron, hot-air and power-supply presets are starting points for my equipment. I haven't set up or tested the hot-air curve profile yet. ⚠️ marks a value or check I'm not sure of. Use the equipment manual and part limits for the actual job.
 
 Equipment model names appear below. Use the manual for the exact model in hand. This is a reference for the workshop’s low-voltage DC projects.
 
@@ -83,7 +83,7 @@ JBC-style C115, C210, C245 and C470 cartridges. The heater and sensor are built
 into each cartridge, so the tip is the heater: swap tips by pulling the cartridge
 out of a cool handle with the power off, and push the new one in.
 
-Three handles (confirmed by Steve 2026-12-11): C245 and C210 are fitted, and the
+I have three handles. The C245 and C210 are fitted, and the
 C115 is a separate handle kept beside the station.
 
 | Position | Handle | Notes |
@@ -122,7 +122,7 @@ replaces the C210 on the right channel, the right channel's memories still apply
 
 ### 4.3 Tip Selection Guide
 
-Tips on hand (Steve, 2026-12-11). Shapes are read from the usual meaning of the
+These are the tips I have. Shapes are read from the usual meaning of the
 suffix letters; confirm by eye ⚠️ (I = fine conical, S = bent, L = long, K = knife).
 
 | Tip | Likely shape ⚠️ | Use |
@@ -155,9 +155,8 @@ or the 4.6KL on the C245 covers that range.
 ### 4.4 Memory Presets (leaded Sn63/Pb37 unless noted)
 
 JBC-style cartridges sense temperature at the tip and recover fast, so they work
-about 20–40 °C lower than the old FX888D settings. Accepted by Steve 2026-12-11.
-Adjust by joint behaviour (the solder should flow within 1–3 s) and tell Claude when
-a memory changes.
+about 20–40 °C lower than my old FX888D settings.
+Adjust by joint behaviour (the solder should flow within 1–3 s).
 
 **C210 handle (right channel)**
 
@@ -186,9 +185,9 @@ dial 280–300 °C. Avoid CH3.
 
 - Set standby to **180 °C** on each channel: low enough to protect the tip,
   quick to recover.
-- Both channels drop to standby when the handle sits in its cradle (C210 confirmed
-  by Steve 2026-12-11), even though the Spanish section of the manual says standby
-  works only with C245.
+- Both channels drop to standby when the handle sits in its cradle. I checked this
+  with the C210, because the Spanish section of the manual says standby works only
+  with the C245.
 
 ### 4.6 Tip Maintenance Protocol
 
@@ -235,14 +234,14 @@ dial 280–300 °C. Avoid CH3.
 
 ## 5. Backup Equipment (Stored)
 
-Kept as backups, off the bench and in storage (Steve, 2026-12-11):
+I keep these as backups, in storage:
 
 - **Hakko FX888D-23BY** soldering station with T18 tips (B, D16, K, BR02).
   Typical leaded settings: 315 °C fine SMD, 340 °C general, 370 °C heavy.
 - **YIHUA 959D** hot air station,
   airflow 1–8.
 
-There is no portable iron: the UY CHAN TS101 was returned.
+I don't have a portable iron.
 
 ---
 
@@ -284,11 +283,11 @@ before further use.
 | Sleep switch | On / Off | On |
 | Key speed | 1× / 5× / 10× | 5× ⚠️ (fast enough for temperature, fine enough for airflow) |
 | Brightness | 10–100 (default 050) | 050 (default) |
-| Handle function | Temp/Air adjust or memory | Temp/Air adjust ⚠️ (Steve's preference) |
+| Handle function | Temp/Air adjust or memory | Temp/Air adjust (my preference) |
 
 ### 6.3 Memory Presets
 
-Leaded work with a nozzle matched to the part. Accepted by Steve 2026-12-11.
+Leaded work with a nozzle matched to the part.
 
 | Memory | Temp | Air (1–160) | Use |
 |---|---|---|---|
@@ -311,7 +310,7 @@ Leaded work with a nozzle matched to the part. Accepted by Steve 2026-12-11.
 
 ### 6.4 Nozzle Selection
 
-AirNova nozzle fit and uses (confirmed entries as of December 11, 2026):
+Nozzles that fit the AirNova, and what I use each for:
 
 | Nozzle | Status | Best for |
 |---|---|---|
@@ -342,7 +341,7 @@ segment has **T** (temperature), **F** (air volume) and **S** (seconds).
 
 1. Short-press the mode button on the panel to enter curve mode.
 2. Long-press CH1, CH2 or CH3 to edit segment 1, 2 or 3. There is one curve, not
-   three (confirmed by Steve 2026-12-11).
+   three.
 3. TEMP ▲/▼ changes the highlighted value; AIR ▲/▼ moves between T, F and S.
 4. Short-press the mode button to save.
 5. Segment 3's temperature can also be changed at any time from the handle; that
@@ -352,7 +351,7 @@ segment has **T** (temperature), **F** (air volume) and **S** (seconds).
 7. Afterwards, long-press the handle's cold-air button, or return the handle to the
    cradle.
 
-**Profiles (accepted by Steve 2026-12-11; enter them on the unit, which is not yet done):**
+**Profiles to start from (I haven't entered or tested these yet ⚠️):**
 
 | Segment | Leaded (Sn63/Pb37) | Lead-free (SAC) | Purpose |
 |---|---|---|---|
@@ -379,7 +378,7 @@ fits it.
 4. Compare with the setting. Expect the board to read well below the air setting.
    That gap is normal; what matters is that the board passes about 183 °C (leaded)
    or about 217 °C (lead-free) for long enough to reflow.
-5. Record the results here, and change the AirNova calibration only if the air
+5. Write down the results, and change the AirNova calibration only if the air
    temperature at the outlet itself is off.
 
 Accuracy: ±(1 % + 2 °C), plus the ±2 °C cold-junction error.
@@ -394,12 +393,18 @@ TLBZK 350 W, 100 × 100 mm surface.
 |---|---|
 | SMD preheat before hot air rework | 150–180 °C |
 | Full-board reflow, Sn63/Pb37 paste | 190–210 °C |
-| Lead-free paste reflow | 220–230 °C |
+| Lead-free paste (SAC305) reflow | Higher than 230 °C. I haven't done this on the plate, so I have no tested setting ⚠️ |
 
 **Notes:**
 
 - Sn63/Pb37 paste melts at 183 °C, but the board and joints lag the plate. A plate
   setting of 190–210 °C is a practical starting range depending on board mass.
+- SAC305 paste melts at 217–220 °C, and the joints have to get hotter than that to
+  wet properly. Paste makers give a peak at the joint, not a plate setting:
+  [Indium's 10.8HF paste](https://www.indium.com/wp-content/uploads/2025/01/Indium10.8HF-Pb-Free-Solder-Paste-PDS-99040-R12-1.pdf)
+  lists 228–260 °C, and [Chip Quik's SMD291SNL](https://static.datasheets.com/doc/9197116-chip-quik-smd291snl-ds.pdf)
+  shows 249 °C. Use the data sheet for your paste, stay under the limits of your
+  parts, and measure the board with a thermocouple (§6.6).
 - Avoid long dwell above reflow temperature; overheating causes oxidation and poor
   joints.
 - For full reflow: place parts, bring the plate up, watch the paste go glossy and
@@ -463,7 +468,7 @@ The presets below are for my bench and the stated device class. Verify the targe
 
 ### 10.1 Wanptek APS3010H 30 V / 10 A (primary bench supply)
 
-**Wanptek APS3010H** (model confirmed by Steve 2026-12-11). Programmable switching
+**Wanptek APS3010H.** Programmable switching
 supply, 0–30 V, 0–10 A, 300 W, three memories (M1–M3).
 It has a USB fast-charge port (18 W) and a PC interface.
 
@@ -477,7 +482,7 @@ It has a USB fast-charge port (18 W) and a PC interface.
 | Short-circuit protection (OCP) | OCP button toggles it (indicator lit = on). On a short the output shuts off and alarms; OUTPUT clears the alarm with the output off |
 | CV / CC | The CV lamp means constant voltage; the CC lamp means it is current-limiting |
 
-**Memory presets (smoke-test starting points; accepted by Steve 2026-12-11):**
+**Memory presets (smoke-test starting points):**
 
 | Memory | Voltage | Current limit | Use |
 |---|---|---|---|
@@ -620,7 +625,7 @@ dual display, Max/Min, REL, dB and 1000-point recording.
 - **Ripple:** on a DC rail, AC mode shows the AC component only, below 1 kHz. It
   is useful for mains-frequency hum, not switcher ripple.
 
-**PC connection — RustyMeter (added 2026-12-11):**
+**PC connection with RustyMeter:**
 
 I use the RustyMeter application. It runs the meter from the laptop: it switches modes, ranges and
 speed, graphs recent samples, and records to CSV, XLSX or JSON. That removes the
@@ -700,7 +705,7 @@ press TEST.
   in range is a strong fail sign.
 - Out of circuit only.
 - Firmware update: power off, hold Zener then TEST, connect USB-C, and use the
-  updater in the manuals folder.
+  maker's updater.
 
 **What to look for:**
 

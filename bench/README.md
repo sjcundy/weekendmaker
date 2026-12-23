@@ -1,4 +1,4 @@
-# Bench procedures
+# Bench guides
 
 These are methods I can use across projects. The project write-ups give the parts, settings and results for each job.
 

@@ -1,4 +1,4 @@
-# Making a stitched leather passport wallet
+# Leather passport wallet: four-piece pattern and templates
 
 I made this brown leather passport wallet in April 2026. It has a sleeve for the passport cover on one side and two card pockets on the other. It is four pieces of leather, one line of stitching around the outside and one short row between the card pockets.
 

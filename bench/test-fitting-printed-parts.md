@@ -1,4 +1,4 @@
-# Test-fitting a printed part
+# 3D print clearances and test-fitting a printed part
 
 Use this when a printed part has to fit a tool, a magnet, a screw or another part. Print a small test piece first and change the model before you print the whole thing. The tables have the clearances I use and how sure I am of each one.
 

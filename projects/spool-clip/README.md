@@ -1,4 +1,4 @@
-# A filament spool clip for an old DVD shelf
+# 3D printed filament spool clip for a shelf rail
 
 My filament rolls could just sit on an old DVD shelf, but I wanted a steadier place for them. In April 2022 I designed a clip that slides onto the front rail and gives each roll a curved seat. I could add more clips as the shelf filled. The two in the photo held a green roll and a white roll side by side without a screw.
 

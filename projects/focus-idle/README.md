@@ -1,4 +1,4 @@
-# Fixing the high idle and stalling on a 2003 Focus
+# 2003 Ford Focus high idle and stalling: idle air control valve
 
 My son's 2003 Ford Focus would idle high, then drop too low and sometimes stall. I opened the case on May 29, 2026. After I replaced the idle air control valve in August the high idle and stall didn't come back, but there was a new problem, where the revs hung for about a second. By September 19, 2026, with the Motorcraft valve and its own molded seal in, the idle and stalling problem was gone and the car ran well. The hanging revs stopped too.
 

@@ -1,4 +1,4 @@
-# Practising hotplate reflow and rework on a Gikfun board
+# Gikfun GK1023 SMD practice board: hot plate reflow and rework
 
 Before assembling REV0.2 of my dimmer prototype, I used a Gikfun surface-mount practice board to try my solder paste, placement and hotplate routine and review my iron setup. I reflowed one side on the hotplate and worked on the other side with an iron. I'd recommend a kit like this if you want to try the same process on a board you can afford to rework.
 

@@ -1,4 +1,4 @@
-# A replacement front light bracket for a Voltbike
+# 3D printed front light bracket for a Voltbike e-bike
 
 My dad picked up an older Voltbike e-bike that had been crashed on its first outing, which broke the front light. My kids and I rode it for a couple of years and I could never find a replacement bracket. After I got my first 3D printer in spring 2022, I learned the basics of Fusion 360 and made one. It sits on the front of the frame above the fender and holds the light at the end of its arm.
 

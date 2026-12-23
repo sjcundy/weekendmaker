@@ -1,4 +1,4 @@
-# Printed dividers for small parts drawers
+# 3D printed dividers for Craftsman and Princess Auto parts drawers
 
 I pick up small parts cabinets now and then, and they don't always come with the inserts that split up the drawers. In April 2022 I drew three sizes so I could print them as needed. They are for a Princess Auto Powerfist 12-drawer cabinet, a Craftsman system with nine large drawers and a Craftsman 30-drawer organizer.
 

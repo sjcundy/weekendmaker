@@ -1,4 +1,4 @@
-# Making leather bi-fold wallets with layered pockets
+# Leather bi-fold wallets: two patterns with cut files and templates
 
 I designed and made leather bi-fold wallets in the fall of 2023, in two layouts. The first has angled pockets for upright cards and a tall side pocket. The second is wider, with three card slots on each side. Both have a separate inner and outer shell, white stitching and black edges.
 

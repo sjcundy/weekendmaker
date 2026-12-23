@@ -1,4 +1,4 @@
-# Reducing yellowing on plastic
+# Retrobright: reducing yellowing on old plastic
 
 Retrobright is a cosmetic treatment for some yellowed plastics, most often bare ABS housings. A lighter surface can still be brittle, and the yellowing can come back. [James E. Pickett, The Retrobright Mystery](https://hackaday.com/wp-content/uploads/2021/01/The-Retrobright-Mystery.pdf) · [Canadian Conservation Institute guidance](https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-plastics-rubbers.html)
 

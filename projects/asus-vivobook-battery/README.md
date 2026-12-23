@@ -1,4 +1,4 @@
-# Replacing the battery in an ASUS Vivobook 16
+# ASUS Vivobook 16 (X1605P) battery replacement: C31N2201
 
 A family member's ASUS Vivobook 16 needed a new battery. The old one was only holding a little under 70% of its original capacity, and it didn't last long unplugged. I ordered the same pack from ASUS on December 3, 2026, fitted it and closed the repair on December 14. The laptop charges and runs unplugged.
 

@@ -1,4 +1,4 @@
-# Testing an LED dash dimmer for my MR2
+# MR2 LED dash dimmer: my PWM board against the factory dimmer
 
 I designed a small PWM dimmer for the dash lights in my 1991 Toyota MR2 Turbo. LEDs can flicker or cut out early on a dimmer made for bulbs, and I wanted one that would dim them smoothly. On December 16, 2026 I compared it with the factory dimmer on a bench mockup of the dash. The factory dimmer lit the LEDs earlier in the knob travel, so I kept it and stopped the project.
 

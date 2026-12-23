@@ -1,4 +1,4 @@
-# Tracking down an A/C burning smell and whine on a 2003 Focus
+# 2003 Ford Focus A/C compressor clutch: burning smell and whine
 
 On July 6, 2026, my son's 2003 Ford Focus gave off an acrid burnt smell and some smoke at the edge of the engine. The next day I traced a new noise to the clutch on the A/C compressor, which kept letting go and grabbing again.
 

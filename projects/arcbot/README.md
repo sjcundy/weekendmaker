@@ -1,4 +1,4 @@
-# ARCBOT2030
+# ARCBOT2030: Arduino Nano temperature, humidity and sit/stand timer
 
 I made a couple of sci-fi-inspired temperature, humidity and sit/stand timer boxes for a Christmas gift exchange in 2024. I wanted practice making a custom PCB in Fusion. I made the sensor, display, buttons and LEDs removable so the parts could be reused. The resistors stay soldered to the board.
 

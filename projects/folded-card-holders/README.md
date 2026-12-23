@@ -1,4 +1,4 @@
-# Making folded leather business card holders
+# Folded leather business card holder: pattern and 3D printed mould
 
 In the summer of 2023 I designed and made a run of leather business card holders that fold like an envelope and close with one snap. There are three pieces of leather and four seams, and the pocket is formed over a 3D printed mould so it holds a stack of cards. Seven finished holders are in the August 25 photo, and I made more as gifts that fall.
 

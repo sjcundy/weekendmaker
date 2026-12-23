@@ -1,4 +1,4 @@
-# Parametric grid and bin storage
+# 3D printed drawer organizer: parametric grid and bins
 
 My desk drawers were a mess, so in April 2022 I made a printed grid for the bottom of a drawer and a set of bins that sit in it. The bins stay put, and I can lift them out and change the layout. I was also learning Fusion 360, and this gave me a practical reason to try a parametric design. My original inspiration was [Alexandre Chappel's printed assortment boxes](https://www.youtube.com/watch?v=CHFK5sY8ToE).
 

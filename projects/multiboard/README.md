@@ -1,4 +1,4 @@
-# Parametric storage accessories for Multiboard
+# Multiboard holders in Fusion: box, cylinder and Gridfinity shelf
 
 I made a box, a cylinder and a shelf for Gridfinity bins that all share one Multiboard mounting plate. I wanted to use two holes and keep the bolt heads flush. I designed them in Fusion in September 2024 with the sizes as parameters, so a new holder starts with the size of the tool.
 

@@ -1,4 +1,4 @@
-# Building a family of modular lightboxes
+# 3D printed LED lightboxes with my own WLED controller board
 
 I made a set of 3D printed lightboxes between December 2024 and February 2025. They share one enclosure design, so I could change the shape and artwork from one box to the next. Some use colour LED strips with a WLED controller I designed, and some use plain white LEDs. The finished boxes work, and the photos and clips below show five of them lit.
 
@@ -13,7 +13,7 @@ I made a set of 3D printed lightboxes between December 2024 and February 2025. T
 | Enclosure | LightBox template v8, and the designs made from it (listed below) |
 | Controller | My ESP8266 WLED board: PCB v39, schematic v21, 3D model v19. The silkscreen reads “WeekendMaker WLED Controller, 28V 3A Max, 11/2024”. |
 | Supply | **12 V DC.** Some file names say 24 V. That is only an old name. |
-| Colour strip | 5 V WS2812B addressable LEDs, 62 or fewer at full white |
+| Colour strip | 5 V WS2812B addressable LEDs, about 40 at full white. [More with the brightness limited](#how-many-leds). |
 | Firmware | [WLED](https://kno.wled.ge/) for the ESP8266. I didn't record the version. |
 
 ## The designs
@@ -120,11 +120,15 @@ I didn't write down each step while I was building. The sizes, connections and l
 | SW2/PIR | 5 V | D2 (GPIO4) | Ground |
 | SW1 | Ground | D3 (GPIO0) | |
 
+**Don't hold the SW1 button while the power comes on.** The ESP8266 checks GPIO0 as it starts. If the button is holding it to ground, the chip waits for new firmware and WLED doesn't start ([Espressif's boot mode page](https://docs.espressif.com/projects/esptool/en/latest/esp8266/advanced-topics/boot-mode-selection.html)). Let go and switch the power off and on again.
+
 LED data leaves the D1 Mini on **D4 (GPIO2)**. It goes through the SN74AHCT125 and then R1 to the strip. For a plain button on SW2/PIR, use only the ground and data pins.
 
-### Why 62 LEDs
+### How many LEDs
 
-The buck converter is rated for 3 A at most, and I designed for 2.5 A to be safe. At full white that works out to about 62 LEDs. A longer strip can work if the brightness is limited or it never shows full white.
+The buck converter is rated for 3 A at most, and I designed for 2.5 A to be safe. My design notes say 62 LEDs, which only allows 40 mA for each one. That is too low for planning. Adafruit says an LED of this type can draw [up to 60 mA at full white](https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels), and WLED assumes 55 mA. At 60 mA, 2.5 A is enough for about 41 LEDs.
+
+For a longer strip, turn on WLED's [automatic brightness limiter](https://kno.wled.ge/features/settings/) and set the maximum current to 2,500 mA or less. It is normally on, but its usual setting is 3,000 mA, which is the most this converter can do. Then check the current with a meter with the strip at full white.
 
 ## Bench test
 

@@ -1,1 +1,1 @@
-Total Length = Waist + 25MM
+Total Length = Waist + 250 mm (corrected December 2026, the first version said 25MM)

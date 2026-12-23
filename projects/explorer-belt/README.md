@@ -1,4 +1,4 @@
-# Replacing the drive belt on my Explorer
+# 2015 Ford Explorer 3.5 L V6 serpentine belt: size and routing
 
 I replaced the drive belt on my 2015 Ford Explorer on August 25, 2026, at 200,300 km. The belt is a 6PK1140 and it was the right size. The old one was the original, on the vehicle since it was delivered at 13 km in January 2016. It hadn't broken or started making noise that I noted. I changed it because of its age and distance.
 

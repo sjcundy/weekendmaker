@@ -1,4 +1,4 @@
-# Getting a piano-playing Santa working again
+# Piano-playing Santa toy repair: nothing works with fresh batteries
 
 My father picked up a piano-playing Santa at Value Village. It didn't work, and he asked me to fix it so he could have it at work for kids to play with. I repaired it on December 7, 2026. The battery terminals were corroded and a red wire was broken. The music, lights and movement all work now, and I didn't need to buy any parts.
 

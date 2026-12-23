@@ -1,4 +1,4 @@
-# Tracking down an engine-bay odour in my Explorer
+# 2015 Ford Explorer exhaust smell in the cabin: a coolant hose
 
 In September 2026 an exhaust-like smell was getting into the cabin of my Explorer when I stopped with the engine hot. It went away on recirculation or at speed. I replaced the upper coolant overflow hose and its clamp, and the smell hasn't come back.
 

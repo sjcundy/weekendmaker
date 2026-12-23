@@ -22,6 +22,9 @@ For a plain button on SW2/PIR, use the Ground and Data pins only.
 | LED output data pin | GPIO2 (D4) |
 | Button 0 | GPIO0 (D3), SW1 |
 | Button 1 | GPIO4 (D2), SW2 or PIR |
-| LED count | Your strip length, 62 or fewer at full white |
+| LED count | Your strip length. About 40 at full white without the limiter |
+| Automatic brightness limiter | On, 2,500 mA or less |
 
 WLED starts with only 8 LEDs configured, so set the LED count after installing it.
+
+Don't hold the SW1 button while the power comes on. It pulls GPIO0 to ground, and the ESP8266 then waits for new firmware and doesn't start WLED.

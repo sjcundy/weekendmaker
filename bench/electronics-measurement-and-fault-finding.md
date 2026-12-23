@@ -1,4 +1,4 @@
-# Measuring and troubleshooting electronics
+# Troubleshooting electronics: which test instrument to use
 
 I start with the symptoms, the circuit drawing and a visual inspection. I use a test instrument to answer a specific question before moving to the next area of the board. [Power and measurement tools](../tools/electronics-bench.md#power)
 

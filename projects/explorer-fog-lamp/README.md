@@ -1,4 +1,4 @@
-# Replacing a broken Explorer fog lamp
+# 2015 Ford Explorer fog lamp assembly replacement
 
 The lens on my Explorer's passenger side fog lamp was completely broken. You can't buy the lens on its own, because the lens, reflector and housing are one sealed assembly. I fitted an aftermarket TYC assembly on October 3, 2026 at about 204,000 km. The lamp works, but I wasn't happy with the part. Next time I'd buy the Ford one.
 

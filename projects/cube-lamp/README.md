@@ -1,4 +1,4 @@
-# A printed cube lamp with a swappable cover
+# 3D printed cube lamp with an ESP32, WLED and swappable covers
 
 I built a small USB-powered cube lamp with my boys in June 2022. They wanted to try making their own lamps, and I wanted one base that could take different covers. The first cover was inspired by a Star Wars Holocron. Sixteen addressable LEDs stand in four printed channels around the middle of the lamp, and an ESP32 in the base runs them with WLED.
 

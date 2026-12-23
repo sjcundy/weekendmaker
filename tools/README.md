@@ -1,6 +1,6 @@
-# Tools
+# Tools and materials
 
-Find workshop tools and materials by domain. Individual projects list the tools and parts used on that job. See the [bench procedure index](../bench/README.md) for methods.
+These are my tools and materials, by type of work. Individual projects list the tools and parts used on that job. The [bench guides](../bench/README.md) have the methods.
 
 ## Electronics
 

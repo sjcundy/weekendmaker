@@ -1,4 +1,4 @@
-# Replacing the shifter cables on my MR2
+# 1991 MR2 Turbo (E153) shifter cable replacement
 
 I have replaced the shifter cables in my 1991 Toyota MR2 Turbo twice, and both times the shift cable had broken at the same place. The original Toyota cable failed at the extending rod, which is the solid rod at the shifter end. I fitted an MR2Heaven set in 2025 and it lasted about a year before the same rod broke in July 2026. I ordered a third set, this time from Prime MR2 with spherical bearings, and finished fitting it on August 4, 2026.
 

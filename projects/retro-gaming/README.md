@@ -1,4 +1,4 @@
-# My retro gaming setup: Pi 5, Windows, PSP and Vita
+# RetroPie on a Raspberry Pi 5, with Windows, PSP and PS Vita
 
 I set up a Raspberry Pi 5 with RetroPie on the TV, the same game library on a Windows laptop, and an old PSP and PS Vita. I built it between September 14 and October 7, 2026. One library on OneDrive feeds all of them. The Pi looks up the game names and artwork every night, and the laptop picks them up from there.
 

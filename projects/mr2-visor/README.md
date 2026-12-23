@@ -1,4 +1,4 @@
-# A printed sun visor mount for my MR2
+# 1991 MR2 sun visor bracket: 3D printed replacement
 
 This is the oval bracket that holds the sun visor in my 1991 Toyota MR2. I started from [MR2 sun visor bracket](https://www.thingiverse.com/thing:4683461) by mavera, published on Thingiverse on December 12, 2020, and drew my own version in Fusion. I printed v5 in PAHT-CF, a carbon-fibre nylon, and it fits my car. mavera notes that the original Toyota brackets commonly crack.
 

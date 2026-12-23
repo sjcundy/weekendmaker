@@ -1,4 +1,4 @@
-# Hand soldering a wire to a board
+# Hand soldering a wire to a circuit board
 
 Use this for an accessible wire joint on an unpowered, low-voltage hobby board with an intact pad or through-hole. For a lifted pad, damaged trace or an unknown connection, identify the electrical path and assess the damage before applying heat.
 

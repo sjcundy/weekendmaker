@@ -1,4 +1,4 @@
-# Tracing low-voltage wiring
+# Tracing low-voltage wiring before you take it apart
 
 Use this for battery-powered or externally supplied hobby electronics. Start with the original circuit intact when possible. If the equipment has mains wiring or stored energy you cannot safely isolate, use the service procedure for that equipment.
 

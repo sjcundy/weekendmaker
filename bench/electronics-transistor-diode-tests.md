@@ -1,4 +1,4 @@
-# Learning: Identifying and Testing Transistors and MOSFETs with Diode Mode
+# Testing transistors and MOSFETs with a multimeter's diode mode
 
 **Created:** 2026-12-07
 **Source case:** a piano-playing Santa repair. All example readings were taken in circuit on that board with no markings legible.

@@ -1,4 +1,4 @@
-# A 1997 Firebird that idled low, started hard and smoked
+# 1997 Firebird LT1 hard start and low idle: fuel pressure regulator
 
 In August 2026 a family 1997 Firebird was starting hard, nearly stalling at stops, misfiring and smelling of raw gasoline. I spent a day on it with two scan tools, a multimeter and a vacuum tester. I found two real faults, and neither one was shown to be the cause.
 

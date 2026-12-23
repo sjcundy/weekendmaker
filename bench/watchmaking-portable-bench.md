@@ -1,4 +1,4 @@
-# Setting up a portable watchmaking bench
+# Setting up a portable watch repair bench
 
 I use this for a first look at a watch, basic quartz work and keeping a watch clean between sessions. The tools are on the [watchmaking tools](../tools/watchmaking.md) page. Two finished jobs show most of it on a real watch: the [ESQ battery and case clean](https://github.com/sjcundy/weekendmaker/blob/main/projects/esq-battery/README.md) and the [blue Fossil crystal](https://github.com/sjcundy/weekendmaker/blob/main/projects/fossil-blue/README.md).
 

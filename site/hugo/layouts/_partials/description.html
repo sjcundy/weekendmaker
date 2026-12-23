@@ -1,5 +1,11 @@
+{{- /* Search and link preview line. The written ones are in data/descriptions.toml. */ -}}
 {{- $d := "" -}}
-{{- if .IsHome }}{{ $d = .Params.tagline }}
+{{- $key := strings.Trim (.Params.url | default "") "/" -}}
+{{- $own := index hugo.Data.descriptions $key -}}
+{{- if and (not $own) (in (slice "projects" "bench" "tools") .Section) }}{{ errorf "no line in site/hugo/data/descriptions.toml for %s" $key }}{{ end -}}
+{{- if gt (strings.RuneCount ($own | default "")) 155 }}{{ errorf "the line in descriptions.toml is over 155 characters: %s" $key }}{{ end -}}
+{{- if .IsHome }}{{ $d = site.Params.homeDescription }}
+{{- else if $own }}{{ $d = $own }}
 {{- else if .Params.description }}{{ $d = .Params.description }}
 {{- else if eq .Kind "404" }}{{ $d = "This page isn't here." }}
 {{- else if eq .Layout "search" }}{{ $d = "Search the WeekendMaker projects, bench guides and tools pages." }}

@@ -1,4 +1,4 @@
-# Preparing and test-cutting a leather pattern
+# Leather patterns: stitch line, hole spacing and a cardstock test
 
 This is how I go from a design to leather pieces that line up when I sew them. It covers the sizes I use, the pattern, the test in cardstock and the stitch holes. Moulding, dyeing, stitching and snaps are shown in a finished project at the end.
 

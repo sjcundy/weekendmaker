@@ -1,4 +1,4 @@
-# Rewiring the sound system in my 1991 MR2
+# 1991 MR2 sound system: amplifier bypass, wiring table and speakers
 
 The factory amplifier in my 1991 MR2 had failed, and the wiring behind the radio was a mess of old crimps. In October and November 2025 I mapped every wire, built a new labelled harness, bypassed the amplifier and fitted new speakers in the doors and behind the seats. It now runs a Sony XAV-AX3200 head unit with Android Auto. In December 2026 it is all done and working great.
 

@@ -1,4 +1,4 @@
-# Checking the layout and fit of a framed shelf
+# Framed shelf layout, cut list and fit check
 
 I work from the opening and the wall framing, then make a cut list for the rails, cross supports and plywood. The shed plan is an example of framed tops on ledgers. Shelf dimensions, fastening and load capacity depend on the actual framing and use.
 

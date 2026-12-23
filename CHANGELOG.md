@@ -8,3 +8,5 @@
 - Updated the cube lamp, spool clip, Multiboard and MR2 sound system articles and the shop tools page.
 - Added leather tool photos, MR2 visor v5 print files and the Ford key fob model. Removed one bifold wallet Fusion file.
 - Added STEP files for the angled wallet, cube lamp, seven lightboxes, Uno tray, key fob mould and shed.
+- Corrected the Explorer spark plug and drain plug torque, the lightbox LED count, the lead-free hot plate setting and the belt length note. Added Canadian advice on A/C refrigerants.
+- Gave every article and bench guide a clearer title, and rewrote the home page. Page addresses haven't changed.

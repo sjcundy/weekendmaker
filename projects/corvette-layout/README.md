@@ -1,4 +1,4 @@
-# Making a Corvette Stingray shirt
+# Corvette Stingray T-shirt: Cricut layout for a white transfer
 
 I made a black Corvette Stingray T-shirt with a white vinyl transfer in September 2024. I laid out four pieces of artwork in Cricut Design Space: the Corvette heading, the crossed flags, the car and the Stingray script. The thin lines in the car show clearly in the photo of the finished shirt.
 

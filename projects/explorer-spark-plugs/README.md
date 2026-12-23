@@ -1,4 +1,4 @@
-# Replacing the spark plugs on my Explorer
+# 2015 Ford Explorer 3.5 L V6 spark plugs: gap, torque and steps
 
 I replaced the spark plugs on my 2015 Ford Explorer in March 2026, at 191,409 km. I had no fault noted. I did it because Ford's interval is 160,000 km and I have no record of an earlier change, so mine were about 31,400 km past it.
 
@@ -22,9 +22,12 @@ The back three plugs are the hard part, because the upper intake has to come off
 | Gap | 0.049 to 0.053 in (1.25 to 1.35 mm) | Owner's manual, page 384 |
 | Ignition | One coil on each plug | Owner's manual, page 384 |
 | Firing order | 1-4-2-5-3-6 | Owner's manual, page 384 |
-| Plug torque | My notes say 15 ft-lb (20 N·m). I couldn't confirm it, and I've also seen 11 and 16 ft-lb, so check a manual first. | Unconfirmed |
+| Coil bolt torque | 5 ft-lb (7 N·m) | [Ford Specs](https://ford-specs.com/cars/2015/explorer3.5/torque-specs_engine.php) |
+| Plug torque | 12 ft-lb (16 N·m) | [Ford Specs, 2011 to 2019 Explorer 3.5L](https://ford-specs.com/cars/2015/explorer3.5/torque-specs_engine.php) |
 
-The table is what Ford lists. This is what I bought for the job, from PartsAvatar on October 4, 2025, ordered for this vehicle and engine:
+**Don't use 15 ft-lb.** My own notes had 15 ft-lb (20 N·m) for the plugs, from a source I couldn't trace. That is a quarter more than the figure above, and too much can strip the threads in the aluminum head.
+
+The table is what this engine takes. This is what I bought for the job, from PartsAvatar on October 4, 2025, ordered for this vehicle and engine:
 
 | Part | Number | Price |
 | --- | --- | --- |
@@ -75,7 +78,7 @@ I didn't write down each step, so this is **a reference procedure**. I did take 
 9. **Look at the old plug** and keep the plugs in order. A plug that looks different from the rest points to a problem in that cylinder.
 10. **Check the gap on the new plug.** It should be 0.049 to 0.053 in. Don't pry against the centre electrode.
 11. **Start the new plug by hand,** with only the socket and extension. It should turn freely for several threads.
-12. **Tighten it with a torque wrench** to the figure in the workshop manual, or to the plug maker's instructions for that exact plug. Too much can strip the threads in the head.
+12. **Tighten it with a torque wrench** to 12 ft-lb (16 N·m). Too much can strip the threads in the head.
 13. **Refit the coil,** its bolt and the connector. The connector should click, and then the red lock slides in. Tug the connector lightly.
 14. **Do the rest one at a time,** so the coils and connectors can't be mixed up.
 15. **Uncover the intake and count your rags.** Refit the manifold, tube, clamps and air flow sensor connector.

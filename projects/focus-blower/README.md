@@ -1,4 +1,4 @@
-# Fixing a 2003 Focus heater fan stuck on high
+# 2003 Ford Focus heater fan stuck on high, even when switched off
 
 On November 18, 2026, the heater fan in my son's 2003 Ford Focus ran at full speed in every position, including OFF. The knob still clicked normally, and the temperature and vent controls worked. The fan only stopped when the ignition was switched off.
 

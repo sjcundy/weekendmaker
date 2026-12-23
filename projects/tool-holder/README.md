@@ -1,4 +1,4 @@
-# A modular holder for electronics hand tools
+# 3D printed holder for electronics hand tools, with a drawer
 
 I built this holder for the small tools on my electronics bench: picks, tweezers, brushes, a grinder, a solder sucker and about 20 others. The tools stand in a cradle tilted back at 45°, in four inserts that lift out. If I change a tool, I reprint one insert and not the whole holder. There is a tray along the front and a drawer underneath.
 

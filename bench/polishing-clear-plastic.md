@@ -1,4 +1,4 @@
-# Hand polishing clear plastic
+# Polishing scratches and haze out of clear plastic by hand
 
 Use this procedure for scratches and haze on a clean, stable, uncoated plastic surface. Start with the least abrasive step that changes the defect. I used the NOVUS 7100 kit on the clear cover of my [Tomy Atomic Pinball](https://github.com/sjcundy/weekendmaker/blob/main/projects/tomy-atomic-pinball/README.md) in July 2026. The haze is much lighter, and some scratches are still there.
 

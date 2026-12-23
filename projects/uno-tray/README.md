@@ -1,4 +1,4 @@
-# An Elegoo Uno and breadboard bench tray
+# 3D printed tray for an Arduino Uno R3 and a breadboard
 
 In April 2022 I was getting back into electronics and didn't want my Uno and breadboard sliding around the desk. This tray holds both, with a bay beside the Uno for loose parts. I can pick the whole circuit up and move it when I need the desk for something else. There are left and right versions, so you can choose which side the USB cable comes out.
 

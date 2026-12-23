@@ -1,4 +1,4 @@
-# Interlocking stands for spare statue heads
+# 3D printed stands for 1/6-scale statue heads
 
 My brother collects statues, and many of them come with extra heads for a different look. He had nowhere to put the spares where they wouldn't roll around and get scuffed. In April 2022 I designed a small block that holds one head and slides onto the next block, so the row can grow. I also used it to try out dovetail joints and clearances.
 

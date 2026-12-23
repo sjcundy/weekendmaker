@@ -1,4 +1,4 @@
-# Making a leather belt with a 38 mm pattern
+# 38 mm leather belt and keeper: pattern, hole layout and strap length
 
 In February 2024 I made a black leather belt, 38 mm (1½ in) wide, with a loop to hold the tip and a screw that lets the buckle come off. I marked up a leather sample first and drew the belt ends and the loop so I could make them again.
 
@@ -8,7 +8,7 @@ This page has the hole layout, how to work out the strap length, the templates a
 
 *February 19, 2024. The finished belt.*
 
-> **Use waist plus 250 mm.** My saved note and the tip template both say "Waist + 25MM". That is a mistake, and a strap cut to it would be far too short. [The sum is below](#strap-length).
+> **Use waist plus 250 mm.** My saved note said "Waist + 25MM", which was missing a zero, and a label in the Fusion template file says the same. I've corrected the note. If you downloaded it before, a strap cut to the old number would be far too short. [The sum is below](#strap-length).
 
 ## Applies to
 
@@ -163,13 +163,13 @@ The belt is still good. I don't have a recorded test, so these are suggested che
 | [belt-pattern-1to1.pdf](files/belt-pattern-1to1.pdf) | PDF, US Letter | Drawn December 22, 2026 from the cut files | Both ends and the keeper on one page, with a 100 mm bar |
 | [belt-ends-38mm.svg](files/belt-ends-38mm.svg) | SVG, 370 × 38 mm | Mar 2, 2024 | Both ends in one strip. Split it at the 155 mm line. The lines at 80 and 200 mm mark the fold and the main hole, so don't cut them. |
 | [keeper.svg](files/keeper.svg) | SVG, 115 × 18 mm | Mar 2, 2024 | Keeper strip with holes and stitch lines |
-| [template-tip-end.3mf](files/template-tip-end.3mf) | Cura project | Mar 2, 2024 | Printed template for the tip. The length note on it says 25 mm, so don't use that number. |
+| [template-tip-end.3mf](files/template-tip-end.3mf) | Cura project | Mar 2, 2024 | Printed template for the tip. It only has the holes and the main hole line, not the strap length. |
 | [template-buckle-end.3mf](files/template-buckle-end.3mf) | Cura project | Mar 2, 2024 | Printed template for the buckle end |
 | [template-keeper.3mf](files/template-keeper.3mf) | Cura project | Mar 2, 2024 | Printed template for the keeper strip |
 | [keeper-form.3mf](files/keeper-form.3mf) | Cura project | Mar 2, 2024 | Block for shaping the keeper |
 | [belt-cricut-38mm-v5.f3d](files/belt-cricut-38mm-v5.f3d) | Fusion | v5 | Native model for the flat cut files |
-| [belt-templates-38mm-v8.f3d](files/belt-templates-38mm-v8.f3d) | Fusion | v8 | Native model for the printed templates and form |
-| [length-note.txt](files/length-note.txt) | Text | 2024 | My original length note, kept as it was. Use the [sum above](#strap-length) instead. |
+| [belt-templates-38mm-v8.f3d](files/belt-templates-38mm-v8.f3d) | Fusion | v8 | Native model for the printed templates and form. A label inside it still says 25MM, so don't use that number. |
+| [length-note.txt](files/length-note.txt) | Text | Corrected December 2026 | The strap length. The [sum above](#strap-length) shows how it works out. |
 
 ### Changing the size in Fusion
 

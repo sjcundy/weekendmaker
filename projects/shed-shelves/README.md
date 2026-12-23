@@ -1,4 +1,4 @@
-# Three shelves for an 8 × 12 shed
+# Shelves for an 8 × 12 shed: 2×4 plan and cut list
 
 I built three deep shelves for an 8 × 12 ft shed. Each one is a 2×4 frame, 89 × 36 inches, with a ¾ inch plywood top, and it sits on 2×4 ledgers screwed to the wall studs. I drew the plan in April 2025, bought the wood on April 18, 2025 and confirmed the shelves were built in December 2026.
 

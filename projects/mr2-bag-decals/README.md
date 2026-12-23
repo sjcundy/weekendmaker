@@ -1,4 +1,4 @@
-# Replacing lifting decals on my MR2 T-top bags
+# MR2 T-top bag decals: printed replacements with 3M 468MP
 
 The first decals I made for the T-top storage bags in my 1991 Toyota MR2 started lifting at the edges in the heat. They were printed on Cricut printable vinyl, which has its own adhesive. I reprinted them on waterproof paper that has no adhesive and stuck them down with 3M 468MP, a double-sided adhesive sheet. I didn't use iron-on material because I was worried about damaging the bags. I finished on July 20, 2026, and as of December 2026 the new ones haven't lifted.
 

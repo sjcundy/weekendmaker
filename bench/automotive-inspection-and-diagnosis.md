@@ -1,4 +1,4 @@
-# Automotive inspection and diagnosis
+# Automotive inspection and fault diagnosis
 
 I start with the vehicle’s maintenance schedule and service information. Record the symptom, when it occurs, the odometer, and anything recently changed before looking for a cause. Use the vehicle-specific limits, lift points and fastener torques.
 

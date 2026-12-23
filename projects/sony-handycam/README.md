@@ -1,4 +1,4 @@
-# Repairing the display and tape mechanism on a Sony Handycam
+# Sony DCR-HC52 Handycam repair: error C:32:11 and white LCD
 
 My father's Sony DCR-HC52 had a white LCD, and its tape deck kept timing out with the code C:32:11. I got the picture back in October 2026 and replaced the whole tape mechanism in November. I then went back in to restore three dead buttons and replace the battery that keeps the clock running.
 

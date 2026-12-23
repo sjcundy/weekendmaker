@@ -1,4 +1,4 @@
-# Restoring a Tomy Atomic Pinball game
+# Tomy Atomic Arcade Pinball restoration and USB-C power
 
 I found my childhood Tomy Atomic Pinball game in the garage. I wanted to clean it up and get it working so my kids could play it. By September it was back in play on USB-C with a removable adapter that used the original battery contacts.
 
