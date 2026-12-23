@@ -123,6 +123,7 @@ figcaption { padding: .6rem .8rem; font-size: 1rem; line-height: 1.5; border-top
 table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
 th, td { text-align: left; vertical-align: top; padding: .55rem .7rem; font-size: 1rem; line-height: 1.5; }
 th { background: var(--head); color: var(--head-ink); }
+.text th a, .text th a:is(:visited, :hover) { color: inherit; }  /* link colours are too faint on the header fill */
 td { border-bottom: 1px solid var(--line); }
 tbody tr:nth-child(even) { background: var(--panel); }
 .right { text-align: right; } .center { text-align: center; }
