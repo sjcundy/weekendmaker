@@ -8,7 +8,7 @@ That wasn't the end of it. A high-pitched whine started after that visit, and it
 
 ![Drive belt running over a pulley at the side of the Focus engine.](media/drive-belt.webp)
 
-*July 7, 2026. The accessory drive belt while I was looking for the noise. The pulley in this photo isn't identified.*
+*July 7, 2026. The accessory drive belt while I was looking for the noise. The belt is on another pulley here. The A/C compressor pulley is the dark one below it.*
 
 ## Applies to
 
