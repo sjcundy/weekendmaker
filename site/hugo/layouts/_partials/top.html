@@ -1,6 +1,6 @@
 {{- $here := .RelPermalink -}}
 <header class="top" data-pagefind-ignore>
-<a class="brand" href="{{ site.Home.RelPermalink }}">{{ partial "mark.html" . }}<span>WeekendMaker</span></a>
+<a class="brand" href="{{ site.Home.RelPermalink }}" aria-label="WeekendMaker">{{ partial "mark.html" . }}{{ partial "name.html" . }}</a>
 <a class="find" href="{{ "search/" | relURL }}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Search</span></a>
 <nav class="nav" aria-label="Main">
 {{- range slice (slice "Projects" "projects/") (slice "Bench guides" "bench/") (slice "Tools" "tools/") (slice "About" "about/") }}

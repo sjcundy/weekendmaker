@@ -30,7 +30,7 @@ MARKER = ".made-by-convert"
 SKIP_DIRS = {".git", ".github"}
 SITE_DIR = "site"  # this folder, when it sits beside the articles in the public repository
 HERE = Path(__file__).resolve().parent
-ARTICLES = HERE.parent if (HERE.parent / "projects").is_dir() else HERE.parent / "github" / "weekendmaker-public"
+ARTICLES = HERE.parent if (HERE.parent / "README.md").is_file() else HERE.parent / "github" / "weekendmaker-public"
 STATIC_NAMES = {"LICENSE": "LICENSE.txt", "LICENSE-MIT": "LICENSE-MIT.txt"}
 
 FENCE = re.compile(r"^\s*(`{3,}|~{3,})")

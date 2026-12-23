@@ -23,12 +23,11 @@
 <meta property="og:image:alt" content="{{ $card.alt }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#D6A94F">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1A1D21">
-{{- $mark := partial "mark.html" . | replaceRE `class="mark"` `xmlns="http://www.w3.org/2000/svg"` | replaceRE `currentColor` `#8A6A2E` }}
-<link rel="icon" type="image/svg+xml" href="{{ (resources.FromString "favicon.svg" $mark).RelPermalink }}">
-{{- $logo := (resources.Get "logo.png").Crop "1024x760 Center png" }}
-{{- $touch := ($logo.Resize "124x png") | images.Filter (images.Padding 44 28 "#D6A94F") }}
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2EEE7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0D0F12">
+<link rel="icon" type="image/svg+xml" href="{{ (resources.Get "mark-small.svg" | fingerprint).RelPermalink }}">
+{{- $logo := resources.Get "mark.png" }}
+{{- $touch := ($logo.Resize "132x98 png") | images.Filter (images.Padding 41 24 "#F2EEE7") }}
 <link rel="apple-touch-icon" href="{{ $touch.RelPermalink }}">
 {{- $css := slice (resources.Get "css/tokens.css") (resources.Get "css/site.css") | resources.Concat "css/all.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
