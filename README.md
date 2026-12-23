@@ -29,6 +29,21 @@ Newest first in each group. The year is when I finished the work or published th
 - [Explorer engine-bay odour](projects/explorer-odour/README.md): tracing an exhaust-like smell to a coolant hose (2026)
 - [Explorer drive belt](projects/explorer-belt/README.md): replacing the original belt at 200,300 km (2026)
 - [Explorer oil and filter change](projects/explorer-oil-change/README.md): what the 3.5 L V6 takes, the checks before it and a reference procedure (2026)
+- [Explorer spark plugs](projects/explorer-spark-plugs/README.md): plugs, gap and a coil connector with its lock missing (2026)
+
+**Ford Focus**
+
+- [Focus heater fan stuck on high](projects/focus-blower/README.md): failed solder-seal joints behind a good switch (2026)
+- [Focus high idle and stalling](projects/focus-idle/README.md): an aftermarket valve that didn't match, and the one that did (2026)
+- [Focus A/C smell and whine](projects/focus-ac/README.md): a cycling compressor clutch and a compressor that didn't fit (2026)
+
+**Pontiac Firebird**
+
+- [Firebird idle, hard start and smoke](projects/firebird-idle/README.md): codes that pointed the wrong way and a failed fuel pressure regulator (2026)
+
+**More than one car**
+
+- [Slow tire leaks](projects/tire-slow-leaks/README.md): two leaks that were both the valve stem (2026)
 
 ### Electronics builds
 
