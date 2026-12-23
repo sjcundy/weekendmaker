@@ -223,7 +223,7 @@ Use the first two groups to make a wallet. The rest is the source, the earlier t
 | [six-pocket-holes-base-pocket.svg](files/six-pocket-holes-base-pocket.svg) | SVG | Dec 23, 2023 | Same, right-hand base. Flip it for the left. |
 | [six-pocket-holes-t-pocket.svg](files/six-pocket-holes-t-pocket.svg) | SVG | Dec 23, 2023 | Same |
 | [six-pocket-holes-top-pocket.svg](files/six-pocket-holes-top-pocket.svg) | SVG | Dec 23, 2023 | Same, right-hand pocket. Flip it for the left. |
-| [angled-wallet-v6.f3d](files/angled-wallet-v6.f3d) | Fusion | v6 | Native model for the angled wallet |
+| Angled wallet model, version 6 | Fusion | v6 | Left out: private. It has my Autodesk account number saved inside. The SVG pieces above are the same design |
 | [six-pocket-wallet-v3.f3d](files/six-pocket-wallet-v3.f3d) | Fusion | v3 | Native model for the six-pocket wallet |
 | [large-wallet-v3.f3d](files/large-wallet-v3.f3d) | Fusion | v3 | A variation of the angled model with the card width and height swapped. I have no record of making one. |
 | [angled-flat-templates-v23.f3d](files/angled-flat-templates-v23.f3d) | Fusion | v23, Sept 30, 2023 | Flat templates and a printed frame |
@@ -244,7 +244,7 @@ Use the first two groups to make a wallet. The rest is the source, the earlier t
 
 ### Changing the size in Fusion
 
-Start with `card_width`, `card_height`, `card_clearance`, `bill_width` and `leather_thickness`. In all three wallet models `seam_allowance` is 6 mm, which puts the stitch line at 3 mm. `stitch_hole_spacing` is 4 mm and `stitch_hole_diam` is 1.5 mm. The six-pocket model calls that one `stitch_hole_diameter`.
+Start with `card_width`, `card_height`, `card_clearance`, `bill_width` and `leather_thickness`. These are in the six-pocket and large wallet models. In both, `seam_allowance` is 6 mm, which puts the stitch line at 3 mm. `stitch_hole_spacing` is 4 mm and `stitch_hole_diam` is 1.5 mm. The six-pocket model calls that one `stitch_hole_diameter`.
 
 ## Not recorded
 

@@ -150,7 +150,8 @@ Mine is still good, and the buttons work through the leather. I don't have a rec
 | [key-fob-pattern-1to1.pdf](files/key-fob-pattern-1to1.pdf) | PDF, US Letter | Drawn December 22, 2026 from the cut files | Two case outlines and the strap, with a 100 mm bar |
 | [case-outline.svg](files/case-outline.svg) | SVG, 54.85 × 109.30 mm | Mar 2, 2024 | Outline, stitch holes, fob line and strap slot. It also has a second outline without the tab. Delete that one before cutting. |
 | [strap.svg](files/strap.svg) | SVG, 20 × 120 mm | Mar 2, 2024 | Strap outline, three holes and a decorative line 3 mm in |
-| Key fob model v12 and mould model v5 | Fusion | v12 and v5 | Left out: private. They need a clean export first, without my account details. |
+| [key-fob-model-v12.f3d](files/key-fob-model-v12.f3d) | Fusion | v12, exported December 23, 2026 | My model of the fob, editable |
+| Mould model | Fusion | v5 | Left out: private. It has a photo with location data saved inside |
 
 ## Not recorded
 

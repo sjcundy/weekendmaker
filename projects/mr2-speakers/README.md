@@ -154,7 +154,7 @@ The tweeters share the door speaker's wires, so nothing extra is needed for them
 The new stereo didn't trigger the power antenna, so I added a switch for it. My videos from March 20, 2026 show the new stereo out, the old Sony back in the dash and the antenna up. I think I was checking that the old radio still raised it.
 
 1. I tried it first with a temporary switch, in March 2026.
-2. That was only a test, so I replaced it with a proper Toyota push button switch. It sits in one of the blank spots next to the fog light switch, so it looks like it belongs there.
+2. That was only a test, so I replaced it with a proper Toyota push button switch. It sits in one of the blank spots next to the fog light switch, so it looks like it belongs there. I masked it and painted the button black.
 3. The switch sends power to the antenna's trigger wire. The power comes from an add-a-fuse tap at the fuse box, on a fuse that is live in accessory mode. The tap plugs in where the fuse was and gives you a second fused wire.
 
 ![Fuse tap, white plug, red and black wires, two clear lever connectors and a black test switch on a table.](media/antenna-switch-wiring.webp)
@@ -164,6 +164,10 @@ The new stereo didn't trigger the power antenna, so I added a switch for it. My 
 ![Power antenna fully raised on the rear corner of the yellow MR2.](media/antenna-up.webp)
 
 *March 23, 2026. The antenna up, later the same day.*
+
+![A switch wrapped in blue tape with only its black button showing, in front of two cans of Rust-Oleum spray paint.](media/antenna-switch-paint.webp)
+
+*March 23, 2026. Painting the button. The cans are Rust-Oleum Painter's Touch in matte black, and Painter's Touch 2X in matte clear.*
 
 The switch stays in when you press it, and the antenna goes up. The antenna goes down when you press the switch again or turn the car off. You can't leave it up by accident, because the accessory power goes off with the key.
 

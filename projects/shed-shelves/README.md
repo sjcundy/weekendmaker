@@ -2,7 +2,7 @@
 
 I built three deep shelves for an 8 × 12 ft shed. Each one is a 2×4 frame, 89 × 36 inches, with a ¾ inch plywood top, and it sits on 2×4 ledgers screwed to the wall studs. I drew the plan in April 2025, bought the wood on April 18, 2025 and confirmed the shelves were built in December 2026.
 
-The sizes and steps below are from my plan. The finished shelves match it at 89 × 36 inches, and I fitted the ledgers. I don't have a photo of them on this page yet.
+The sizes and steps below are from my plan. The finished shelves match it at 89 × 36 inches, and I fitted the ledgers. I don't have a photo of the shelves, so the pictures here are drawings.
 
 ![Top view of an 89 by 36 inch shelf frame with five cross supports, and the cuts laid out on 92 1/4 inch studs.](media/frame-and-cuts.webp)
 
@@ -52,6 +52,10 @@ The sizes and steps below are from my plan. The finished shelves match it at 89 
 3. Cut the twenty-one 33 inch pieces, two from each stud. *Reference:* clamp a stop so they all come out the same length. The frame is only square if they match.
 4. Rip each plywood sheet to 36 inches, then trim it to 89. That leaves a 12 inch strip from each sheet.
 5. Cut the ledgers.
+
+![Drawing of a 4 by 8 ft plywood sheet, cut at 36 inches and trimmed to 89 inches, with the scrap marked.](media/plywood-cuts.webp)
+
+*From my plan, April 13, 2025. All three sheets are cut the same way.*
 
 *Reference:* support a full sheet on both sides of the cut so it can't pinch the blade, and wear eye and hearing protection. [CCOHS has saw safety guidance](https://www.ccohs.ca/oshanswers/safety_haz/power_tools/saf_elec.html).
 

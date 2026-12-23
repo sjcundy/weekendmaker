@@ -70,9 +70,10 @@ def build(base):
     except convert.ConvertError as e:
         raise SystemExit("The articles have problems:\n  " + "\n  ".join(e.problems))
     shutil.copytree(HERE / "hugo", work, dirs_exist_ok=True)
-    media = work / "static" / "bench"
-    if media.is_dir():  # so Hugo can resize the bench photos too
-        shutil.copytree(media, work / "assets" / "bench")
+    for name in ("bench", "tools"):  # so Hugo can resize their photos too
+        media = work / "static" / name
+        if media.is_dir():
+            shutil.copytree(media, work / "assets" / name)
     made = work / "public"
     env = dict(os.environ, HUGO_RESOURCEDIR=str(TEMP / "photos"), HUGO_CACHEDIR=str(TEMP / "cache"))
     print(next(x for x in run(program("hugo"), "--source", work, "--destination", made, "--baseURL", base,

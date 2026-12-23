@@ -89,8 +89,8 @@ For PAHT-CF, start from the slicer's profile for that filament and use the stand
 ## Steps
 
 1. **Measure your car first.** Take off the old mount and measure the screw spacing, the visor rod, the screw head and the opening. Compare them with the dimensions above. Work gently, since the headliner trim is old.
-2. **Open v5 in Fusion.** The sizes are saved as user parameters under **Modify > Change Parameters**. The useful ones are `base_screw_inset` (11 mm from each end of the 61.5 mm sketch), `rod_post_id` (7 mm), `base_rod_angle` (75°) and `post_fillet`.
-3. **Export the body** as a 3MF or STL. Fusion's free personal version can do this.
+2. **Pick a file.** If my sizes match your car, use the v5 3MF or STL as it is and go to step 4. To change a size, open v5 in Fusion. The sizes are saved as user parameters under **Modify > Change Parameters**. The useful ones are `base_screw_inset` (11 mm from each end of the 61.5 mm sketch), `rod_post_id` (7 mm), `base_rod_angle` (75°) and `post_fillet`.
+3. **If you changed it, export the body** as a 3MF or STL. Fusion's free personal version can do this.
 4. **Print a test in PLA** with the visible face down, since it needs no supports that way. A test part is enough to check the holes, rod and angle. See [test fitting printed parts](../../bench/test-fitting-printed-parts.md).
 5. **Check the socket.** The rod should slide in and turn without play. If it is tight, ream it a little at a time with the visor out of the car. Don't force it, because that splits the post along the layers.
 6. **Check the screw heads.** Each one should sit in its recess and not pull through.
@@ -114,11 +114,13 @@ The original is **MR2 sun visor bracket** by mavera, [on Thingiverse](https://ww
 | File | Format | Revision | What it is for |
 | --- | --- | --- | --- |
 | [mr2-visor-v5.f3d](files/mr2-visor-v5.f3d) | Fusion | **v5, June 18, 2026. Use this one.** | The version I printed and fitted. Editable, with the user parameters. |
+| [mr2-visor-mount-v5.3mf](files/mr2-visor-mount-v5.3mf) | 3MF, mm | v5, exported December 23, 2026 | The same v5 part, ready to slice. It has no print settings, and I haven't printed from this export. |
+| [mr2-visor-mount-v5.stl](files/mr2-visor-mount-v5.stl) | STL, mm | v5, exported December 23, 2026 | The same part for slicers that don't open 3MF. |
 | [mr2-visor-mount-v2.3mf](files/mr2-visor-mount-v2.3mf) | 3MF, Bambu Studio | v2, September 21, 2025. Superseded. | Print project with the PLA settings above. My account number is removed and nothing else is changed. |
-| [mr2-visor-mount-v2.stl](files/mr2-visor-mount-v2.stl) | STL, mm | v2, taken from the 3MF on December 21, 2026. Superseded. | For a quick fit test without Fusion. It has the smaller fillet. |
+| [mr2-visor-mount-v2.stl](files/mr2-visor-mount-v2.stl) | STL, mm | v2, taken from the 3MF on December 21, 2026. Superseded. | The older version, with the smaller fillet. |
 | MR2 sun visor bracket | STL | Left out: third party | mavera's original, from [Thingiverse](https://www.thingiverse.com/thing:4683461). |
 
-There is no STL, STEP or 3MF of v5 yet, so you need Fusion to print it. The second v2 plate holds the same part standing on its edge, so I left it out.
+The second v2 plate holds the same part standing on its edge, so I left it out.
 
 ## Not recorded
 
