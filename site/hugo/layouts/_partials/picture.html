@@ -1,0 +1,11 @@
+{{- /* The 4:3 picture in a tile or beside a line in a list. Takes cover, eager and sizes. */ -}}
+{{- $c := .cover }}{{ $t := $c.tile -}}
+{{- if not $t }}
+<span class="pic plate">{{ partial "mark.html" . }}</span>
+{{- else if eq $t.MediaType.SubType "svg" }}
+<span class="pic drawing"><img src="{{ $t.RelPermalink }}" alt="" loading="lazy"></span>
+{{- else }}
+{{- $s := cond $c.drawing ($t.Fit "400x300 webp q80") ($t.Fill (printf "400x300%s webp q76" $c.tileAt)) }}
+{{- $m := cond $c.drawing ($t.Fit "800x600 webp q80") ($t.Fill (printf "800x600%s webp q74" $c.tileAt)) }}
+<span class="pic{{ if $c.drawing }} drawing{{ end }}"><img src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} {{ $s.Width }}w, {{ $m.RelPermalink }} {{ $m.Width }}w" sizes="{{ .sizes }}" width="{{ $s.Width }}" height="{{ $s.Height }}" alt=""{{ if not .eager }} loading="lazy"{{ end }}></span>
+{{- end -}}

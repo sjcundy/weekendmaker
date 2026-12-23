@@ -3,11 +3,16 @@
 {{- if .IsHome }}{{ $p = site.GetPage (printf "/projects/%s" (index site.Params.home 0)) }}{{ end -}}
 {{- if .Params.project }}{{ $p = site.GetPage (printf "/projects/%s" .Params.project) }}{{ end -}}
 {{- $c := partial "cover.html" $p -}}
-{{- $url := "" }}{{ $alt := "The WeekendMaker mark on cream." -}}
-{{- if and $c.photo (not $c.drawing) -}}
-{{- $url = ($c.photo.Fill "1200x630 jpg q80").Permalink }}{{ $alt = $p.Params.coverAlt | default $p.Title -}}
-{{- if $c.chosen }}{{ $alt = printf "Photo from the article: %s" $p.Title }}{{ end -}}
+{{- $url := "" }}{{ $alt := $c.alt | default $p.Title -}}
+{{- if and $c.preview (ne $c.preview.MediaType.SubType "svg") -}}
+{{- if $c.drawing -}}
+{{- /* Whole, on white, with room around it. */ -}}
+{{- $w := 1120 }}{{ $h := div (mul $c.preview.Height $w) $c.preview.Width }}{{ if gt $h 570 }}{{ $h = 570 }}{{ $w = div (mul $c.preview.Width $h) $c.preview.Height }}{{ end -}}
+{{- $x := sub 1200 $w }}{{ $y := sub 630 $h }}{{ $l := div $x 2 }}{{ $t := div $y 2 -}}
+{{- $url = ($c.preview.Resize (printf "%dx%d png" $w $h) | images.Filter (images.Padding $t (sub $x $l) (sub $y $t) $l "#FFFFFF")).Permalink -}}
+{{- else }}{{ $url = ($c.preview.Fill (printf "1200x630%s jpg q80" $c.previewAt)).Permalink }}{{ end -}}
 {{- else -}}
+{{- $alt = "The WeekendMaker mark on cream." -}}
 {{- $url = ((resources.Get "mark.png").Resize "430x320 png" | images.Filter (images.Padding 155 385 155 385 "#F2EEE7")).Permalink -}}
 {{- end -}}
 {{- return (dict "url" $url "alt" $alt) -}}

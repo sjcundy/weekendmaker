@@ -1,0 +1,154 @@
+# The tile and link preview picture for a page. A project that isn't listed uses its first photo.
+# Bench guides and tools pages have no photo of their own to fall back on, so each one needs a line.
+#   photo    a published photo, or a drawing in assets/covers/ (leave it out to crop the project's first photo)
+#   alt      what it shows. Needed with photo
+#   drawing  true shows it whole, on white
+#   crop     Hugo picks the part of a photo to show. This picks it by hand, in pixels: left, top, width, height. "tile" and "preview" do the same for only one of them
+
+# Projects
+["projects/arcbot"]
+photo = "projects/arcbot/media/bare-board.webp"
+alt = "Front and back of the blue ARCBOT 2030 circuit board before assembly."
+["projects/explorer-belt"]
+drawing = true
+crop = [40, 200, 1410, 560]
+["projects/explorer-fog-lamp"]
+photo = "covers/explorer-fog-lamp.png"
+alt = "Drawing: the Ford fog lamp 4F9Z-15200-AA is the one to buy. The TYC 19-5785-90 works but was too tight in the mount."
+drawing = true
+preview = [0, 135, 1200, 630]
+["projects/explorer-odour"]
+photo = "projects/explorer-odour/media/new-hose-and-clamp.webp"
+alt = "Explorer coolant tank with the new hose and clamp fitted."
+["projects/explorer-spark-plugs"]
+preview = [250, 0, 762, 400]
+["projects/firebird-idle"]
+photo = "projects/firebird-idle/media/added-relay.webp"
+alt = "Relay with taped wires, added beside the fuse box on the Firebird."
+["projects/focus-blower"]
+photo = "covers/focus-blower.png"
+alt = "Drawing: wires that broke through two heat-shrink connectors and touch each other, which kept the fan on high."
+drawing = true
+preview = [0, 135, 1200, 630]
+["projects/fossil-blue"]
+photo = "projects/fossil-blue/media/current-04.webp"
+alt = "Fossil watch with the back off, showing the movement and cell."
+["projects/leather-passport-wallet"]
+photo = "projects/leather-passport-wallet/media/passport-open.webp"
+alt = "Brown leather passport wallet held open, showing the pockets."
+["projects/modular-lightbox"]
+photo = "projects/modular-lightbox/media/controller-silkscreen.webp"
+alt = "The lightbox controller board, powered up."
+["projects/mr2-dimmer"]
+photo = "projects/mr2-dimmer/media/finished-board-front.webp"
+alt = "Finished dimmer board beside a bare one."
+["projects/multiboard"]
+crop = [0, 180, 832, 624]
+["projects/retro-gaming"]
+photo = "covers/retro-gaming.png"
+alt = "Drawing: one game library feeds a Raspberry Pi 5, a Windows laptop, a PSP and a PS Vita."
+drawing = true
+preview = [0, 135, 1200, 630]
+["projects/shed-shelves"]
+drawing = true
+crop = [90, 90, 1400, 625]
+["projects/tool-holder"]
+photo = "projects/tool-holder/media/loaded-side.webp"
+alt = "Electronics tool holder full of tools, seen from the side."
+
+# Bench guides
+["bench"]
+photo = "projects/tomy-atomic-pinball/images/original-wiring.webp"
+alt = "Wiring, lamps and circuit board from the Tomy pinball game laid out on the bench."
+["bench/automotive-inspection-and-diagnosis"]
+photo = "projects/mr2-ac-leak/media/dye-at-service-port.webp"
+alt = "Leak dye glowing green under UV light by an A/C service port."
+["bench/cricut-fit-proof-and-cut"]
+photo = "projects/mr2-bag-decals/media/current-01.webp"
+alt = "Yellow and black replacement decals for the MR2 roof bags."
+["bench/electronics-bench-reference"]
+photo = "projects/modular-lightbox/media/figure-06.webp"
+alt = "Bench supply powering a controller board and an LED strip."
+tile = [130, 0, 1046, 785]
+["bench/electronics-board-bring-up"]
+photo = "projects/mr2-dimmer/media/first-power-up.webp"
+alt = "Bench supply showing 12.00 V and 0.003 A at first power-up."
+tile = [0, 420, 647, 485]
+preview = [0, 440, 520, 273]
+["bench/electronics-measurement-and-fault-finding"]
+photo = "projects/samsung-fridge-cooling/media/cn75-connector.webp"
+alt = "Connector on the fridge control board."
+["bench/electronics-soldering-and-rework"]
+photo = "projects/gikfun/media/qfp44.webp"
+alt = "Close-up of a soldered surface-mount chip on a red board."
+["bench/electronics-transistor-diode-tests"]
+photo = "projects/piano-santa-repair/media/transistors.webp"
+alt = "Row of transistors on the piano-playing Santa's circuit board."
+["bench/hand-soldering-wire-to-board"]
+photo = "projects/tomy-atomic-pinball/images/adapter-component-side.webp"
+alt = "Two small converter boards and a USB-C connector wired together on a green board."
+["bench/leatherwork-pattern-and-test-cut"]
+photo = "projects/leather-belt-and-keeper/media/belt-sample.webp"
+alt = "Leather belt sample with its paper pattern and keeper pieces."
+["bench/modelling-design-and-print-checks"]
+photo = "projects/multiboard/media/gridfinity-shelf-sizes.webp"
+alt = "Computer model of an orange shelf with honeycomb sides."
+drawing = true
+["bench/polishing-clear-plastic"]
+photo = "bench/media/tomy-cover-before-after.webp"
+alt = "Clear pinball cover before and after polishing."
+crop = [0, 0, 1739, 1300]
+["bench/retrobright-plastic"]
+photo = "projects/tomy-atomic-pinball/images/before.webp"
+alt = "Tomy Atomic Pinball before restoration."
+crop = [100, 60, 860, 645]
+["bench/test-fitting-printed-parts"]
+photo = "projects/tool-holder/media/tunnel-magnets.webp"
+alt = "Printed tool holder lifted away from its base."
+["bench/tracing-low-voltage-wiring"]
+photo = "projects/tomy-atomic-pinball/images/original-wiring.webp"
+alt = "Wiring, lamps and circuit board from the Tomy pinball game laid out on the bench."
+["bench/watchmaking-portable-bench"]
+photo = "projects/esq-battery/media/figure-02.webp"
+alt = "ESQ watch movement and cell with the back off."
+["bench/woodworking-shelf-layout-and-fit"]
+photo = "projects/shed-shelves/media/frame-and-cuts.webp"
+alt = "Drawing of a shelf frame from above, with sizes."
+drawing = true
+crop = [90, 90, 1400, 625]
+
+# Tools
+["tools"]
+photo = "projects/tool-holder/media/on-the-rack.webp"
+alt = "Bench rack with hand tools, a power supply and a hot air station."
+preview = [0, 300, 1600, 840]
+["tools/automotive"]
+photo = "projects/mr2-shifter-cables/media/lever-ball-and-plate.webp"
+alt = "MR2 shift lever and ball seat on the bench, with pliers."
+tile = [0, 330, 862, 646]
+preview = [0, 330, 862, 452]
+["tools/cricut-and-vinyl"]
+photo = "projects/mr2-shirt-layouts/media/finished-shirt.webp"
+alt = "Black T-shirt with a yellow iron-on MR2."
+["tools/electronics-bench"]
+photo = "projects/tool-holder/media/on-the-rack.webp"
+alt = "Bench rack with hand tools, a power supply and a hot air station."
+preview = [0, 300, 1600, 840]
+["tools/leatherwork"]
+photo = "tools/media/leather-tools-punches-and-measuring.webp"
+alt = "Leather punches, hammer and measuring tools on a green cutting mat."
+["tools/modelling-and-3d-printing"]
+photo = "projects/small-3d-prints/media/spool-clip.webp"
+alt = "Green and white spools of filament on a wooden shelf."
+["tools/watchmaking"]
+photo = "projects/fossil-blue/media/current-04.webp"
+alt = "Fossil watch in a holder with the back off."
+["tools/woodworking-and-general-shop"]
+photo = "projects/multiboard/media/figure-02.webp"
+alt = "Hand tools in printed holders on a wall panel."
+crop = [0, 180, 832, 624]
+
+# The list of projects
+["projects"]
+photo = "projects/tomy-atomic-pinball/images/finished-overview.webp"
+alt = "The restored Tomy Atomic Pinball game."

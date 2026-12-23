@@ -133,7 +133,11 @@ code, pre { font-family: var(--sjc-font-mono); font-size: .94em; background: var
 code { padding: .05em .25em; overflow-wrap: anywhere; }
 pre { padding: 1rem; overflow-x: auto; border: 1px solid var(--line); } pre code { padding: 0; overflow-wrap: normal; }
 .next { margin-top: 3.5rem; }
-.index > ul { list-style: none; padding: 0; } .index > ul > li { padding: .7rem 0; border-bottom: 1px solid var(--line); margin: 0 !important; }
+.index > ul { list-style: none; padding: 0; max-width: none; } .index > ul > li { padding: .9rem 0; border-bottom: 1px solid var(--line); margin: 0 !important; }
+.index .row { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: .9rem; align-items: start; }
+.row .pic { border: 1px solid var(--line); } .row .line > a { font-weight: 700; }
+@media screen and (min-width: 640px) { .index .row { grid-template-columns: 11rem minmax(0, 1fr); gap: 1.25rem; } }
+@media screen and (min-width: 1100px) { .index > ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.5rem; } }
 @media screen and (max-width: 700px) {
   .stack, .stack tbody, .stack tr, .stack td { display: block; }
   .stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }

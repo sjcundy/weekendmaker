@@ -1,6 +1,15 @@
 {{ define "main" }}
+{{- /* The list as written in the article, with a picture beside each line. */ -}}
+{{- $text := .Content }}{{ $n := 0 -}}
+{{- range .Pages.ByWeight }}{{ $name := path.Base .RelPermalink -}}
+{{- $c := partial "cover.html" . }}{{ if not $c.photo }}{{ errorf "no picture in site/hugo/data/pictures.toml for %s/%s" .Section $name }}{{ end -}}
+{{- $pic := partial "picture.html" (dict "cover" $c "eager" (lt $n 3) "sizes" "(max-width: 639px) 112px, 176px") -}}
+{{- $line := printf `<li><a href="%s/">` $name -}}
+{{- if not (in $text $line) }}{{ errorf "%s: no line for %s" $.Path $name }}{{ end -}}
+{{- $text = replace $text $line (printf `<li class="row"><a class="look" href="%s/" tabindex="-1" aria-hidden="true">%s</a><a href="%s/">` $name $pic $name) -}}
+{{- $n = add $n 1 }}{{ end }}
 <article data-pagefind-body><header class="head"><h1>{{ .Title }}</h1></header>
 <div class="text index">
-{{ .Content }}
+{{ $text | replaceRE `(?s)(<li class="row"><a class="look".*?</a>)(.*?)</li>` `$1<span class="line">$2</span></li>` | safeHTML }}
 </div></article>
 {{ end }}

@@ -23,13 +23,4 @@ homeDescription = "Repairs to cars, electronics, watches and toys, with what fix
 # The projects on the home page, in order. The first one's photo is also the home page's link preview.
 home = ["focus-idle", "samsung-fridge-cooling", "mr2-dash-leds", "sony-handycam", "tomy-atomic-pinball", "mr2-shifter-cables"]
 homeFiles = ["folded-card-holders", "mr2-tie-down", "grid-and-bin-storage"]
-# Articles whose tile is a drawing. It is shown whole, on white.
-drawings = ["explorer-belt", "retro-gaming", "shed-shelves"]
-
-# A better tile photo than the article's first one.
-[params.covers]
-firebird-idle = "media/added-relay.webp"
-fossil-blue = "media/current-04.webp"
-modular-lightbox = "media/controller-silkscreen.webp"
-mr2-dimmer = "media/finished-board-front.webp"
-tool-holder = "media/loaded-side.webp"
+# Tile and link preview pictures are in data/pictures.toml.

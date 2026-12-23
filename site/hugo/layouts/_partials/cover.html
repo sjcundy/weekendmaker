@@ -1,8 +1,24 @@
-{{- /* The tile picture for a project: {photo, drawing, chosen}. */ -}}
-{{- $slug := path.Base .RelPermalink -}}
-{{- $chosen := index site.Params.covers $slug -}}
-{{- $photo := false -}}
-{{- with $chosen | default .Params.cover }}{{ with $.Resources.Get . }}{{ $photo = . }}{{ end }}{{ end -}}
-{{- $drawing := in site.Params.drawings $slug -}}
-{{- if $photo }}{{ if eq $photo.MediaType.SubType "svg" }}{{ $drawing = true }}{{ end }}{{ end -}}
-{{- return (dict "photo" $photo "drawing" $drawing "chosen" $chosen) -}}
+{{- /* The picture for a page, from data/pictures.toml or the project's first photo: {photo, tile, preview, drawing, alt},
+     with tileAt and previewAt set to " Center" when that part was picked by hand. */ -}}
+{{- $key := strings.Trim (.Params.url | default "") "/" -}}
+{{- $set := index hugo.Data.pictures $key | default dict -}}
+{{- $photo := false }}{{ $alt := .Params.coverAlt -}}
+{{- with $set.photo -}}
+{{- $alt = $set.alt }}{{ if not $alt }}{{ errorf "pictures.toml: no alt for %s" $key }}{{ end -}}
+{{- with index (findRESubmatch `^projects/([^/]+)/(.+)$` .) 0 -}}
+{{- $file := index . 2 }}{{ with site.GetPage (printf "/projects/%s" (index . 1)) }}{{ with .Resources.Get $file }}{{ $photo = . }}{{ end }}{{ end -}}
+{{- else }}{{ with resources.Get . }}{{ $photo = . }}{{ end }}{{ end -}}
+{{- if not $photo }}{{ errorf "pictures.toml: photo not found for %s: %s" $key . }}{{ end -}}
+{{- else }}{{ with .Params.cover }}{{ with $.Resources.Get . }}{{ $photo = . }}{{ end }}{{ end -}}
+{{- end -}}
+{{- $out := dict "photo" $photo "tile" $photo "preview" $photo "drawing" ($set.drawing | default false) "alt" $alt "tileAt" "" "previewAt" "" -}}
+{{- if and $photo (eq $photo.MediaType.SubType "svg") }}{{ $out = merge $out (dict "drawing" true) -}}
+{{- else if $photo -}}
+{{- range $which := slice "tile" "preview" }}{{ with index $set $which | default $set.crop -}}
+{{- $x := index . 0 }}{{ $y := index . 1 }}{{ $w := index . 2 }}{{ $h := index . 3 -}}
+{{- if or (gt (add $x $w) $photo.Width) (gt (add $y $h) $photo.Height) }}{{ errorf "pictures.toml: the crop is bigger than the photo for %s" $key }}{{ end -}}
+{{- $part := ($photo.Crop (printf "%dx%d BottomRight png" (sub $photo.Width $x) (sub $photo.Height $y))).Crop (printf "%dx%d TopLeft png" $w $h) -}}
+{{- $out = merge $out (dict $which $part (printf "%sAt" $which) " Center") -}}
+{{- end }}{{ end -}}
+{{- end -}}
+{{- return $out -}}

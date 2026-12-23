@@ -2,13 +2,5 @@
 {{- $p := .page }}{{ $c := partial "cover.html" $p -}}
 {{- $sum := $p.RawSummary -}}
 <a class="tile" href="{{ $p.RelPermalink }}">
-{{- if not $c.photo }}
-<span class="pic plate">{{ partial "mark.html" . }}</span>
-{{- else if eq $c.photo.MediaType.SubType "svg" }}
-<span class="pic drawing"><img src="{{ $c.photo.RelPermalink }}" alt="" loading="lazy"></span>
-{{- else }}
-{{- $s := cond $c.drawing ($c.photo.Fit "400x300 webp q80") ($c.photo.Fill "400x300 webp q76") }}
-{{- $m := cond $c.drawing ($c.photo.Fit "800x600 webp q80") ($c.photo.Fill "800x600 webp q74") }}
-<span class="pic{{ if $c.drawing }} drawing{{ end }}"><img src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} {{ $s.Width }}w, {{ $m.RelPermalink }} {{ $m.Width }}w" sizes="(max-width: 639px) 46vw, (max-width: 959px) 30vw, 300px" width="{{ $s.Width }}" height="{{ $s.Height }}" alt=""{{ if not .eager }} loading="lazy"{{ end }}></span>
-{{- end }}
+{{ partial "picture.html" (dict "cover" $c "eager" .eager "sizes" "(max-width: 639px) 46vw, (max-width: 959px) 30vw, 300px") }}
 <span class="words"><h3 class="name">{{ $p.Title }}</h3><span class="sum">{{ strings.FirstUpper $sum }}</span><span class="group">{{ $p.Params.category }}, {{ $p.Params.year }}</span></span></a>

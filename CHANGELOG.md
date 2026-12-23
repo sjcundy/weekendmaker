@@ -13,3 +13,4 @@
 - Combined the MR2 and Corvette shirts into one page, and four small 3D prints into another. The old website addresses open the new pages.
 - Shortened the Explorer fog lamp page, and took down the sewing tools page until there is a sewing project.
 - Moved notes about missing or conflicting details beside the step they affect, on 24 pages.
+- Added pictures to the Bench guides and Tools pages, and better pictures to project tiles and link previews.
