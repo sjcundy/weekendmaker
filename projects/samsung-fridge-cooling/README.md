@@ -15,6 +15,10 @@ I blamed the inverter board, then the main board. Both were wrong. When I finall
 - **Symptom:** both compartments warm up together after hours of normal cooling, and a power cycle brings it back.
 - **Other models:** the way of thinking works on any fridge with an inverter compressor. The button presses, pins and voltages are for this one. Check yours in its own service manual.
 
+![Silver Samsung rating label listing model RF220NCTASR, R-134a 140 g, 115 V, 3.0 A and March 2020.](media/rating-label.webp)
+
+*The rating label, photographed January 11, 2025. Match the model code on yours.*
+
 ## Safety
 
 - **Unplug the fridge before you open the board cover or touch any wiring.** There is mains voltage on all three boards.
@@ -188,7 +192,7 @@ These are my guesses at the time, not measurements. The real fault was near the 
 | Sealed-system repair | About $300 to $500 or more, before knowing the cause |
 | Replace | CA$1,636.31 delivered, with the old one hauled away |
 
-I replaced it on July 2, 2026. By skipping the technician I gave up a possible claim on Samsung's 10-year compressor part warranty. *Reference:* that kind of warranty usually covers the part and not the labour. If your fridge is still inside it, ask before you decide.
+I ordered the new one on July 2, 2026 and it went in on July 9. By skipping the technician I gave up a possible claim on Samsung's 10-year compressor part warranty. *Reference:* that kind of warranty usually covers the part and not the labour. If your fridge is still inside it, ask before you decide.
 
 **Measure the opening first.** My cabinet leaves 66 inches at the back. A GE GNE25DYRKFS I was looking at has a 68⅝ inch case and wouldn't have fit. The Samsung RF22A4111SR has a 65½ inch case. The height to the top of the hinge is 66¾ inches, but the hinge is at the front, clear of the cabinet. Compare case height, not only overall height.
 
@@ -205,7 +209,7 @@ This was only to get through a week. *Reference:* use a timer rated for the frid
 
 ## How I checked it
 
-The compressor running hot with the coil not getting cold is what I measured and felt. The sealed system is the conclusion from that. **It wasn't confirmed with gauges.** I confirmed on September 29, 2026 that the new fridge was installed and the case was closed.
+The compressor running hot with the coil not getting cold is what I measured and felt. The sealed system is the conclusion from that. **It wasn't confirmed with gauges.** The new fridge went in on July 9, 2026.
 
 ## Where the records disagree
 
@@ -221,12 +225,11 @@ The compressor running hot with the coil not getting cold is what I measured and
 | File | Format | Revision | What it is for |
 | --- | --- | --- | --- |
 | Samsung service manual, with the two circuit diagrams I used | PDF and PNG | RF220NCTASR | Left out: third party. It's Samsung's. Start from [Samsung support](https://www.samsung.com/ca/support/) |
-| Rating label photo | JPEG | June 26, 2026 | Left out: private. It shows the serial number |
+| Full rating label photo | JPEG | June 26, 2026 | Left out: private. It shows the serial number |
 
 ## Not recorded
 
 - Whether it was a leak, a blockage or a weak compressor.
 - Whether the evaporator fan was running during the failure. I didn't take the freezer apart to look.
-- The date the new fridge went in.
 
 Related: [Measuring and finding faults](../../bench/electronics-measurement-and-fault-finding.md) · [Electronics tools](../../tools/electronics-bench.md)

@@ -6,7 +6,7 @@ The part that fooled me was the last one. The toy does nothing until you press i
 
 ![Open brown plastic base with a speaker, a narrow green circuit board, and loose red and black wires.](media/open-base.webp)
 
-*December 7, 2026, 1:31 PM. The base opened up. The loose red wire at the left is the one that was broken.*
+*December 7, 2026, 1:31 PM. The base opened up. The loose red wire at the left is the one that was broken. The loose black wire was fine. I took it off so I could get the board out to inspect it.*
 
 ## Applies to
 
@@ -100,7 +100,7 @@ The board traces had no breaks. After I put it back together I pressed the butto
 
 | Question | Sources | What to go by |
 | --- | --- | --- |
-| Transistor markings | My notes say none could be read. The 2:16 PM photo shows 8550 on one | The photo. *Reference:* 8550 is a common PNP part. I haven't matched it to a Q number |
+| Transistor markings | My notes say none could be read. The 2:16 PM photo shows 8550 on one, and a 2:29 PM photo shows 8050 on another | The photos. *Reference:* 8550 is a common PNP part and 8050 is its NPN partner. I haven't matched either to a Q number |
 | Photos | My notes say there are none. My phone has four from that day | The photos. Two are on this page |
 
 ## Files

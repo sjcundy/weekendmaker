@@ -21,7 +21,7 @@ I only tried the replacement mechanism in an HC52. Sellers list it for other mod
 
 | What I saw | Cause | What I did |
 | --- | --- | --- |
-| LCD lit white with no picture | A fault at the hinge flex cable or its connection. I didn't record which. | Worked on the FP-625 flex. The picture came back. |
+| LCD lit white with no picture | The FP-625 flex cable that runs through the LCD hinge | Replaced the flex. The picture came back. |
 | C:32:11 and “Re-attach the power source” | The cassette compartment was missing. Someone had removed it before I got the camera. | Fitted a complete replacement mechanism |
 | EASY, DISP/BATT INFO and BACK LIGHT did nothing after reassembly | I hadn't fully seated connector CN802 | Reseated it |
 | Clock reset within about 10 seconds without power | The original backup cell no longer held a charge | Replaced the ML621 cell |
@@ -30,7 +30,7 @@ I only tried the replacement mechanism in an HC52. Sellers list it for other mod
 
 | Item | Details | Status |
 | --- | --- | --- |
-| LCD hinge flex | Sony FP-625, part 1-871-484-21 | Bought. I didn't record whether I fitted it or reseated the original. |
+| LCD hinge flex | Sony FP-625, part 1-871-484-21 | Used. I bought three in case one didn't work. |
 | Tape mechanism with drum | N220. Sony lists it as A-1437-006-A. | Used |
 | Backup cell | ML621, rechargeable 3 V, 6.8 × 2.1 mm, bare cell with no tabs | Used. The original was a Sanyo. |
 | Battery and AC adapter | NP-FH50 battery and AC-L200 adapter, both aftermarket | Bought for the camera |
@@ -78,7 +78,7 @@ The backlight worked but there was no image, so I suspected the flex cable that 
 1. Check whether the viewfinder has a picture. If it does, the fault is probably on the LCD side.
 2. Remove the right cabinet, then follow section 2-2-4 to reach the LCD.
 3. Photograph the folds and tape before moving the flex.
-4. Reseat both ends and test. Replace the flex if the picture doesn't return.
+4. Reseat both ends and test. Replace the flex if the picture doesn't return. Mine needed the new flex.
 5. Refold it as HELP03 shows, then move the LCD through its full travel and watch for the picture cutting out.
 
 ![Opened LCD hinge area with the orange ribbon cable and metal frame visible.](media/current-02.webp)
@@ -202,7 +202,6 @@ Left out:
 
 ## Not recorded
 
-- Whether reseating or replacing the FP-625 flex brought the picture back
 - Where both ends of the B08 strip attach
 - The voltage of the old backup cell, and the brand of the new one
 - Whether the tape path needed any adjustment after the swap
