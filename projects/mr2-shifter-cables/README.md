@@ -78,6 +78,11 @@ My record confirms I removed the broken cables, photographed them and inspected 
 4. **Take the select cable off its pin.** Pull the spring clip, then keep the washer with it.
 5. **Pull the two U clips** that hold the cable housings in the slots at the back of the retainer.
 6. **Release the gearbox end.** Remove the clip and plate washers from each cable end, then the clip holding each housing in its bracket.
+
+   ![Both shifter cables in their rusty bracket at the gearbox end, with rubber boots at the lower left.](media/gearbox-end.webp)
+
+   *August 9, 2025. Both cables in their bracket at the gearbox end, seen from above.*
+
 7. **Remove the cable bracket and the grommet retainer** where the cables pass through the bulkhead, then draw the cables out. Note the path they take first.
 8. **Keep the old set until the new one is working.** Lay both beside the new cables and compare the overall length, the rod travel and the end fittings.
 
@@ -131,6 +136,10 @@ The order is the reverse of the parts drawing. My record gives the result and no
 ![Clean bare metal MR2 shift lever retainer refitted on the yellow floor with the lever in place.](media/cleaned-retainer-fitted.webp)
 
 *August 1, 2025. The cleaned retainer back in the car, before the cables were connected.*
+
+![Both new cables connected at the MR2 shift lever, with brass-coloured ends and red and blue tape on the housings.](media/cables-connected-2025.webp)
+
+*August 9, 2025. The MR2Heaven cables connected at the shifter. This is the set that lasted about a year. The red and blue tape marks the two cables.*
 
 ![New cable end with a bright spherical bearing on a pin and a ribbed black rubber boot, seen from under the car.](media/new-spherical-bearing.webp)
 

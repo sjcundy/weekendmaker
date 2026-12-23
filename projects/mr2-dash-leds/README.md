@@ -74,6 +74,10 @@ These are the lamps in the meter by position. The repair manual and the wiring d
 
 **High beam:** the pinout shows a T5 position. My workbook lists a clear T10, 99132-12034, but the pinout's fifth T10 is low fuel. Look at the holder.
 
+![The whole back of the MR2 gauge cluster on a cutting mat, with its green circuit sheet, lamp holders and three wide connectors.](media/cluster-back-whole.webp)
+
+*October 10, 2025. The whole back of the meter, out of the car. The black twist-in parts are lamp holders.*
+
 ![Back of the MR2 gauge cluster showing two large and five small twist-in lamp holders on the printed circuit.](media/cluster-back.webp)
 
 *November 15, 2025. Part of the back of the meter. The two larger twist-in holders are beside a group of five small ones.*

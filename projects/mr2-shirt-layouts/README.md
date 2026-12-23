@@ -39,16 +39,16 @@ If you cut an outline drawing as it is, you get thin white lines and not the car
 
 ## MR2 shirt: size of each piece
 
-I measured these from the photo at the top. The shirt is at a slight angle, so allow a few percent either way. TOYOTA is the widest line, so everything is a share of it.
+I measured these from the photo at the top. The shirt was held up, not laid flat, so allow a few percent either way. TOYOTA is the widest line, so everything is a share of it.
 
 | Part, top to bottom | Width | If TOYOTA is 250 mm |
 | --- | ---: | ---: |
 | TOYOTA | 100% | 250 mm |
-| Emblem, left side | 36% | 90 mm |
-| Car | 96% | 240 mm |
-| "91", left of the last two lines | 28% | 70 mm |
-| MR2 | 49% | 122 mm |
-| TURBO, under MR2 | 48% | 120 mm |
+| Emblem, left side | 33% | 83 mm |
+| Car | 94% | 236 mm |
+| "91", left of the last two lines | 27% | 67 mm |
+| MR2 | 50% | 125 mm |
+| TURBO, under MR2 | 47% | 117 mm |
 
 The 250 mm is only an example. I haven't measured the real print.
 

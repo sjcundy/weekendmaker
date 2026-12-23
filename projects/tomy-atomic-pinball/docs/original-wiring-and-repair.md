@@ -35,6 +35,14 @@ In the workbook, **D1** is the single-cell branch and **D2** is the four-cell br
 
 **Check against the hardware.** On my trace, SW_3_A is a tie point. The rail bridge is between SW_2_AB and SW_3_B. The workbook labels the motor’s red lead at D2−, and the assembly notes place it at D2+. My colour annotations and the July 22 teardown photo support the workbook here. In the teardown photo the red motor wire and the black wire from PCB− visibly end on the same brass piece. That identifies the shared contact in the teardown view. Check continuity and polarity on your own harness before moving a lead. The workbook also swaps the individual tone-contact end labels between rows. The photo shows the blue pair going to the separate leaf contact, and the useful electrical check is the pair across PCB_1 and PCB_2.
 
+![Solder side of the sound board on its speaker mount, with white, yellow, blue, red, black and green wires attached.](../images/sound-board-wires.webp)
+
+*July 22, 2026, before I took any wires off. Down the right edge are the white and yellow speaker wires, the two blue tone-contact wires, red on the pad marked + and black.*
+
+![Back of the power switch with black, white and yellow wires on its tabs, beside a U-shaped brass contact and the motor.](../images/power-switch-tabs.webp)
+
+*July 23, 2026. The back of the power switch. The yellow wire runs from its tab to the brass battery contact. The black and white wires are on the other tabs.*
+
 Keep the two white lamp wires identified separately. I resoldered them using the workbook mapping and confirmed the lamp worked. The closeout records that I did not independently verify the physical pad locations. If both leads are loose, trace them to the board pads and check for a bridge to the adjacent pad before applying power.
 
 ## Reading Figure 15 for a sound fault
@@ -55,6 +63,10 @@ My R, C and Q labels are a key to the workbook. Start at 510 and 512, then check
 - My July 22 Bambu Studio plate names two copies of the v2 leg STL and one spare cover STL. The mesh counts and dimensions in the 3MF match those STLs. The saved profile is X1 Carbon, 0.4 mm nozzle, 0.20 mm layers, four walls, 15% infill, supports on and PETG HF assigned to all three objects. This identifies the saved plate. The installed leg revision, material and print settings remain unverified. Compare the model against the sockets and trial-fit one leg before printing the pair.
 - The spare cover’s original download record points to Cults3D. The listing names the same STL and gives its 80.42 × 130.5 × 8.4 mm dimensions. [Tomy Atomic Pinball Battery Cover by 6mmbrx](https://cults3d.com/en/3d-model/game/tomy-atomic-pinball-battery-cover)
 - The v2 leg’s download record points to Thingiverse. I remember Printables instead. Its exact listing and designer remain unverified. The archive also has an earlier leg STL and a separate door STL, whose use is unverified. Neither is listed on the saved plate.
-- The original rubber ran across two 6.5 mm posts, about 45 mm centre to centre. The caliper read 51.61 mm across the outside of both posts and 6.51 mm across one post, which gives 45.1 mm. The old band had split. It measured 13.5 mm wide, 1.5–1.6 mm thick and 112 mm long laid flat, about the same as the path around the posts. A new ring that long would have no tension, so don’t order by the old band’s length. The closeout supersedes the mechanical notes’ 1½-inch recommendation. I fitted a single 1-inch inside-diameter ring. The path around both posts is about 110.6 mm, so a 1½-inch ring (119.7 mm around) is about 9 mm too long and a 1-inch ring (79.8 mm around) stretches about 39%. Check tension, coverage and clearance to the ball path before ordering more.
+- The original rubber ran across two 6.5 mm posts, about 45 mm centre to centre. The caliper read 51.61 mm across the outside of both posts and 6.51 mm across one post, which gives 45.1 mm. The old band had split. It measured 13.5 mm wide, 1.5–1.6 mm thick and 112 mm long laid flat, about the same as the path around the posts. A new ring that long would have no tension, so don’t order by the old band’s length. The closeout supersedes the mechanical notes’ 1½-inch recommendation. I fitted 1-inch inside-diameter rings, one on each side of the playfield. The path around both posts is about 110.6 mm, so a 1½-inch ring (119.7 mm around) is about 9 mm too long and a 1-inch ring (79.8 mm around) stretches about 39%. Check tension, coverage and clearance to the ball path before ordering more.
+
+![Digital caliper reading 51.61 mm across the outside of two clear posts, with the split black band around them.](../images/post-spacing.webp)
+
+*July 22, 2026. The caliper reads 51.61 mm across the outside of both posts. The old band has split.*
 
 See [USB-C adapter wiring and bench checks](usb-c-adapter-wiring.md) for the module connections, test readings and staged power-up.

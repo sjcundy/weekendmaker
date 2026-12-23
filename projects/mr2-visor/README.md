@@ -14,6 +14,14 @@ This is the oval bracket that holds the sun visor in my 1991 Toyota MR2. I start
 - **Other years and trims:** mavera lists the original bracket for the SW20 in general. I have only fitted mine to my own car. Compare your old mount with the drawing first, starting with the screw spacing, the rod diameter and the lean of the post.
 - **Left and right:** the part is the same from side to side, so one design should work for both. I didn't record which side I fitted.
 
+![Back of a black oval visor mount on a one-inch grid, with a screw hole at each end and a round post in the middle.](media/original-mount-back.webp)
+
+*September 12, 2025. The original mount from behind, on a one-inch grid. The post in the middle holds the visor rod.*
+
+![Front of the same black oval mount, with a textured surface, two screw holes and the rod opening in the middle.](media/original-mount-front.webp)
+
+*The same mount from the side you see in the car.*
+
 ## Dimensions
 
 ![Drawing of the visor mount with overall size, screw spacing, screw recess, post angle and socket diameters.](media/visor-mount-dimensions.webp)

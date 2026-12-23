@@ -4,7 +4,11 @@ The first decals I made for the T-top storage bags in my 1991 Toyota MR2 started
 
 ![Black, white and yellow roof stowage label with a drawing of the bags strapped behind the seats, in English and French.](media/current-01.webp)
 
-*The print file for the decal. The original design and wording are Toyota's. I have no photo of the finished decal on a bag.*
+*The print file for the decal. The original design and wording are Toyota's.*
+
+![Two yellow and white roof storage decals on the black T-top bags behind the MR2's seats.](media/decals-on-bags.webp)
+
+*May 3, 2026. My first decals on both bags, before I replaced them in July. I don't have a photo of the new ones yet.*
 
 ## Applies to
 

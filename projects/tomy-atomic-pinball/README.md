@@ -36,6 +36,10 @@ With the batteries out, the order that makes sense is to expose the head, lift t
 
 One motor drives the bumper and scoring mechanisms. When the ball moves a detector, the shaft powers the bumper’s kick and the scoring linkage advances the reels. A set of contacts also triggers the sound. The lamp flashes from a separate gear-driven contact. That lets you follow a fault from the mechanism to its contact and then to the lamp or sound board. [Pin-table patent](https://patents.google.com/patent/GB2063077A/en)
 
+![Inside of the game with three round bumpers beside a long white drive shaft, and the motor below.](images/mechanism-before.webp)
+
+*July 22, 2026, with the playfield off and everything still in place. The small motor near the bottom turns the grey gear and the long white shaft.*
+
 ## Cleaning the cabinet and clear cover
 
 My cleaning notes list warm soapy water, isopropyl alcohol and ultrasonic cleaning for suitable parts. I didn’t record which method I used on every piece. At reassembly I treated the electrical connections with DeoxIT D5, used 303 Aerospace Protectant on the plastics and lubricated the gears with Super Lube 92003.
@@ -57,7 +61,11 @@ The saved Bambu Studio plate contains two copies of the v2 leg and one spare bat
 - **Legs.** The saved plate uses `tomy_pinball_leg_2.stl`. I remember getting it from Printables, but my download record says Thingiverse. I haven't found the listing or the designer.
 - **Spare battery door.** The same plate uses `AtomicPinballBatteryCover.stl`, which matches the name and dimensions of 6mmbrx’s Cults3D model. [Tomy Atomic Pinball Battery Cover by 6mmbrx](https://cults3d.com/en/3d-model/game/tomy-atomic-pinball-battery-cover)
 
-The original flat rubber band sat across two 6.5 mm posts spaced about 45 mm centre to centre. The caliper read 51.6 mm across the outside of both posts, and I took off the width of one. The old band was about 13.5 mm wide and 1.5–1.6 mm thick. The 1½-inch inside-diameter flipper rubbers I ordered from the measurements were too large. I fitted a single 1-inch inside-diameter replacement ring.
+![Underside of the game with two orange printed legs fitted and a USB cable coming out of the battery door.](images/legs-fitted.webp)
+
+*December 20, 2026. Both printed legs are at the top of this photo, with the USB-C cable coming out of the battery door.*
+
+The original flat rubber band sat across two 6.5 mm posts spaced about 45 mm centre to centre. The caliper read 51.6 mm across the outside of both posts, and I took off the width of one. The old band was about 13.5 mm wide and 1.5–1.6 mm thick. The 1½-inch inside-diameter flipper rubbers I ordered from the measurements were too large. I fitted 1-inch inside-diameter replacement rings, one on each side of the playfield.
 
 The path around both posts is about 111 mm. A 1½-inch ring is about 120 mm around, so it hangs loose by about 9 mm. A 1-inch ring is about 80 mm around and stretches about 39%. That one fits. Next time I’d trial-fit a ring and check both tension and coverage before ordering a set. [Original band measurements](docs/original-wiring-and-repair.md#mechanical-references)
 
@@ -121,15 +129,11 @@ This is the order from my test plan, with the checks I'd want on a repeat build.
 
 ### How I wired the finished board
 
-I assembled the adapter on perfboard. On the component side, the two adjustable D-SUN boards are on the left, the red USB-C breakout is on the right, and the black module is between them. The insulated jumpers on top and the links between pads underneath make up the physical wiring. The breakout is at the right in both photos. As you turn the board over, the top and bottom rows swap positions.
+I assembled the adapter on perfboard. On the component side, the two adjustable D-SUN boards are on the left, the red USB-C breakout is on the right, and the black module is between them. The insulated jumpers on top and the links between pads underneath make up the physical wiring. The [adapter guide](docs/usb-c-adapter-wiring.md#reading-the-finished-board) shows both sides, with a table of the links on each.
 
 ![Component side of the finished adapter, showing both converter boards, the USB-C breakout and the wire jumpers.](images/adapter-component-side.webp)
 
 *December 20. The brown jumper runs across the top. The two orange jumpers cross the middle, and black leads leave the two converter boards on the left.* [Open the component-side photo](images/adapter-component-side.webp)
-
-![Solder side of the finished adapter, showing the hand-wired links and solder bridges between perfboard pads.](images/adapter-solder-side.webp)
-
-*December 20. The solder side shows how the individual perfboard pads are joined. The long horizontal link and the vertical bridge just below it are easiest to see near the USB-C end.* [Open the solder-side photo](images/adapter-solder-side.webp)
 
 The [board photo guide](docs/usb-c-adapter-wiring.md#reading-the-finished-board) identifies visible jumpers and solder links by their pad markings. The photos show how I assembled the board. Which adjustable board supplies each rail and where the hidden leads terminate still need a physical trace.
 
