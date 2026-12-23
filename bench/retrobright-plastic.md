@@ -12,7 +12,7 @@ I used it on the yellowed plastic of my [Tomy Atomic Pinball](https://github.com
 2. Applied Retro-Brite (Sole Sauce, 16 oz) and left it outside in the sun for most of the day.
 3. Finished with 303 Aerospace Protectant once the colour was good enough.
 
-I didn't record the type of plastic, how much I used or how often I checked it, and I don't have matched photos of the colour change.
+I don't know what type of plastic it is.
 
 ## Check the part and product
 

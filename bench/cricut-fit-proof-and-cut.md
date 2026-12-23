@@ -12,8 +12,8 @@ I use vector paths for a cut pattern or stencil and Print Then Cut for a printed
 | --- | --- | --- |
 | Size | 162.9 × 125 mm | About 112 × 22 mm |
 | Printed on | Koala waterproof inkjet paper, matte side | Waterproof printable vinyl |
-| Adhesive | Separate 3M 468MP sheet | Not recorded |
+| Adhesive | Separate 3M 468MP sheet | – |
 | Cut with | Cricut Maker 3, standard blade and a standard material setting, print face up | Cricut, Print Then Cut |
 | Result | No lifting as of December 2026. The first set, on printable vinyl, lifted in the heat | Fitted to the game, and it later started lifting |
 
-I didn't record the exact material setting or pressure for either one. Write yours down when a test cut works.
+Write down your material setting and pressure when a test cut works.

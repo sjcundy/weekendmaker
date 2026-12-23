@@ -53,12 +53,12 @@ The 3 mm line, 4 mm spacing and 1.5 mm holes are the ones in my bifold wallet an
 
 I don't have separate pages for these. The [folded card holders](https://github.com/sjcundy/weekendmaker/blob/main/projects/folded-card-holders/README.md) show them on a real piece, with files and photos.
 
-| Job | What is there | What I haven't recorded |
-| --- | --- | --- |
-| Moulding | Printed block and frame for a damp-formed pocket. I soak the leather just until air bubbles appear, then usually leave it on the mould overnight. | The leather's own drying time. Overnight is my habit, not a tested minimum. |
-| Dyeing and finishing | Order of work and swatches: dye, lotion, then Leather Sheen. By hand I use one coat of dye. With an airbrush I do light passes until I get the colour I want. | Drying time between steps |
-| Stitching | Seam order and hole counts. I bought 0.8 mm waxed thread and John James size 002 harness needles. | How much thread each seam takes, and which thread and needle went on which piece |
-| Snaps | Which half goes in which layer, and the leather thickness at each one. I believe I set them with a standard anvil and a tack hammer. | Which setter went with each snap size |
+| Job | What is there |
+| --- | --- |
+| Moulding | Printed block and frame for a damp-formed pocket. I soak the leather just until air bubbles appear, then usually leave it on the mould overnight. Overnight is my habit, not a tested minimum. |
+| Dyeing and finishing | Order of work and swatches: dye, lotion, then Leather Sheen. By hand I use one coat of dye. With an airbrush I do light passes until I get the colour I want. |
+| Stitching | Seam order and hole counts. I bought 0.8 mm waxed thread and John James size 002 harness needles. |
+| Snaps | Which half goes in which layer, and the leather thickness at each one. I believe I set them with a standard anvil and a tack hammer. |
 
 *Reference:* for snaps, check that the post is long enough for your leather. A post that is too long bends over and one that is too short won't hold. Try one in scrap of the same total thickness.
 

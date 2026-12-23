@@ -1,8 +1,8 @@
 # Testing transistors and MOSFETs with a multimeter's diode mode
 
-**Created:** 2026-12-07
 **Source case:** a piano-playing Santa repair. All example readings were taken in circuit on that board with no markings legible.
-**Status:** Learning reference. Pinouts worked out this way stay ⚠️ unverified until checked against the exact part's datasheet.
+
+A pinout worked out this way is a best guess. Check it against the exact part's datasheet before you rely on it.
 
 ---
 

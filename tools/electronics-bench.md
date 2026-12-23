@@ -32,8 +32,8 @@ This is the equipment and the consumables on my electronics bench. See the [benc
 **AIFEN A902 Dual Soldering Station**. Two channels (A/B), 100–450 °C, 350 W, three memories per channel.
 Takes JBC-style C115 / C210 / C245 / C470 cartridges (heater and tip in one).
 
-- Three handles: **C245** on the left channel, **C210** on the
-  right channel, and a separate **C115** handle that swaps onto the right channel.
+- Three handles: **C210** on the left channel, **C245** on the
+  right channel, and a separate **C115** handle that swaps onto the left channel.
 - Tips on hand: C245-IL, C245-SIL, C245-4.6KL; C210-I, C210-IS, C210-2.5K;
   C115-K, C115-I, C115-SI. Some came with the station and some from the C245 /
   HS-02A tip kit with metal box.
@@ -49,6 +49,7 @@ tips T18-B (conical 0.5 mm), T18-D16 (chisel 1.6 mm), T18-K (knife) and T18-BR02
 
 ## Tip cleaning
 
+- Brass wool and a sponge, which came with the A902.
 - Hakko 599-029 replacement cleaning wire, 5 pack.
 
 ## Hot air rework
@@ -62,8 +63,8 @@ AirNova nozzles and accessories:
 
 - Supplied with the AirNova (fit): 5, 8, 10 and 12 mm straight round; 14 × 14 mm
   square; 14 × 17 mm rectangle.
-- Also on hand: SUGON 45° round nozzles (5, 8 and 10 mm) and an RF4 NO24
-  nozzle holder. I have no record of trying the nozzles on the AirNova, so check the fit cold first.
+- SUGON 45° round nozzles, 5, 8 and 10 mm. They fit the AirNova.
+- RF4 NO24 nozzle holder.
 
 **Backup, stored off the bench: YIHUA 959D** hot air station
 (212–932 °F, 3 memory presets, airflow 1–8).

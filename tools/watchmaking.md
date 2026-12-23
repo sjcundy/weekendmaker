@@ -8,7 +8,7 @@ These are the tools and supplies I keep for watch work. Much of the case kit arr
 
 | Tool or supply | What I used it for |
 | --- | --- |
-| Screw-type case press with 20 dies | Closing the back of my [ESQ quartz watch](https://github.com/sjcundy/weekendmaker/blob/main/projects/esq-battery/README.md) on December 7, 2026, and fitting the new crystal in the [blue Fossil](https://github.com/sjcundy/weekendmaker/blob/main/projects/fossil-blue/README.md). I didn't record which dies I used |
+| Screw-type case press with 20 dies | Closing the back of my [ESQ quartz watch](https://github.com/sjcundy/weekendmaker/blob/main/projects/esq-battery/README.md) on December 7, 2026, and fitting the new crystal in the [blue Fossil](https://github.com/sjcundy/weekendmaker/blob/main/projects/fossil-blue/README.md) |
 | Renata 364 cell | The new cell in the ESQ |
 | 373 (SR916SW) cell | The new cell in the [blue Fossil](https://github.com/sjcundy/weekendmaker/blob/main/projects/fossil-blue/README.md) |
 | Silicone gasket grease | The ESQ's original gasket, which I cleaned and reused |

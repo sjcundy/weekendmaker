@@ -66,17 +66,17 @@ On the ESQ I cleaned the original gasket, found it in good condition, greased it
 
 ## Polish by hand
 
-*Reference:* this is the order in my notes. I haven't recorded polishing a watch case.
+*Reference:* this is the order in my notes.
 
 1. Clean it first. Grit under the cloth makes new scratches.
 2. Find out if it's plated. Try a hidden spot. If a yellow or copper colour comes through, stop, because that is the base metal under the plating.
 3. On bare polished steel, use a jeweller's cloth by hand. A rotary tool rounds off edges quickly.
-4. On brushed steel, pull a strip of fine pad along the grain in one direction. 3M 7448 (grey) is the finer one and 7447 (maroon) is coarser. I have no record of buying either one.
+4. On brushed steel, pull a strip of fine pad along the grain in one direction. 3M 7448 (grey) is the finer one and 7447 (maroon) is coarser.
 5. On an acrylic crystal, use NOVUS 2 for fine scratches, or NOVUS 3 and then 2 for deeper ones. Don't use it on mineral glass or sapphire. The [clear plastic page](polishing-clear-plastic.md) has the steps.
 
 ## Close a back or fit a crystal with the press
 
-I used the screw press to close the ESQ and to fit the Fossil crystal (used). I didn't record which dies I used, so I can't give you sizes. *Reference:* these are the checks from my plan for those jobs.
+I used the screw press to close the ESQ and to fit the Fossil crystal (used). *Reference:* these are the checks from my plan for those jobs.
 
 1. Take the bracelet off so the case can sit flat.
 2. Pick a lower die that rests on the metal case and clears the crystal, crown and lugs.

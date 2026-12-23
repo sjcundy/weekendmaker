@@ -4,7 +4,7 @@ Use this procedure for scratches and haze on a clean, stable, uncoated plastic s
 
 ![The same clear cover twice. On the left it is heavily scratched and hazy under a light bar. On the right the light bar reflects clearly and fewer scratches show.](media/tomy-cover-before-after.webp)
 
-*The Tomy cover on July 26, 2026, at 11:25 am on the left and 2:20 pm on the right. I used all the NOVUS steps in the kit on this cover, but I didn't record which ones came between the two photos.*
+*The Tomy cover on July 26, 2026, at 11:25 am on the left and 2:20 pm on the right.*
 
 ## The short version
 
@@ -24,7 +24,7 @@ The No. 3, No. 2, No. 1 order is the maker's. [NOVUS polishing system](https://n
 - I didn't use the yellowing treatment on it. That isn't for clear plastic. I used it on the [yellowed plastic](retrobright-plastic.md) as a separate job.
 - The scuffs along the left side still show when the light catches them. I'd spend more time polishing if I did it again.
 
-My notes from before the job set out the same order as the table. I didn't record how long each grade took or whether I sanded. I also never identified the plastic, so don't take the result as proof that NOVUS suits yours.
+My notes from before the job set out the same order as the table. I never identified the plastic, so don't take the result as proof that NOVUS suits yours.
 
 ## Setup
 

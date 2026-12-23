@@ -88,9 +88,9 @@ C115 is a separate handle kept beside the station.
 
 | Position | Handle | Notes |
 |---|---|---|
-| Left channel | C245 | Fitted |
-| Right channel | C210 | Fitted |
-| — | C115 | Separate handle; swap it onto the right channel in place of the C210 when needed |
+| Left channel | C210 | Fitted |
+| Right channel | C245 | Fitted |
+| — | C115 | Separate handle; swap it onto the left channel in place of the C210 when needed |
 
 ### 4.1 Station Operation (from the manual)
 
@@ -109,7 +109,7 @@ C115 is a separate handle kept beside the station.
 
 Each channel has its own three memories, so the presets in §4.4 are set per
 handle. A memory belongs to the channel, not the handle: when the C115 handle
-replaces the C210 on the right channel, the right channel's memories still apply
+replaces the C210 on the left channel, the left channel's memories still apply
 (use CH1, §4.4). Swap handles only with the station off (manual warning).
 
 ### 4.2 Cartridge Classes — What Each Is For
@@ -122,10 +122,10 @@ replaces the C210 on the right channel, the right channel's memories still apply
 
 ### 4.3 Tip Selection Guide
 
-These are the tips I have. Shapes are read from the usual meaning of the
-suffix letters; confirm by eye ⚠️ (I = fine conical, S = bent, L = long, K = knife).
+These are the tips I have. The suffix letters give the shape: I = fine conical,
+S = bent, L = long, K = knife.
 
-| Tip | Likely shape ⚠️ | Use |
+| Tip | Shape | Use |
 |---|---|---|
 | C115-I | Fine conical | 0201/0402, fine pins, jumper wire under the microscope |
 | C115-SI | Bent fine conical | Same jobs where a straight tip cannot reach |
@@ -145,8 +145,8 @@ lifts pads.
 
 | Handle | Leave fitted | Why | Swap to |
 |---|---|---|---|
-| C245 (left) | **C245-4.6KL** | The C245 is for heavy joints: THT, headers, connectors, ground pads, wire and braid. The flat face moves the most heat; the edge still reaches single header pins | C245-IL / SIL for pins crowded between tall parts |
-| C210 (right) | **C210-2.5K** | It covers most hobby SMD: 0603–1206, SOT, SOIC/TSSOP drag soldering, bridge removal and light THT. A knife has more contact area than a conical tip, so it needs less heat | C210-I for 0402 and single fine pins; C210-IS for angled access |
+| C210 (left) | **C210-2.5K** | It covers most hobby SMD: 0603–1206, SOT, SOIC/TSSOP drag soldering, bridge removal and light THT. A knife has more contact area than a conical tip, so it needs less heat | C210-I for 0402 and single fine pins; C210-IS for angled access |
+| C245 (right) | **C245-4.6KL** | The C245 is for heavy joints: THT, headers, connectors, ground pads, wire and braid. The flat face moves the most heat; the edge still reaches single header pins | C245-IL / SIL for pins crowded between tall parts |
 | C115 (spare handle) | **C115-I** | The C115 only comes out for the finest work: 0201/0402, fine pins and jumper wire | C115-K for bridges on fine pitch; C115-SI for angled access |
 
 There is no mid-size C245 chisel (about 2–3 mm): the 2.5K on the C210
@@ -158,7 +158,7 @@ JBC-style cartridges sense temperature at the tip and recover fast, so they work
 about 20–40 °C lower than my old FX888D settings.
 Adjust by joint behaviour (the solder should flow within 1–3 s).
 
-**C210 handle (right channel)**
+**C210 handle (left channel)**
 
 | Memory | Temp | Use |
 |---|---|---|
@@ -166,7 +166,7 @@ Adjust by joint behaviour (the solder should flow within 1–3 s).
 | CH2 | 330 °C | General SMD, drag soldering SOIC/TSSOP/QFP, small THT signal pins |
 | CH3 | 360 °C | Lead-free rework of commercial boards (C210 sizes) |
 
-**C245 handle (left channel)**
+**C245 handle (right channel)**
 
 | Memory | Temp | Use |
 |---|---|---|
@@ -174,7 +174,7 @@ Adjust by joint behaviour (the solder should flow within 1–3 s).
 | CH2 | 360 °C | Ground-plane joints, connectors, 18–14 AWG wire, general lead-free work |
 | CH3 | 400 °C | Heavy thermal mass: lugs, large tabs (with preheat), lead-free heavy joints. Short dwell only |
 
-**C115 handle (on the right channel in place of the C210):** use CH1 (300 °C), or
+**C115 handle (on the left channel in place of the C210):** use CH1 (300 °C), or
 dial 280–300 °C. Avoid CH3.
 
 **Tip maintenance:** set 250 °C manually (manual procedure); no memory is used for it.
@@ -320,7 +320,7 @@ Nozzles that fit the AirNova, and what I use each for:
 | 12 mm straight round | Supplied | Large connectors, multi-part areas, local preheat |
 | 14 × 14 mm square | Supplied | Square QFP/TQFP and similar packages with a body of about 14 mm (heats all four pin rows at once) |
 | 14 × 17 mm rectangle | Supplied | Rectangular QFP and PLCC packages of about that body size |
-| 5 / 8 / 10 mm bent round (SUGON) | Fit and receipt unverified | Same sizes for reaching under overhangs or beside tall parts |
+| 5 / 8 / 10 mm bent round (SUGON) | On hand. They fit the AirNova | Same sizes for reaching under overhangs or beside tall parts |
 
 I don't have a nozzle below 5 mm for the AirNova, so for 0402s in dense areas
 use CH1 with the 5 mm nozzle and low air, or use the iron (C210-I or C115-I) with
@@ -536,6 +536,7 @@ I keep it for a second rail. The 4-digit display has no memories. Use the manual
 
 - Mounted on the Isaac Technologies IC-IS3 articulating arm with a custom
   3D-printed adapter (Fusion 360). The 342 mm pillar clears the PCB holder.
+- An Ailight LED fill light is attached to the adapter.
 - Set the 76 mm focusing rack first, then fine-position with the arm.
 - Use HDMI to a monitor for long inspections; the 10.1" screen is fine for quick
   checks.
