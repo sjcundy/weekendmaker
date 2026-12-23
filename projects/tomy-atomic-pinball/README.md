@@ -57,9 +57,9 @@ The saved Bambu Studio plate contains two copies of the v2 leg and one spare bat
 - **Legs.** The saved plate uses `tomy_pinball_leg_2.stl`. I remember getting it from Printables, but my download record says Thingiverse. I haven't found the listing or the designer.
 - **Spare battery door.** The same plate uses `AtomicPinballBatteryCover.stl`, which matches the name and dimensions of 6mmbrx’s Cults3D model. [Tomy Atomic Pinball Battery Cover by 6mmbrx](https://cults3d.com/en/3d-model/game/tomy-atomic-pinball-battery-cover)
 
-The original flat rubber band sat across two 6.5 mm posts spaced 58 mm centre to centre. The old band was about 13.5 mm wide and 1.5–1.6 mm thick. The 1½-inch inside-diameter flipper rubbers I ordered from the measurements were too large. I fitted a single 1-inch inside-diameter replacement ring.
+The original flat rubber band sat across two 6.5 mm posts spaced about 45 mm centre to centre. The caliper read 51.6 mm across the outside of both posts, and I took off the width of one. The old band was about 13.5 mm wide and 1.5–1.6 mm thick. The 1½-inch inside-diameter flipper rubbers I ordered from the measurements were too large. I fitted a single 1-inch inside-diameter replacement ring.
 
-The path around both posts is about 136 mm. A 1½-inch ring is about 120 mm around, so it only stretches about 14%, and it was too large. A 1-inch ring is about 80 mm around and stretches about 70%. That one fits. Next time I’d trial-fit a ring and check both tension and coverage before ordering a set. [Original band measurements](docs/original-wiring-and-repair.md#mechanical-references)
+The path around both posts is about 111 mm. A 1½-inch ring is about 120 mm around, so it hangs loose by about 9 mm. A 1-inch ring is about 80 mm around and stretches about 39%. That one fits. Next time I’d trial-fit a ring and check both tension and coverage before ordering a set. [Original band measurements](docs/original-wiring-and-repair.md#mechanical-references)
 
 ![A single orange rubber ring stretched around two clear posts on the playfield.](images/replacement-rubber.webp)
 
@@ -115,9 +115,9 @@ This is the order from my test plan, with the checks I'd want on a repeat build.
 7. Try the scoring, bumpers, sound and lamp. Write down the current at startup and while it runs.
 8. Swap in the USB-C adapter only after the game passes on the bench supplies, and use those readings to check its rating.
 
-![The USB-C adapter board connected by four clip leads to the contacts in the empty battery compartment.](images/adapter-on-clip-leads.webp)
+![Empty five-cell battery tray with yellow, red, white and black clip leads on its contacts.](images/clip-leads-on-battery-contacts.webp)
 
-*July 27, 2026. The adapter on clip leads at the battery contacts, before the dummy shells.*
+*August 1, 2026. Clip leads on the battery contacts. For the single cell, red is on + and white is on −. For the four cells, yellow is on + and black is on −.*
 
 ### How I wired the finished board
 

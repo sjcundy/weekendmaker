@@ -15,3 +15,4 @@
 - Moved notes about missing or conflicting details beside the step they affect, on 24 pages.
 - Added pictures to the Bench guides and Tools pages, and better pictures to project tiles and link previews.
 - Added a note on how the pages are written, on the About page and at the bottom of every page.
+- Corrected the Tomy Atomic Pinball post spacing to about 45 mm, and replaced a photo that showed two of the adapter leads the wrong way round.
