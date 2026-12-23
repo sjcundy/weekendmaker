@@ -8,7 +8,7 @@ These are my tools and materials, by type of work. Individual projects list the 
 
 ## Modelling and 3D printing
 
-- [Modelling and 3D printing tools and materials](modelling-and-3d-printing.md) — CAD, printers, build surfaces, hotends and fit checks.
+- [Modelling and 3D printing tools and materials](modelling-and-3d-printing.md) — CAD, printer, build surfaces, hotends and fit checks.
 
 ## Cricut and vinyl
 
@@ -28,4 +28,4 @@ These are my tools and materials, by type of work. Individual projects list the 
 
 ## Woodworking and general shop
 
-- [Woodworking and general shop tools and materials](woodworking-and-general-shop.md) — Layout, work-holding, saws, drilling, hand tools, painting and restoration products.
+- [Woodworking and general shop tools and materials](woodworking-and-general-shop.md) — Layout, work-holding, saws, drilling, hand tools, painting, scale modelling and restoration products.

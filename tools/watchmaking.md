@@ -31,7 +31,6 @@ These are the tools and supplies I keep for watch work. Much of the case kit arr
 | Tool | Size or contents | Status |
 | --- | --- | --- |
 | Fasmov watch screwdrivers | 10 drivers with 20 spare blades | Received |
-| GearWrench 85035 micro driver set | 35 pieces | On hand |
 | Tweezers | Titanium and ceramic-tipped. Use the ceramic tips to handle a cell | On hand |
 | Fibreglass brush pen | For light rust | On hand |
 | Oiling pens | 4 | Received |

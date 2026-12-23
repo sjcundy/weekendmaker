@@ -1,6 +1,6 @@
 # Electronics bench tools and consumables
 
-**Last updated:** December 22, 2026. Added the small screwdrivers, headband magnifier, label maker and air duster.
+**Last updated:** December 23, 2026. Took off tools I no longer have or list, and added the microscope fill light.
 
 This is the equipment and the consumables on my electronics bench. See the [bench procedures](../bench/electronics-bench-reference.md) for settings, operating notes and checks. My projects list the individual components they use.
 
@@ -9,7 +9,7 @@ This is the equipment and the consumables on my electronics bench. See the [benc
 ## Index
 
 - [Soldering stations](#soldering-stations)
-- [Soldering stand and tip cleaning](#soldering-stand-and-tip-cleaning)
+- [Tip cleaning](#tip-cleaning)
 - [Hot air rework](#hot-air-rework)
 - [Hot plate](#hot-plate)
 - [Inspection and measurement](#inspection-and-measurement)
@@ -26,14 +26,13 @@ This is the equipment and the consumables on my electronics bench. See the [benc
 - [Wiring and connections](#wiring-and-connections)
 - [Component storage](#component-storage)
 - [Practice kits](#practice-kits)
-- [What isn't confirmed](#what-isnt-confirmed)
 
 ## Soldering stations
 
 **AIFEN A902 Dual Soldering Station**. Two channels (A/B), 100–450 °C, 350 W, three memories per channel.
 Takes JBC-style C115 / C210 / C245 / C470 cartridges (heater and tip in one).
 
-- Three handles (confirmed December 11, 2026): **C245** on the left channel, **C210** on the
+- Three handles: **C245** on the left channel, **C210** on the
   right channel, and a separate **C115** handle that swaps onto the right channel.
 - Tips on hand: C245-IL, C245-SIL, C245-4.6KL; C210-I, C210-IS, C210-2.5K;
   C115-K, C115-I, C115-SI. Some came with the station and some from the C245 /
@@ -44,16 +43,13 @@ Takes JBC-style C115 / C210 / C245 / C470 cartridges (heater and tip in one).
 Presets, cartridge/tip guide and tip maintenance are in the procedures reference
 (§4).
 
-**Backup, stored off the bench (confirmed December 11, 2026): Hakko FX888D-23BY** with T18
+**Backup, stored off the bench: Hakko FX888D-23BY** with T18
 tips T18-B (conical 0.5 mm), T18-D16 (chisel 1.6 mm), T18-K (knife) and T18-BR02
-(angled R0.2). My purchase list shows two of these stations. I haven't checked whether I still have both.
+(angled R0.2).
 
-## Soldering stand and tip cleaning
+## Tip cleaning
 
-The TS101 kit was returned and is out of my working set.
-
-Stand: Hakko FH-300 with 599B brass tip cleaner; Hakko 599-029 replacement
-cleaning wire, 5 pack.
+- Hakko 599-029 replacement cleaning wire, 5 pack.
 
 ## Hot air rework
 
@@ -68,9 +64,8 @@ AirNova nozzles and accessories:
   square; 14 × 17 mm rectangle.
 - Also on hand: SUGON 45° round nozzles (5, 8 and 10 mm) and an RF4 NO24
   nozzle holder. I have no record of trying the nozzles on the AirNova, so check the fit cold first.
-- **Do not fit the AirNova:** MECHANIC 861-series nozzle sleeve set, 850-type 45° 4 mm nozzle, and the YIHUA eight-piece straight nozzle set (3–12 mm).
 
-**Backup, stored off the bench (confirmed December 11, 2026): YIHUA 959D** hot air station
+**Backup, stored off the bench: YIHUA 959D** hot air station
 (212–932 °F, 3 memory presets, airflow 1–8).
 
 **SEEKONE Mini Heat Gun**: 350W, 2-temp settings (260 °C / 450 °C). Heat shrink
@@ -88,7 +83,7 @@ if the target area fits.
 - **Andonstar AD249S-M**: 10.1" HDMI digital microscope, 2000x, 2160P UHD,
   3 lens, 32G card. Mounted on Isaac Technologies IC-IS3 articulating arm
   pillar clamp stand (76 mm focusing rack, 342 mm vertical pillar) via a
-  custom 3D-printed adapter (Fusion 360).
+  custom 3D-printed adapter (Fusion 360). An Ailight LED fill light is attached to the adapter.
 - **OWON XDM1241 bench multimeter**: 4½ digit (55,000 count), true RMS,
   battery (4400 mAh, USB-C), K-type/PT100 temperature input, 1000-point logging,
   CAT I 1000 V / CAT II 600 V. Primary
@@ -131,7 +126,7 @@ Usage guides for each are in the procedures reference (§12–§14).
 
 **Wanptek 30 V / 10 A programmable DC bench supply**: 300 W, three memories
 (M1–M3), OCP short-circuit protection, 18 W USB fast-charge port, PC interface.
-Model APS3010H (confirmed December 11, 2026). Primary bench supply.
+Model APS3010H. Primary bench supply.
 
 **SPS-12003N DC Bench Power Supply**: 0–120V, 0–3A, 4-digit LED, 5V/2A USB.
 Secondary supply for anything above 30 V or a second rail.
@@ -159,8 +154,6 @@ reference (§10).
 
 ## Bench and work holding
 
-- Spurtar silicone soldering mat: 17.7" × 11.8", heat resistant to 932 °F,
-  magnetic.
 - Large silicone soldering mat: 60 cm × 35 cm, heat resistant, fireproof
   (grey).
 - MMOBIEL adjustable PCB holder: 360° rotation.
@@ -187,7 +180,6 @@ reference (§10).
   - Bristle end (pig mane): anti-static, non-destructive; IC pad and chip
     cleaning.
 - Mechanic steel debonding brushes, 2, for specialist chip and adhesive rework. See the procedure before using one near pads.
-- Aoyue brass wire tip cleaner: no water needed, pen-type.
 - 2UUL DA85 CVT Grinder Pro electric grinding pen: USB-C, stepless speed.
 - MECHANIC L1 Pro UV curing light, 7 W: UV solder mask and UV glue curing.
 - VCELINK automatic wire stripper and cutter: 2-in-1, adjustable.
@@ -197,7 +189,6 @@ reference (§10).
 - Solsop pass-through RJ45 crimping kit, for Cat5, Cat5e and Cat6 plugs.
 - Preciva Mini-Fit Jr crimping tool kit: 12 types 2–10 pin Molex 4.2mm connectors.
 - Flush cutter / side cutter: 2-piece, electrical wire, mini.
-- GearWrench 85035 micro driver set, 35 pieces.
 - MulWark magnetic mini screwdrivers, 6.
 - HANGLIFE heat-set insert tips: M2 / M2.5 / M3 / M4 / M5 / M6, compatible with soldering iron.
 - iFixit Jimmy: electronics prying and opening tool.
@@ -249,7 +240,6 @@ reference (§10).
 - 14-piece port cleaning brush set.
 - Cordless air duster.
 - MaAnt MY-065 cleaning sponge.
-- Black finger cots, 100.
 - Kimtech Science KimWipes: 4.4 × 8.4 in, 1-ply, 286 count. Lint-free lens
   and PCB wipes.
 - Screen cleaner spray 16oz: LCD/LED/OLED safe, for microscope and display cleaning.
@@ -284,9 +274,3 @@ reference (§10).
 - Gikfun EK7028 surface-mount practice board.
 - Gikfun EK1999 retro game soldering kit.
 - Gikfun GK1023 surface-mount practice kit.
-
-## What isn't confirmed
-
-- **In my records without a purchase entry:** the three Gikfun kits above.
-- **Not tested yet:** many of the small repair tools on this page came from my order list. A listing here means I have
-  the tool, or the order shows it was delivered. It doesn't mean I've used it on a job.

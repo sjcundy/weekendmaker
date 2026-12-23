@@ -26,7 +26,7 @@ If you’re at the bench with an early five-cell game, start with the [original 
 
 - **Electronics.** An AstroAI multimeter is listed in my bench notes. I used two separate bench supplies for the power test and hand soldering tools for the lamp leads and perfboard. [Electronics tools](../../tools/README.md#electronics) · [Tracing low-voltage wiring](../../bench/tracing-low-voltage-wiring.md) · [Hand soldering a wire to a board](../../bench/hand-soldering-wire-to-board.md)
 - **Printed parts.** I kept a Bambu Studio plate with an X1 Carbon profile for the legs and spare door. [Modelling and 3D printing tools](../../tools/README.md#modelling-and-3d-printing) · [Test-fitting a printed part](../../bench/test-fitting-printed-parts.md)
-- **Front label.** I used an inkjet print on waterproof printable vinyl and cut it with Cricut Print Then Cut. [Cricut and vinyl tools](../../tools/README.md#cricut-and-vinyl)
+- **Front label.** I printed it on waterproof printable vinyl with my Canon TS9521C inkjet and cut it with Cricut Print Then Cut. [Cricut and vinyl tools](../../tools/README.md#cricut-and-vinyl)
 
 ## Opening the game and tracing the mechanism
 

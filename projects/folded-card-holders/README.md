@@ -67,7 +67,7 @@ I bought [Tokonole burnishing gum](https://www.amazon.ca/dp/B017X8GL9A) and blac
 - Snap setter and anvil from the kit, a hammer and a granite or marble slab
 - 3D printer. I used an Elegoo Neptune 2S.
 
-There are more details on the [leatherwork tools](../../tools/leatherwork.md) and [3D printing tools](../../tools/modelling-and-3d-printing.md) pages.
+There are more details on the [leatherwork tools](../../tools/leatherwork.md) page.
 
 ![Workbench with dyed leather pieces, a snap kit, hammer, needles, binder clips and four finished holders.](media/bench-during-batch.webp)
 

@@ -322,8 +322,7 @@ Nozzles that fit the AirNova, and what I use each for:
 | 14 × 17 mm rectangle | Supplied | Rectangular QFP and PLCC packages of about that body size |
 | 5 / 8 / 10 mm bent round (SUGON) | Fit and receipt unverified | Same sizes for reaching under overhangs or beside tall parts |
 
-The MECHANIC 861-series sleeves, the 850-type 45° 4 mm nozzle and the YIHUA
-8-piece set do not fit. There is no nozzle below 5 mm, so for 0402s in dense areas
+I don't have a nozzle below 5 mm for the AirNova, so for 0402s in dense areas
 use CH1 with the 5 mm nozzle and low air, or use the iron (C210-I or C115-I) with
 hot plate preheat.
 

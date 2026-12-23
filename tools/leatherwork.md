@@ -98,8 +98,6 @@ These are the tools and supplies I have for leather. **Used** means a project pa
 
 ## Supplies
 
-I haven't counted what is left of these. My records and photos show what I had and not which project it went into.
-
 ![Bottles of Eco-Flo and Fiebing's leather dye in a white tray, beside black thread and a jar of clear Tokonole.](media/leather-dyes.webp)
 
 *June 6, 2025. My dyes and finishes.*

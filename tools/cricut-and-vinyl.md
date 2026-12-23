@@ -16,17 +16,15 @@ I use a Cricut for vinyl, stencils, printed labels and leather patterns. **Used*
 | Scoring wheel tip | For the Maker, bought in October 2023 | On hand |
 | Engraving tip and QuickSwap housing | For the Maker, bought in October 2023 | On hand |
 | Debossing tip | Fine, for the Maker, bought in October 2023 | On hand |
-| 12 × 12 in machine mats | LightGrip, StandardGrip and StrongGrip. Variety packs in 2023 and January 2026, and two more StrongGrip in February 2024 | Used. I didn't record which one I used for each job |
+| 12 × 12 in machine mats | LightGrip, StandardGrip and StrongGrip. Variety packs in 2023 and January 2026, and two more StrongGrip in February 2024 | Used |
 | Card mat | 2 × 2, holds four cards | On hand |
 | Cricut Design Space | Layout, cutting and Print Then Cut | Used |
 | Inkscape | Drawing and cleaning up SVG files. Version 1.3.2 for the shirts | Used |
-| Inkjet printer | Model not recorded | Used |
+| Inkjet printer | Canon TS9521C | Used |
 | Pen set | 36 dual-tip pens, sold for the Maker and Explore | On hand |
 | Self-healing mat | 12 × 12 in, for cutting by hand | On hand |
 
 *Reference:* use LightGrip for paper, StandardGrip for vinyl and most cardstock, and StrongGrip for thick or stiff material. Check the largest size your own machine can cut before you copy one of my layouts. The bag decals are 162.9 × 125 mm, which is too wide for the smallest machines.
-
-I have no record of a job that used the knife blade, scoring wheel, engraving tip or debossing tip. *Reference:* they fit the Maker machines, including my Maker 3. They don't fit an Explore, so check which machine a tool is for before you buy it.
 
 ## Weeding, pressing and finishing
 
@@ -47,7 +45,7 @@ I have no record of a job that used the knife blade, scoring wheel, engraving ti
 | Material | Size | Where I used it | How it lasted |
 | --- | --- | --- | --- |
 | Cricut printable waterproof vinyl | Has its own adhesive | First set of bag decals | The edges lifted in the heat of the car |
-| Waterproof printable vinyl | Brand not recorded | Tomy front label, 112 × 22 mm | It later started lifting |
+| Waterproof printable vinyl | | Tomy front label, 112 × 22 mm | It later started lifting |
 | Koala waterproof inkjet paper | Matte, 8.5 × 11 in, 7 mil, no adhesive | Second set of bag decals, fitted July 2026 | No lifting as of December 2026 |
 | 3M 468MP transfer adhesive | 12 × 12 in sheets, rated to 204 °C (400 °F) in the listing | On the back of the Koala paper | Same |
 
@@ -60,8 +58,4 @@ Don't add 468MP to vinyl that already has an adhesive. The old adhesive is still
 | VViViD stencil film | Blue, low tack, 12 in × 25 ft | On hand |
 | Cricut printable waterproof holographic stickers | US Letter, 5 sheets | Bought in January 2024 |
 | Clear acetate | 12 × 12 in | Bought in November 2024 |
-| Transfer tape | Cricut StrongGrip, 2 rolls, and a 21 ft Cricut roll | Bought in October 2023. I haven't counted what is left |
-
-## Not recorded
-
-- The blade pressure, and which mat and transfer tape went with each job. Make a small test cut in a corner first.
+| Transfer tape | Cricut StrongGrip, 2 rolls, and a 21 ft Cricut roll | Bought in October 2023 |

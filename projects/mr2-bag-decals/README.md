@@ -35,7 +35,7 @@ Adding 468MP over the back of printable vinyl doesn't fix that, because the orig
 | --- | --- | --- |
 | [Koala waterproof inkjet paper](https://www.amazon.ca/dp/B09YM51GYK) | Matte white, 8.5 × 11 in, 7 mil, 30 sheets. It's a vinyl-based sheet with no adhesive and prints on the matte side only. | Ordered June 24, 2026. Used. |
 | [Gizmo Dorks 3M 468MP sheets](https://www.amazon.ca/dp/B01HP2CEG8) | Double-sided adhesive with a liner on each side. 12 × 12 in, pack of 5. The listing gives 204 °C (400 °F). | Ordered June 24, 2026. Used. |
-| Inkjet printer | Model not recorded | Used |
+| Inkjet printer | Canon TS9521C | Used |
 | Cricut Maker 3 and mat | Standard blade and a standard material setting. I didn't record which mat. | Used |
 | Flat weight | To hold the decal down while it bonds | Used |
 | Isopropyl alcohol and a clean cloth | For the bag surface | Used |

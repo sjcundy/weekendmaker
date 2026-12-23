@@ -106,8 +106,6 @@ I borrowed a circular saw for the shed shelves, so it isn't on this list.
 | NEIKO 10181A step bits | 3 pieces | On hand |
 | DeWalt DWARA120 right angle attachment | For tight spots | On hand |
 
-I haven't written down the individual router, Forstner or hole saw sizes.
-
 ## Hand tools
 
 | Tool | Details | Status |
@@ -147,6 +145,12 @@ Sockets, ratchets, impact wrenches and extractors are on the [automotive](automo
 | Milwaukee M18 FUEL blower | 3017-20 | On hand |
 | Magnasonic ultrasonic cleaner | 20 oz (600 mL) | On hand |
 | DK SONIC ultrasonic cleaner | 6 L, 180 W, with heater | Used on the [MR2 shifter parts](https://github.com/sjcundy/weekendmaker/blob/main/projects/mr2-shifter-cables/README.md) |
+
+## Scale modelling
+
+| Tool | Details | Status |
+| --- | --- | --- |
+| BXQINLENX model tool kit | 39 pieces | On hand |
 
 ## Lights and storage
 
