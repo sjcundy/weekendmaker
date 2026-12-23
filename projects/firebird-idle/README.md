@@ -93,7 +93,7 @@ The mechanic did this work on September 2, 2026. I don't have an invoice, so the
 
 | Part | Number | Status |
 | --- | --- | --- |
-| Fuel pressure regulator | Not recorded | Fitted by the mechanic |
+| Fuel pressure regulator | ACDelco 217-3295 (GM 19236424) | Fitted by the mechanic |
 | Heater hoses | Not recorded | Fitted by the mechanic |
 | EGR valve | GM Genuine 214-5083 (GM 17113381), $92.06 | Delivered August 13, 2026. Not fitted by the mechanic, and I have no record of it going in since |
 
@@ -109,7 +109,7 @@ No design or project files exist for this article.
 
 ## Not recorded
 
-- How the mechanic found the regulator, its part number and the cost.
+- How the mechanic found the failed regulator, and the cost.
 - Which heater hoses were changed, and the type and amount of coolant.
 - What caused the knock, and whether it has been heard since.
 - The odometer reading.

@@ -17,3 +17,4 @@
 - Added a note on how the pages are written, on the About page and at the bottom of every page.
 - Corrected the Tomy Atomic Pinball post spacing to about 45 mm, and replaced a photo that showed two of the adapter leads the wrong way round.
 - Added photos to the Tomy pinball, MR2 dash LED, shirt, bag decal, visor and shifter cable pages, and measured the MR2 shirt layout again.
+- Added the fuel pressure regulator part number to the 1997 Firebird idle page.
