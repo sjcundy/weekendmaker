@@ -14,7 +14,7 @@ This page has the pattern with sizes, the cut files, the printed templates and t
 
 ## Applies to
 
-- **Passport:** the model uses an 88 × 125 mm booklet with 0.35 mm of clearance. I didn't record a fit check with a passport.
+- **Passport:** the model uses an 88 × 125 mm booklet with 0.35 mm of clearance. A passport lies inside the edges of my paper version. I have no record of trying one in the leather wallet.
 - **Cards:** the model uses North American business cards, 88.9 × 50.8 mm. Each pocket is 68 mm between stitch lines, so a 54 mm bank card should also go in. Try one in the paper version.
 - **Leather:** the model allows for 1.6 mm (4 oz).
 - **Printed templates:** the longest is 221 mm, so check that it fits your printer.
@@ -62,11 +62,19 @@ More details are on the [leatherwork tools](../../tools/leatherwork.md) page.
 
 ## Make one
 
-Lines marked *Reference* are general practice and not something I recorded doing. I only have photos of the finished wallet, so the order below is worked out from the pattern.
+Lines marked *Reference* are general practice and not something I recorded doing. I only have photos of the paper version and the finished wallet, so the order below is worked out from the pattern.
 
 ### 1. Test the pattern on paper
 
 Print the [1:1 pattern](files/passport-wallet-pattern-1to1.pdf) at 100% and measure the 100 mm bar. Cut it in cardstock, put your passport and cards in, and fold it. The [pattern and test-cut page](../../bench/leatherwork-pattern-and-test-cut.md) covers this.
+
+![Purple paper version of the wallet lying open on a cutting mat, with the pocket edges showing.](media/paper-version-open.webp)
+
+*April 21, 2026. My paper version, open.*
+
+![Canadian passport, cover up, on the open purple paper version with a border of paper around it.](media/paper-version-passport.webp)
+
+*April 21, 2026. Checking the size with a passport.*
 
 ### 2. Print the templates
 

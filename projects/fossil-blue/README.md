@@ -103,6 +103,10 @@ I kept the movement in its original case, which the dial and hands already fit.
 
 *December 8, 2026. The white band in the seat is the old crystal gasket.*
 
+![Low view across the edge of the watch case, with the crystal out and the marked degree ring still in place.](media/crystal-seat-side.webp)
+
+*December 8, 2026. The case from the side with the crystal out. The marked degree ring is still on it.*
+
 1. Take the bezel off. On mine, the marked degree ring stayed on the case.
 2. Remove the old crystal. Mine was flat mineral glass, about 27.5 mm across and 1.4 mm thick.
 3. Measure the old gasket for reference. Mine read about 28 mm inside and 1.2 mm high. A used gasket changes shape, so don't order from that number alone.

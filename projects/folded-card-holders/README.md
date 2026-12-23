@@ -200,6 +200,10 @@ The steps on my sheet add up to 192 minutes, plus 60 for cleaning up, so about 4
 
 *August 11, 2023. Pieces at three stages: cut, on the mould and finished.*
 
+![The seven finished card holders from straight above, in two columns on a black board.](media/finished-batch-above.webp)
+
+*August 25, 2023. The finished batch from above.*
+
 ## The gift box
 
 I drew the box on paper first. The sheet is 270 × 245 mm. The lid and base are 110 × 70 mm, the box is 30 mm deep, the lid tuck is 15 mm and the glue tabs are 10 mm. The finished boxes are black card with gold lettering.
@@ -207,6 +211,20 @@ I drew the box on paper first. The sheet is 270 × 245 mm. The lid and base are 
 ![Hand-drawn paper box pattern with panels marked 110, 70, 30, 15 and 10 mm.](media/box-paper-pattern.webp)
 
 *August 26, 2023. The paper pattern for the box. Cut on the outside lines and fold on the inside ones.*
+
+I cut this blue one on my Cricut Maker 3. It is the same shape as the paper pattern.
+
+![Blue card cut in a T shape on a Cricut mat, with the waste removed.](media/box-cut-out.webp)
+
+*October 7, 2023. The box cut out in one piece.*
+
+![Blue card box partly folded beside a bottle of glue.](media/box-partly-folded.webp)
+
+*October 7, 2023. Folding it before gluing the tabs.*
+
+![Finished blue card box with its lid open.](media/blue-box-open.webp)
+
+*October 7, 2023. The finished box.*
 
 ![Blue holder with a dark snap and brown pocket sitting in an open black card box.](media/boxed-holder.webp)
 

@@ -4,7 +4,7 @@ The watch had stopped, and the snap-back wouldn't go back on by hand after I ope
 
 ![The gold-tone ESQ watch and bracelet with the dial facing up.](media/figure-01.webp)
 
-*The watch before I closed it.*
+*December 2, 2026. The watch before I opened it.*
 
 ## Applies to
 
@@ -14,11 +14,11 @@ The watch had stopped, and the snap-back wouldn't go back on by hand after I ope
 | Movement | Swiss quartz, probably a Ronda 762 |
 | Battery | 364, also sold as SR621SW, 1.55 V silver oxide |
 | Case | Snap-on stainless-steel back, mineral crystal, push/pull crown |
-| Work done | Opened December 3, battery December 6, closed December 7, 2026 |
+| Work done | Opened December 2, battery December 6, closed December 7, 2026 |
 
-![Back of the watch marked ESQ Swiss, stainless steel back, water resistant and 100690.](media/caseback-outside.webp)
+![Back of the watch, with ESQ Swiss and 100690 in the middle and stainless steel back, Swiss quartz movement and water resistant around the rim.](media/caseback-rim-text.webp)
 
-*The model number, 100690, is at the bottom of the caseback.*
+*December 2, 2026. The model number, 100690, is at the bottom of the caseback.*
 
 ### Why I think it is a Ronda 762
 
@@ -105,7 +105,7 @@ I took the movement out for this. The steps below are the plan I worked from. I 
 
 ![Side view of the watch showing the caseback edge beside the bracelet attachment.](media/figure-03.webp)
 
-*The caseback seam. I don't have a record of whether this was taken before or after closing.*
+*December 2, 2026. The caseback seam before I opened the watch.*
 
 ## How it was checked
 

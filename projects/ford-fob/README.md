@@ -37,11 +37,17 @@ The stitching goes around the narrow end and stops about 75 mm down each side. T
 
 ## How I sized it
 
-I drew the fob from its two faces and the side, then checked it with calipers. The side sketch is marked 17 mm thick.
+My first version had an opening over the buttons. I didn't like the cutout, so I changed the design to one that covers them.
+
+![Undyed leather fob case with white stitching, an opening that shows the five buttons and a key ring on a small strap.](media/fob-first-version.webp)
+
+*October 1, 2023. The first version, with the cutout.*
+
+For the new one, I drew the fob from its two faces and the side, then checked it with calipers. The side sketch is marked 17 mm thick.
 
 ![Pen sketches of the fob's bottom, top and side with sizes in millimetres.](media/fob-first-sketch.webp)
 
-*December 27, 2023. First sketches.*
+*December 27, 2023. First sketches for the new design.*
 
 ![Black and silver five-button Ford key fob lying across digital calipers.](media/fob-measured.webp)
 
@@ -50,6 +56,10 @@ I drew the fob from its two faces and the side, then checked it with calipers. T
 ![Pen sketch of the case outline with a ring tab on top and offsets of 3 and 6 mm marked.](media/fob-sketch.webp)
 
 *December 29, 2023. The case outline, with a 20 mm tab and the 3 and 6 mm offsets that are still in the file.*
+
+![Hand-drawn outline of the case on paper folded down the middle.](media/fob-folded-outline.webp)
+
+*December 29, 2023. The outline again, on folded paper.*
 
 ## Materials
 

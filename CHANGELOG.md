@@ -22,3 +22,4 @@
 - Updated three repair pages: a new LCD flex cable fixed the white screen on the Sony Handycam, the Samsung fridge page has the replacement dates and a rating label photo, and the piano-playing Santa page explains the loose black wire.
 - Added which divider to try in each Craftsman cabinet, and photos of the cabinets, the whole Multiboard and the white drawer bins.
 - Updated the tools pages to match what I have now: took out tools I've returned or no longer use, named the inkjet printer, added the microscope light and moved the model tool kit to the general shop page.
+- Added photos to the card holder, passport wallet, Ford key fob and Fossil Blue pages, including the first version of the fob case. Corrected the opening date on the ESQ page.
