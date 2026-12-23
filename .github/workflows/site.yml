@@ -1,0 +1,80 @@
+# Builds and checks the website on every push. It goes online only when GitHub Pages is turned on
+# in the repository settings, and then only after the github-pages environment's reviewer approves.
+name: Website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: website
+  cancel-in-progress: false
+
+env:
+  HUGO: 0.173.0
+  HUGO_SHA256: 9fbb26f0856f77526827852818a34afd336b7739cbb48a9780177741dd596f22
+  PAGEFIND: 1.6.0
+  PAGEFIND_SHA256: 004d40c9a644c995dadc42b8031196c6f17e7a6dacf9a6c15c63286dd6ead5f2
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Get Hugo and Pagefind
+        run: |
+          mkdir -p "$RUNNER_TEMP/tools" && cd "$RUNNER_TEMP/tools"
+          curl -fsSL -o hugo.tgz "https://github.com/gohugoio/hugo/releases/download/v$HUGO/hugo_${HUGO}_linux-amd64.tar.gz"
+          curl -fsSL -o pagefind.tgz "https://github.com/Pagefind/pagefind/releases/download/v$PAGEFIND/pagefind-v$PAGEFIND-x86_64-unknown-linux-musl.tar.gz"
+          echo "$HUGO_SHA256  hugo.tgz" | sha256sum -c
+          echo "$PAGEFIND_SHA256  pagefind.tgz" | sha256sum -c
+          tar -xzf hugo.tgz hugo
+          tar -xzf pagefind.tgz pagefind
+          echo "$RUNNER_TEMP/tools" >> "$GITHUB_PATH"
+      - name: Keep resized photos between builds
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: /tmp/weekendmaker-site/photos
+          key: photos-${{ github.run_id }}
+          restore-keys: photos-
+      - name: Test the converter
+        run: python site/test_convert.py
+      - name: Find the site's address
+        id: pages
+        if: github.event.repository.has_pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - name: Build and check
+        env:
+          ADDRESS: ${{ steps.pages.outputs.base_url || 'https://sjcundy.github.io/weekendmaker' }}
+        run: python site/build.py --base-url "$ADDRESS/"
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        if: github.event.repository.has_pages
+        with:
+          path: site/public
+
+  deploy:
+    needs: build
+    if: github.event.repository.has_pages
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

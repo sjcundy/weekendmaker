@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{- $up := .Parent }}{{ with .Params.project }}{{ $up = site.GetPage (printf "/projects/%s" .) }}{{ end }}
+<article data-pagefind-body>
+<header class="head">{{ if and $up (not $up.IsHome) }}<p class="up" data-pagefind-ignore><a href="{{ $up.RelPermalink }}">{{ if .Params.project }}Part of: {{ end }}{{ $up.Title }}</a></p>{{ end }}
+<h1>{{ .Title }}</h1>{{ with $up }}{{ if not .IsHome }}<span hidden data-pagefind-meta="type:{{ .Title }}"></span>{{ end }}{{ end }}</header>
+{{ partial "contents.html" . }}
+<div class="text">
+{{ .Content }}
+</div>
+</article>
+{{ end }}

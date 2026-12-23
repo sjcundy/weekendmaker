@@ -1,0 +1,6 @@
+{{- $heads := slice }}
+{{- range .Fragments.Headings }}{{ if eq .Level 2 }}{{ $heads = $heads | append . }}{{ end }}{{ range .Headings }}{{ if eq .Level 2 }}{{ $heads = $heads | append . }}{{ end }}{{ end }}{{ end -}}
+{{- if gt (len $heads) 1 }}
+<details class="toc" data-pagefind-ignore><summary>On this page</summary><ol>{{ range $heads }}<li><a href="#{{ .ID }}">{{ .Title | $.RenderString }}</a></li>{{ end }}</ol></details>
+<nav class="side" aria-label="On this page" data-pagefind-ignore><h2>On this page</h2><ol>{{ range $heads }}<li><a href="#{{ .ID }}">{{ .Title | $.RenderString }}</a></li>{{ end }}</ol></nav>
+{{- end }}

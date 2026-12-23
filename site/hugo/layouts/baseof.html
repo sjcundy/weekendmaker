@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale | default "en-CA" }}" data-brand="wm">
+<head>
+{{ partial "head.html" . }}
+</head>
+<body class="{{ .Kind }}{{ with .Section }} in-{{ . }}{{ end }}">
+<a class="skip" href="#main">Skip to the page</a>
+{{ partial "top.html" . }}
+<main id="main">
+{{ block "main" . }}{{ end }}
+</main>
+{{ partial "foot.html" . }}
+<dialog id="viewer" aria-label="Enlarged photo">
+<div class="tools"><button type="button" data-zoom aria-pressed="false">Actual size</button><button type="button" data-close>Close</button></div>
+<div class="frame"><img alt=""></div>
+</dialog>
+</body>
+</html>

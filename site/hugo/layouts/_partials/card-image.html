@@ -1,0 +1,13 @@
+{{- /* The picture other sites show with a link to this page. */ -}}
+{{- $p := . -}}
+{{- if .IsHome }}{{ $p = site.GetPage (printf "/projects/%s" (index site.Params.home 0)) }}{{ end -}}
+{{- if .Params.project }}{{ $p = site.GetPage (printf "/projects/%s" .Params.project) }}{{ end -}}
+{{- $c := partial "cover.html" $p -}}
+{{- $url := "" }}{{ $alt := "The WeekendMaker mark on yellow." -}}
+{{- if and $c.photo (not $c.drawing) -}}
+{{- $url = ($c.photo.Fill "1200x630 jpg q80").Permalink }}{{ $alt = $p.Params.coverAlt | default $p.Title -}}
+{{- if $c.chosen }}{{ $alt = printf "Photo from the article: %s" $p.Title }}{{ end -}}
+{{- else -}}
+{{- $url = (((resources.Get "logo.png").Crop "1024x760 Center png").Resize "430x png" | images.Filter (images.Padding 155 385 156 385 "#D6A94F")).Permalink -}}
+{{- end -}}
+{{- return (dict "url" $url "alt" $alt) -}}

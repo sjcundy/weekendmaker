@@ -1,0 +1,36 @@
+{{- $title := printf "%s · WeekendMaker" .Title -}}
+{{- if .IsHome }}{{ $title = printf "WeekendMaker · %s" (strings.TrimSuffix "." .Params.tagline) }}{{ end -}}
+{{- $about := partial "description.html" . -}}
+{{- $card := partial "card-image.html" . -}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $about }}">
+{{- if eq .Kind "404" }}
+<meta name="robots" content="noindex">
+{{- else }}
+<link rel="canonical" href="{{ .Permalink }}">
+<meta property="og:url" content="{{ .Permalink }}">
+{{- end }}
+<meta property="og:site_name" content="WeekendMaker">
+<meta property="og:locale" content="en_CA">
+<meta property="og:type" content="{{ if eq .Type "projects" }}{{ if .IsPage }}article{{ else }}website{{ end }}{{ else }}website{{ end }}">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:description" content="{{ $about }}">
+<meta property="og:image" content="{{ $card.url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ $card.alt }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#D6A94F">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1A1D21">
+{{- $mark := partial "mark.html" . | replaceRE `class="mark"` `xmlns="http://www.w3.org/2000/svg"` | replaceRE `currentColor` `#8A6A2E` }}
+<link rel="icon" type="image/svg+xml" href="{{ (resources.FromString "favicon.svg" $mark).RelPermalink }}">
+{{- $logo := (resources.Get "logo.png").Crop "1024x760 Center png" }}
+{{- $touch := ($logo.Resize "124x png") | images.Filter (images.Padding 44 28 "#D6A94F") }}
+<link rel="apple-touch-icon" href="{{ $touch.RelPermalink }}">
+{{- $css := slice (resources.Get "css/tokens.css") (resources.Get "css/site.css") | resources.Concat "css/all.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{- $js := resources.Get "js/site.js" | minify | fingerprint }}
+<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>

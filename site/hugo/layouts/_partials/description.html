@@ -1,0 +1,9 @@
+{{- $d := "" -}}
+{{- if .IsHome }}{{ $d = .Params.tagline }}
+{{- else if .Params.description }}{{ $d = .Params.description }}
+{{- else if eq .Kind "404" }}{{ $d = "This page isn't here." }}
+{{- else if eq .Layout "search" }}{{ $d = "Search the WeekendMaker projects, bench guides and tools pages." }}
+{{- else if and .RawSummary (ne .Section "projects") }}{{ $d = .RawSummary }}
+{{- else }}{{ $d = .Plain }}{{ end -}}
+{{- $d = $d | replaceRE `\s+` " " | strings.TrimSpace | strings.Truncate 155 "…" -}}
+{{- return ($d | default .Title) -}}

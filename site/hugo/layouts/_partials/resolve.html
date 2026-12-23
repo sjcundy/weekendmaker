@@ -1,0 +1,11 @@
+{{- /* Finds the file behind a relative link. Takes page and link; returns {path, res}. */ -}}
+{{- $home := strings.TrimSuffix "/" site.Home.RelPermalink -}}
+{{- $base := strings.TrimPrefix $home .page.RelPermalink -}}
+{{- $rel := index (split .link "#") 0 | urls.PathUnescape -}}
+{{- $p := strings.TrimPrefix "/" (path.Join $base $rel) -}}
+{{- $res := false }}{{ $file := printf "static/%s" $p -}}
+{{- with index (findRESubmatch `^projects/([^/]+)/(.+)$` $p) 0 -}}
+{{- $file = printf "content/%s" $p -}}
+{{- with site.GetPage (printf "/projects/%s" (index . 1)) }}{{ with .Resources.Get (strings.TrimPrefix (printf "projects/%s/" (path.Base .RelPermalink)) $p) }}{{ $res = . }}{{ end }}{{ end -}}
+{{- else }}{{ with resources.Get $p }}{{ $res = . }}{{ end }}{{ end -}}
+{{- return (dict "file" $file "res" $res) -}}

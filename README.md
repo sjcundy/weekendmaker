@@ -115,7 +115,7 @@ This covers what I made myself:
 | --- | --- |
 | Writing, photos, drawings and tables | [CC BY-NC-SA 4.0](LICENSE) |
 | 3D models, CAD, cut files, patterns, schematics and boards | [CC BY-NC-SA 4.0](LICENSE) |
-| Code: Arduino sketches, scripts and their settings files | [MIT](LICENSE-MIT) |
+| Code: Arduino sketches, scripts, the [website's](https://github.com/sjcundy/weekendmaker/tree/main/site) build files and their settings files | [MIT](LICENSE-MIT) |
 
 With CC BY-NC-SA you can share and change my work if you credit me, don't sell it and share your version the same way.
 

@@ -1,0 +1,13 @@
+{{- $file := "" -}}
+{{- if not (or (strings.HasPrefix .Destination "#") (findRE `^[a-zA-Z][a-zA-Z0-9+.-]*:` .Destination)) -}}
+{{- $f := (partial "resolve.html" (dict "page" .PageInner "link" .Destination)).file -}}
+{{- if os.FileExists $f }}{{ if not (os.Stat $f).IsDir }}{{ $file = $f }}{{ end }}{{ end -}}
+{{- end -}}
+{{- if $file -}}
+{{- $n := (os.Stat $file).Size -}}
+{{- $size := printf "%d KB" (math.Max 1 (math.Round (div (float $n) 1024)) | int) -}}
+{{- if ge $n 1048576 }}{{ $size = printf "%.1f MB" (div (float $n) 1048576) }}{{ end -}}
+<a class="file" href="{{ .Destination | safeURL }}"{{ if in $file "/files/" }} download{{ end }}>{{ .Text }}</a> <span class="size">({{ $size }})</span>
+{{- else -}}
+<a href="{{ .Destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text }}</a>
+{{- end -}}

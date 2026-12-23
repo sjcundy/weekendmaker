@@ -1,0 +1,10 @@
+{{ define "main" }}
+{{- $projects := site.GetPage "/projects" }}
+{{- $all := where site.RegularPages "Section" "projects" }}
+<div class="intro"><h1>{{ .Params.tagline }}</h1><p>{{ len $all }} projects, from cars and electronics to leather and watches.</p></div>
+<section aria-labelledby="start"><h2 id="start">A few to start with</h2>
+<div class="tiles big">{{ range $i, $s := site.Params.home }}{{ with site.GetPage (printf "/projects/%s" $s) }}{{ partial "tile.html" (dict "page" . "eager" (lt $i 2)) }}{{ else }}{{ errorf "home page project not found: %s" $s }}{{ end }}{{ end }}</div></section>
+<section aria-labelledby="types"><h2 id="types">All projects by type</h2>
+<ul class="catlist">{{ range $projects.Params.categories_order }}<li><a href="{{ $projects.RelPermalink }}#{{ . | anchorize }}"><span>{{ . }}</span> <span class="n">{{ len (where $all "Params.category" .) }}</span></a></li>{{ end }}</ul></section>
+{{ with .Params.workshop }}<section aria-labelledby="workshop"><h2 id="workshop">Bench guides and tools</h2><p>{{ $.RenderString . }}</p></section>{{ end }}
+{{ end }}

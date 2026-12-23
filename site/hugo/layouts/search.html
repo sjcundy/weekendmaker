@@ -1,0 +1,8 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<noscript><p>Search needs JavaScript. The <a href="{{ "projects/" | relURL }}">Projects</a>, <a href="{{ "bench/" | relURL }}">Bench guides</a> and <a href="{{ "tools/" | relURL }}">Tools</a> pages list everything without it.</p></noscript>
+<form id="search" role="search" data-index="{{ "pagefind/" | relURL }}" data-base="{{ site.Home.RelPermalink }}"><label for="q">Search projects, bench guides and tools</label>
+<div><input id="q" name="q" type="search" autocomplete="off"><button type="submit">Search</button></div></form>
+<p id="count" role="status"></p>
+<ol id="results"></ol>
+{{ end }}

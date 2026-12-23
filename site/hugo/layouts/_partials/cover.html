@@ -1,0 +1,8 @@
+{{- /* The tile picture for a project: {photo, drawing, chosen}. */ -}}
+{{- $slug := path.Base .RelPermalink -}}
+{{- $chosen := index site.Params.covers $slug -}}
+{{- $photo := false -}}
+{{- with $chosen | default .Params.cover }}{{ with $.Resources.Get . }}{{ $photo = . }}{{ end }}{{ end -}}
+{{- $drawing := in site.Params.drawings $slug -}}
+{{- if $photo }}{{ if eq $photo.MediaType.SubType "svg" }}{{ $drawing = true }}{{ end }}{{ end -}}
+{{- return (dict "photo" $photo "drawing" $drawing "chosen" $chosen) -}}

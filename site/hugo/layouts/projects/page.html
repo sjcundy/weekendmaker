@@ -1,0 +1,22 @@
+{{ define "main" }}
+{{- $photos := strings.Count "<figure" .Content }}{{ $cat := .Params.category }}
+<article data-pagefind-body>
+<header class="head"><h1>{{ .Title }}</h1>
+<dl class="facts" data-pagefind-ignore>
+<div><dt>Type</dt><dd><a href="{{ .Parent.RelPermalink }}#{{ $cat | anchorize }}" data-pagefind-meta="type">{{ $cat }}</a></dd></div>
+<div><dt>Year</dt><dd>{{ .Params.year }}</dd></div>
+<div><dt>Pictures</dt><dd>{{ $photos | default "None" }}</dd></div>
+<div><dt>Files</dt><dd>{{ if .Params.files }}<a href="#files">{{ .Params.files }} to download</a>{{ else }}None{{ end }}</dd></div>
+</dl></header>
+{{ partial "contents.html" . }}
+<div class="text">
+{{ .Content }}
+</div>
+</article>
+{{- $group := (where (where site.RegularPages "Section" "projects") "Params.category" $cat).ByWeight }}
+{{- $after := slice }}{{ $before := slice }}{{ $seen := false }}
+{{- range $group }}{{ if eq . $ }}{{ $seen = true }}{{ else if $seen }}{{ $after = $after | append . }}{{ else }}{{ $before = $before | append . }}{{ end }}{{ end }}
+{{- with first 3 ($after | append $before) }}
+<aside class="next" aria-labelledby="more"><h2 id="more">More in {{ $cat }}</h2><div class="tiles">{{ range . }}{{ partial "tile.html" (dict "page" .) }}{{ end }}</div></aside>
+{{- end }}
+{{ end }}

@@ -1,0 +1,14 @@
+{{ define "main" }}
+{{- $all := where site.RegularPages "Section" "projects" }}{{ $cats := .Params.categories_order }}
+<h1>{{ .Title }}</h1>
+<div class="lede">{{ .Content }}</div>
+<style>{{ range $cats }}{{ $s := . | anchorize }}.browse:has(#f-{{ $s }}:checked) .group:not([data-cat="{{ $s }}"]){display:none}{{ end }}</style>
+<div class="browse">
+<fieldset class="filters"><legend>Show</legend>
+<input type="radio" name="group" id="f-all" checked><label for="f-all">All <span>{{ len $all }}</span></label>
+{{ range $cats }}<input type="radio" name="group" id="f-{{ . | anchorize }}"><label for="f-{{ . | anchorize }}">{{ . }} <span>{{ len (where $all "Params.category" .) }}</span></label>
+{{ end }}</fieldset>
+{{ range $i, $c := $cats }}<section class="group" id="{{ . | anchorize }}" data-cat="{{ . | anchorize }}" aria-labelledby="h-{{ . | anchorize }}"><h2 id="h-{{ . | anchorize }}">{{ . }}</h2>
+<div class="tiles">{{ range $j, $p := (where $all "Params.category" .).ByWeight }}{{ partial "tile.html" (dict "page" $p "eager" (and (eq $i 0) (lt $j 2))) }}{{ end }}</div></section>
+{{ end }}</div>
+{{ end }}

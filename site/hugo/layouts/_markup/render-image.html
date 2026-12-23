@@ -1,0 +1,18 @@
+{{- $r := (partial "resolve.html" (dict "page" .PageInner "link" .Destination)).res -}}
+{{- if not $r }}{{ errorf "%s: photo not found: %s" .Page.Path .Destination }}{{ end -}}
+{{- $first := eq .Ordinal 0 -}}
+{{- $shape := "drawn" }}{{ $src := .Destination }}{{ $set := "" }}{{ $dim := "" -}}
+{{- if ne $r.MediaType.SubType "svg" -}}
+{{- $shape = "mid" }}{{ if gt $r.Height (mul $r.Width 1.15) }}{{ $shape = "tall" }}{{ end -}}
+{{- $dim = printf ` width="%d" height="%d"` $r.Width $r.Height -}}
+{{- range slice 480 800 1200 }}{{ if lt . $r.Width }}{{ $i := $r.Resize (printf "%dx webp q78" .) }}{{ $src = $i.RelPermalink }}{{ $set = printf "%s%s %dw, " $set $i.RelPermalink . }}{{ end }}{{ end -}}
+{{- if le $r.Width 1200 }}{{ $src = $r.RelPermalink }}{{ $set = printf "%s%s %dw" $set $r.RelPermalink $r.Width }}{{ end -}}
+{{- $set = strings.TrimSuffix ", " $set -}}
+{{- end -}}
+{{- $wide := cond (eq $shape "tall") "416px" "704px" -}}
+{{- if .IsBlock }}
+<figure class="{{ $shape }}"><a class="zoom" href="{{ .Destination | safeURL }}"><img src="{{ $src }}"{{ with $set }} srcset="{{ . }}" sizes="(max-width: 760px) 94vw, {{ $wide }}"{{ end }}{{ $dim | safeHTMLAttr }} alt="{{ .PlainText }}"{{ if $first }} fetchpriority="high"{{ else }} loading="lazy"{{ end }}></a>
+{{- with .Title }}<figcaption>{{ $.PageInner.RenderString (dict "display" "inline") . }}</figcaption>{{ end }}</figure>
+{{ else -}}
+<img src="{{ $src }}"{{ $dim | safeHTMLAttr }} alt="{{ .PlainText }}" loading="lazy">
+{{- end -}}

@@ -1,0 +1,29 @@
+baseURL = "https://weekendmaker.ca/"
+locale = "en-CA"
+title = "WeekendMaker"
+disableKinds = ["taxonomy", "term", "rss"]
+enableRobotsTXT = true
+
+[markup.goldmark.parser]
+wrapStandAloneImageWithinParagraph = false
+# Keep the articles' own punctuation.
+[markup.goldmark.extensions.typographer]
+disable = true
+[markup.highlight]
+codeFences = false
+
+[params]
+github = "https://github.com/sjcundy"
+repository = "https://github.com/sjcundy/weekendmaker"
+# The projects on the home page, in order.
+home = ["folded-card-holders", "mr2-shifter-cables", "gikfun", "tomy-atomic-pinball", "tool-holder", "fossil-blue"]
+# Articles whose tile is a drawing. It is shown whole, on white.
+drawings = ["explorer-belt", "retro-gaming", "shed-shelves", "voltbike-bracket"]
+
+# A better tile photo than the article's first one.
+[params.covers]
+firebird-idle = "media/added-relay.webp"
+fossil-blue = "media/current-04.webp"
+modular-lightbox = "media/controller-silkscreen.webp"
+mr2-dimmer = "media/finished-board-front.webp"
+tool-holder = "media/loaded-side.webp"

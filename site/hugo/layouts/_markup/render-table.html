@@ -1,0 +1,11 @@
+{{- $names := slice }}{{ range .THead }}{{ range . }}{{ $names = $names | append (.Text | plainify | htmlUnescape) }}{{ end }}{{ end -}}
+{{- $stack := gt (len $names) 2 }}
+<div class="table"><table{{ if $stack }} class="stack" role="table"{{ end }}>
+<thead{{ if $stack }} role="rowgroup"{{ end }}>
+{{- range .THead }}<tr{{ if $stack }} role="row"{{ end }}>{{ range . }}<th scope="col"{{ if $stack }} role="columnheader"{{ end }}{{ with .Alignment }} class="{{ . }}"{{ end }}>{{ .Text }}</th>{{ end }}</tr>{{ end -}}
+</thead>
+<tbody{{ if $stack }} role="rowgroup"{{ end }}>
+{{- range .TBody }}
+<tr{{ if $stack }} role="row"{{ end }}>{{ range $i, $c := . }}<td{{ if $stack }} role="cell" data-label="{{ index $names $i }}"{{ end }} class="{{ .Alignment }}{{ if not (strings.TrimSpace .Text) }} empty{{ end }}">{{ .Text }}</td>{{ end }}</tr>
+{{- end }}
+</tbody></table></div>
