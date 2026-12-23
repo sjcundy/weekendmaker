@@ -14,3 +14,4 @@
 - Shortened the Explorer fog lamp page, and took down the sewing tools page until there is a sewing project.
 - Moved notes about missing or conflicting details beside the step they affect, on 24 pages.
 - Added pictures to the Bench guides and Tools pages, and better pictures to project tiles and link previews.
+- Added a note on how the pages are written, on the About page and at the bottom of every page.

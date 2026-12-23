@@ -12,6 +12,12 @@ Some of the projects start with something broken. I found my childhood Tomy Atom
 
 The articles give the parts, the steps and the files where I have them. They also say what went wrong and what I didn't record.
 
+## How I write these pages
+
+I'm a hobbyist, not a professional mechanic, electrician or engineer. The projects are my own work. I use AI to draft the articles from my notes, photos and files, and I review them before they go up.
+
+Mistakes can still get through, and what worked for me may not suit your car, board or tools. Always do your own research. Check torque specs, wiring and anything safety-related against the service manual or datasheet before you start.
+
 ## Contact
 
 You can find me on GitHub at [github.com/sjcundy](https://github.com/sjcundy).
