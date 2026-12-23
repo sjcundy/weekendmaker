@@ -112,7 +112,7 @@ I haven't done the full recharge yet. It is planned for early 2027. This is the 
 
 My system was open while I changed the cores, and I have no record of pulling a vacuum before the partial charge. Air and moisture can stay inside if that step is missed, so I would have the system emptied and evacuated before the full charge.
 
-1. Work out the charge for your refrigerant. For 12a, use the chart that comes with the can.
+1. Work out the charge for your refrigerant. For 12a, use the chart that comes with the can. For the original R12, the MR2 manual (AC-15) says 850 g, plus or minus 50 g. My notes say 600 to 750 g, but that comes from a Toyota A/C guide covering other models. For 12a, my notes use 25 to 30% of the R12 weight and plan 8 oz (227 g). RED TEK's guide says about 33%, which is about 280 g (10 oz) from 850 g. Go by the chart that comes with the can, not my plan.
 2. Connect the can hose to the **low side only**, with the can tap closed.
 3. Start the engine and set the A/C to maximum cold with the fan on high.
 4. Add refrigerant slowly and watch the low-side gauge. Hold the can the way its label says. Toyota's R12 instructions say upright, while RED TEK's guide says to turn its can upside down.
@@ -129,8 +129,6 @@ If you ever open one of the pipes, the manual (AC-15) gives 14 N·m (10 ft-lb) f
 | --- | --- | --- |
 | Which port leaked? | My repair notes and maintenance log say I replaced the high-side valve. The photo from the day before shows dye at a blue-capped port on a large insulated tube, which is the low side by the manual and RED TEK's guide. | I repaired both, so either one could have been the leak. Test both ports. |
 | Was there a leak test? | My notes say no formal leak detection was done. The UV photo shows there was dye in the system and that I looked for it. | The photo |
-| Original R12 charge | My notes say 600 to 750 g. That comes from a Toyota A/C guide covering other models. The MR2 manual (AC-15) says 850 g, plus or minus 50 g. | 850 g |
-| How much 12a? | My notes use 25 to 30% of the R12 weight and plan 8 oz (227 g). RED TEK's guide says about 33%, which is about 280 g (10 oz) from 850 g. | The chart with the can. Recheck the plan before charging. |
 
 ## How I checked it and how it is holding up
 

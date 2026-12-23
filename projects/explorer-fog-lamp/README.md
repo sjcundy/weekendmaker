@@ -1,57 +1,34 @@
-# 2015 Ford Explorer fog lamp assembly replacement
+# 2015 Ford Explorer fog lamp: which one to buy
 
-The lens on my Explorer's passenger side fog lamp was completely broken. You can't buy the lens on its own, because the lens, reflector and housing are one sealed assembly. I fitted an aftermarket TYC assembly on October 3, 2026 at about 204,000 km. The lamp works, but I wasn't happy with the part. Next time I'd buy the Ford one.
+If your fog lamp lens is broken, I'd buy the Ford assembly, 4F9Z-15200-AA. I fitted a cheaper TYC one on the passenger side of my Explorer on October 3, 2026, at about 204,000 km. It works, but its clips and guides were too tight in the mount and I wasn't happy with it.
+
+You can't buy the lens on its own. The lens, reflector and housing are one sealed assembly.
 
 ## Applies to
 
-- **Vehicle:** 2015 Ford Explorer Limited, 3.5 L Ti-VCT V6, all-wheel drive.
-- **Lamp:** Ford lists the same fog lamp for 2011 to 2015 Explorers, and it fits either side.
+- **Vehicle:** 2015 Ford Explorer Limited. Ford lists the same fog lamp for 2011 to 2015 Explorers, and it fits either side.
 - **Bulb:** H11.
 
-## Which lamp to buy
+## Ford or TYC
 
-| Part | Number | Bulb | My view |
-| --- | --- | --- | --- |
-| Ford | 4F9Z-15200-AA, which replaces CV6Z-15200-B | Included. A Ford dealer lists it as "lamp with bulb" | What I'd order next time |
-| TYC | 19-5785-90 | One retailer says it's included. I couldn't confirm it with TYC | What I fitted. It works, but the clips and guides that go into the mount were too tight |
+| | Ford | TYC |
+| --- | --- | --- |
+| Part number | 4F9Z-15200-AA, which replaces CV6Z-15200-B | 19-5785-90 |
+| Price, September 22, 2026 | CA$103.07 at a Ford dealer | CA$21.42 at RockAuto, before shipping and tax |
+| Bulb | Included. The dealer lists it as "lamp with bulb" | One retailer says it's included. I couldn't confirm it with TYC |
+| My view | What I'd order next time | What I fitted. It works, but it was too tight in the mount. I didn't measure its aim or how well it seals |
 
-Aftermarket listings also use the interchange number FO2592217. I only found that in retailers' tables, so check that the listing names your year.
+Aftermarket listings also use the number FO2592217. I only found that in retailers' tables, so check that the listing names your year.
 
-I bought two TYC lamps as a matched pair on September 22, 2026. I only have a record of fitting the one on the broken side.
+## Fitting it
 
-## Tools
+I didn't log my own steps. This is from an Explorer Forum write-up for the 2015 model, which allows about 30 minutes for a first try.
 
-- 8 mm socket for the fender liner bolts
-- 7 mm socket or nut driver for the lamp screws
-
-## Replace the lamp
-
-The bumper stays on. You reach the lamp from behind, through the front of the fender liner. Unplug a broken lamp if the new one will take a while to arrive, because water can reach the bulb and connector.
-
-I didn't log my own steps. These come from an Explorer Forum write-up for the 2015 model that I kept in my notes. It allows about 30 minutes for a first try.
-
-1. Turn the lights off. Remove the three 8 mm bolts at the front of the inner fender liner and push the liner aside.
-2. Press the tab on the lamp connector and wiggle it free.
-3. Remove the four 7 mm hex-head screws and take the lamp out.
-4. Check the new lamp for a bulb. If there isn't one, move the old H11 over as long as it's undamaged. Don't touch the glass.
-5. Fit the new lamp with the four screws and plug it in.
-6. Test the lamp before you put the liner back.
-7. Refit the liner and its three bolts.
-8. Aim it with the knurled adjuster beside the connector. Match the height of the beam to the other fog lamp.
-
-## Check the result
-
-The lamp worked after I replaced it. I didn't measure the aim, the sealing or how well the housing fits.
+1. **Unplug a broken lamp now** if the new one will take a while to arrive, because water can reach the bulb and connector. Turn the lights off first.
+2. The bumper stays on. Reach the lamp through the front of the fender liner, which has three 8 mm bolts. The lamp has a connector with a tab and four 7 mm screws.
+3. Check the new lamp for a bulb. If there isn't one, move the old H11 over as long as it's undamaged. Don't touch the glass.
+4. Test the lamp before you put the liner back. Then aim it with the knurled adjuster beside the connector, so the beam is the same height as the other fog lamp.
 
 ## Files
 
 No design or project files exist for this article.
-
-[Automotive inspection and diagnosis](../../bench/automotive-inspection-and-diagnosis.md)
-
-## Not recorded
-
-- How the lens broke.
-- Whether the TYC lamp came with a bulb.
-- What happened to the second TYC lamp.
-- Photos. I don't have any of the lamp or the repair.

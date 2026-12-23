@@ -1,0 +1,33 @@
+# Old addresses that forward to a new page. One entry for each address, and never remove one.
+# "to" can end in a heading on the new page. The build stops if the new page or heading isn't there,
+# or if the old address is still a page.
+#
+# [[page]]
+# from = "projects/old-name"
+# to = "projects/new-name#a-heading"
+# name = "What the old page was about"
+
+[[page]]
+from = "projects/corvette-layout"
+to = "projects/mr2-shirt-layouts#corvette-shirt-turning-an-outline-into-a-solid-car"
+name = "Corvette Stingray shirt"
+
+[[page]]
+from = "projects/statue-stands"
+to = "projects/small-3d-prints#statue-head-stands"
+name = "Statue head stands"
+
+[[page]]
+from = "projects/spool-clip"
+to = "projects/small-3d-prints#filament-spool-clip"
+name = "Filament spool clip"
+
+[[page]]
+from = "projects/voltbike-bracket"
+to = "projects/small-3d-prints#voltbike-light-bracket"
+name = "Voltbike light bracket"
+
+[[page]]
+from = "projects/charger-retainer"
+to = "projects/small-3d-prints#wireless-charger-stand"
+name = "Wireless charger stand"

@@ -8,7 +8,7 @@ I use a Cricut for vinyl, stencils, printed labels and leather patterns. **Used*
 
 | Tool | Details | Status |
 | --- | --- | --- |
-| Cricut Maker 3 | 12 in wide mats. Bought in September 2023 | Used on the [MR2 bag decals](https://github.com/sjcundy/weekendmaker/blob/main/projects/mr2-bag-decals/README.md), the [MR2 shirt](https://github.com/sjcundy/weekendmaker/blob/main/projects/mr2-shirt-layouts/README.md), the [Corvette shirt](https://github.com/sjcundy/weekendmaker/blob/main/projects/corvette-layout/README.md) and the [Tomy label](https://github.com/sjcundy/weekendmaker/blob/main/projects/tomy-atomic-pinball/README.md), and to cut leather for the [passport wallet](https://github.com/sjcundy/weekendmaker/blob/main/projects/leather-passport-wallet/README.md) |
+| Cricut Maker 3 | 12 in wide mats. Bought in September 2023 | Used on the [MR2 bag decals](https://github.com/sjcundy/weekendmaker/blob/main/projects/mr2-bag-decals/README.md), the [MR2 and Corvette shirts](https://github.com/sjcundy/weekendmaker/blob/main/projects/mr2-shirt-layouts/README.md) and the [Tomy label](https://github.com/sjcundy/weekendmaker/blob/main/projects/tomy-atomic-pinball/README.md), and to cut leather for the [passport wallet](https://github.com/sjcundy/weekendmaker/blob/main/projects/leather-passport-wallet/README.md) |
 | Blade | Standard blade | Used on the bag decals |
 | Deep cut blade and housing | Sold for the Explore, bought in October 2023. *Reference:* it also fits the Maker | Used on some of the leather for the [card holders](https://github.com/sjcundy/weekendmaker/blob/main/projects/folded-card-holders/README.md) |
 | Fine-point blades | Pack of 10 replacements | On hand |
@@ -32,7 +32,7 @@ I have no record of a job that used the knife blade, scoring wheel, engraving ti
 
 | Tool | Details | Status |
 | --- | --- | --- |
-| Cricut EasyPress 3 | 9 × 9 in, bought in March 2024 | Used on the [MR2 shirt](https://github.com/sjcundy/weekendmaker/blob/main/projects/mr2-shirt-layouts/README.md) and the [Corvette shirt](https://github.com/sjcundy/weekendmaker/blob/main/projects/corvette-layout/README.md) |
+| Cricut EasyPress 3 | 9 × 9 in, bought in March 2024 | Used on the [MR2 and Corvette shirts](https://github.com/sjcundy/weekendmaker/blob/main/projects/mr2-shirt-layouts/README.md) |
 | Cricut EasyPress Mat | Goes under the shirt. Bought in March 2024 | Used on the MR2 shirt |
 | T-shirt ruler guide set | For placing a design on a shirt | On hand |
 | Cricut weeder | Bought in October 2023 | On hand |

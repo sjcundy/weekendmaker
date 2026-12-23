@@ -173,11 +173,12 @@ If I start again, the check that matters is in the car: at night, engine running
 | --- | --- | --- |
 | Lamps on the dimmer | Mockup notes say 21. Toyota's wiring diagrams give 9 for my car. | 9 |
 | Type of factory dimmer | My mockup notes call it a rheostat. The one I opened has a transistor circuit. | The one I opened |
-| Board file dates | I ordered the boards on May 25, 2026. These exports are from June 10. The board is marked REV 0.2, May 15, 2026. | I believe they are the same design, but I haven't compared them with the order. Check them before you order boards. |
 
 ## Files
 
 These are for study and for repeating the bench test. The board hasn't passed a full load, heat or in-car test.
+
+**Check these files before you order boards.** I ordered mine on May 25, 2026, and these exports are from June 10. The board is marked REV 0.2, May 15, 2026. I believe they are the same design, but I haven't compared them with the order.
 
 | File | Format | Revision | What it is for |
 | --- | --- | --- | --- |
@@ -187,7 +188,7 @@ These are for study and for repeating the bench test. The board hasn't passed a 
 | [placement-rev0.2.xlsx](files/placement-rev0.2.xlsx) | Excel | REV0.2, June 10, 2026 | Part positions for assembly |
 | [netlist-rev0.2.tel](files/netlist-rev0.2.tel) | Text | REV0.2, June 10, 2026 | Connections, for checking the board |
 | EasyEDA projects, REV0.2 and REV0.5 | EasyEDA Pro | Left out: third party, from the [EasyEDA library](https://pro.easyeda.com/) | They have library symbols, footprints and 3D models from other people inside. REV0.5 was never built. |
-| Potentiometer 3D model | STEP | Left out: third party, [from Bourns](https://www.bourns.com/docs/Product-Datasheets/3310.pdf) | For the housing. The link is the datasheet. |
+| Potentiometer 3D model | STEP | Left out: third party, [from Bourns](https://www.bourns.com/docs/Product-Datasheets/3310.pdf) | For the housing. The link is the datasheet. I modelled the housing and a knob adapter but didn't check them against the board. |
 
 ## Not recorded
 
@@ -196,4 +197,3 @@ These are for study and for repeating the bench test. The board hasn't passed a 
 - PWM waveform, noise and temperature after a long run. I didn't have an oscilloscope.
 - Hotplate temperature and time.
 - A photo of the mockup.
-- Whether the printed housing and knob adapter fit. I modelled them but didn't check them against the board.

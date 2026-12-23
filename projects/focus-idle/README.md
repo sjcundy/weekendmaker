@@ -90,7 +90,7 @@ I didn't write down each step, so this is **a reference procedure** and not a re
 4. **Clean off all the old gasket.** Keep the pieces out of the ports, because they lead into the engine. Use plastic or a cloth on a plastic mounting face, not a metal scraper.
 5. **Compare the old and new valves:** port size, bolt holes, connector and the flat area around the ports.
 6. **Seat a new molded seal in the grooves.** Use the seal made for that valve, and don't stack it with a flat gasket.
-7. **Fit the valve and tighten the two bolts evenly.** The sources I found disagree on the torque, so check the workshop manual for your engine. The bolts go into brass inserts in plastic, so they are easy to overtighten.
+7. **Fit the valve and tighten the two bolts evenly.** The sources I found disagree on the torque, so check the workshop manual for your engine. I didn't record the bolt size or the torque I used. The bolts go into brass inserts in plastic, so they are easy to overtighten.
 8. **Reconnect the valve, start the engine and listen for a hiss** around the joint.
 9. **Let the idle relearn if the battery was disconnected.** The 2003 owner's manual (page 171) says to set the parking brake, use neutral, switch the accessories off and warm the engine up. Let it idle for a minute, switch the A/C on, let it idle for another minute, then drive at least 16 km.
 
@@ -113,6 +113,5 @@ No design or project files exist for this article.
 ## Not recorded
 
 - The date and odometer reading when the Motorcraft valve went in.
-- Bolt size and torque.
 - Fuel trims after the repair.
 - Whether there was ever a second air leak, such as at the PCV hose.

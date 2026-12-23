@@ -57,13 +57,13 @@ One set makes one controller. The full list is in [controller-bom.csv](files/con
 
 | Item | Used for | What the record shows |
 | --- | --- | --- |
-| DC socket, 12 V supply | Power | The enclosure is designed around a socket with a 10.8 mm body and 15.7 mm nut |
+| DC socket, 12 V supply | Power | The enclosure is designed around a socket with a 10.8 mm body and 15.7 mm nut. I didn't record the power supply for each box. |
 | 20 AWG wire | Power and LED strip | Listed in my BOM |
 | 22 AWG wire | Buttons and motion sensor | Listed in my BOM |
 | Momentary push buttons or a PIR sensor | Optional controls | Listed in my BOM as optional |
 | M3 heat-set inserts, 4 | Mounting the controller | The template has four 4.35 mm holes for them |
-| BTF-Lighting WS2812B strip, 30 LEDs/m on black and 60 LEDs/m on white | Colour boxes | Bought November and December 2024. I didn't record which one went in each box. |
-| BTF-Lighting COB strip, 12 V, 6000 K, 8 W/m | Probably the plain white boxes | Bought December 21, 2024. The boxes it went into aren't recorded. |
+| BTF-Lighting WS2812B strip, 30 LEDs/m on black and 60 LEDs/m on white | Colour boxes | Bought November and December 2024. I didn't record which one went in each box. I didn't record the LED count for each box either. |
+| BTF-Lighting COB strip, 12 V, 6000 K, 8 W/m | Probably the plain white boxes | Bought December 21, 2024. The boxes it went into aren't recorded. I didn't record how the white LEDs are wired. |
 | Rotary LED dimmers, 12 to 24 V, 6 A | Probably the plain white boxes | Bought January 8, 2025. Use isn't recorded. |
 
 The tools were a 3D printer, a soldering iron and a bench power supply (Jesverty SPS-12003N).
@@ -109,7 +109,7 @@ I didn't write down each step while I was building. The sizes, connections and l
 5. **Wire it up** using the table below.
 6. **Install WLED and set the LED count.** WLED starts with only 8 LEDs configured, so the rest of the strip stays dark until this is changed. The settings are in [controller-wiring.md](files/controller-wiring.md).
 7. **Test it on the bench** before it goes in the box.
-8. **Fit it in the enclosure.** Install the four M3 inserts, the DC socket and any buttons. Lay the strip inside, mount the controller and close the faceplate.
+8. **Fit it in the enclosure.** Install the four M3 inserts, the DC socket and any buttons. Lay the strip inside, mount the controller and close the faceplate. I didn't record how the faceplate is held on.
 
 ### Connections
 
@@ -205,8 +205,6 @@ Left out:
 
 - Which boxes use WLED and which use plain white LEDs, and how the white ones are wired
 - Filament, colours, infill and print orientation
-- LED count, strip type and power supply for each box
 - WLED version
-- How the faceplate is held on
 
 The enclosure and controller are my own design. The artwork shown on the boxes belongs to its respective owners.

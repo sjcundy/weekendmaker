@@ -104,6 +104,8 @@ Mark and punch both ends on a short piece of the same strap, like the one in the
 | Keeper template | 115 × 18 × 2.4 mm | Same |
 | Keeper form | 42.5 × 90 × 10 mm | Same |
 
+I didn't record which version of the templates I used. The saved ones are dated after the belt.
+
 You can also print the [paper pattern](files/belt-pattern-1to1.pdf) at 100% and measure the 100 mm bar.
 
 ### 3. Cut the strap
@@ -178,5 +180,4 @@ Edit `belt_width` (38 mm) first. `billet_holespacing` (30 mm), `billet_lastholet
 ## Not recorded
 
 - The finished length and thickness of the belt, and the buckle model.
-- Which version of the templates I used. The saved ones are dated after the belt.
 - The exact dye and edge finish, the top coat and the thread.

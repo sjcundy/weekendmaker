@@ -9,7 +9,7 @@ In April 2022 I was getting back into electronics and didn't want my Uno and bre
 ## Applies to
 
 - **Controller:** Elegoo Uno R3. The four pins follow the standard Uno R3 hole pattern, so other full-size Uno R3 boards should fit. I've only used the Elegoo.
-- **Breadboard:** a full-size 830-point style board. The bay is 165.45 × 56.8 mm in v4. Measure yours, because the width varies between brands.
+- **Breadboard:** a full-size 830-point style board. The bay is 165.45 × 56.8 mm in v4. Measure yours, because the width varies between brands. I didn't record the brand or exact size of mine.
 - **Not for:** the Mega 2560, which is longer and needs a different tray.
 
 ## Design dimensions
@@ -42,7 +42,7 @@ The Uno sits on the four shoulders and the thin pins go up through its mounting 
 
 1. Choose a side. Hold the tray with the breadboard at the back. The left version has the Uno on your right, and the right version is its mirror image.
 2. Measure your breadboard against the bay. Look for tabs on its edges too. The v4 wall has three notches for them.
-3. Slice the v4 file, floor down. Use these saved settings as a starting point.
+3. Slice the v4 file, floor down. The tray in the photos is an earlier print. The first photo is from April 29 and the saved files are from May 1 and May 3. Use these saved settings as a starting point.
 
    | Saved Cura setting | Value |
    | --- | --- |
@@ -82,8 +82,3 @@ I made two versions. In v4 the breadboard bay is 0.35 mm wider and the Uno sits 
 | Fusion designs for both | Fusion | Left out: private | They have personal details saved in them. The STEP files have the same shapes |
 
 I also posted the tray on [Printables](https://www.printables.com/model/183371-elegoo-arduino-uno-r3-and-breadboard-workspace) and [Thangs](https://thangs.com/designer/sjcundy/3d-model/Elegoo%20Arduino%20Uno%20R3%20and%20Breadboard%20Workspace-64496).
-
-## Not recorded
-
-- Which revision is in the photos. The first photo is from April 29 and the saved files are from May 1 and May 3, so that tray is an earlier print.
-- The brand and exact size of my breadboard.

@@ -45,7 +45,7 @@ I bought a compressor (Lordco SPE0610072, $272.89) on July 15, 2026, and gave it
 
 The shop put the original compressor back in.
 
-Before buying one, compare these with the compressor on the car:
+I didn't record the number on the original compressor. Before buying one, compare these with the compressor on the car:
 
 - The distance between the mounting holes.
 - The position and shape of the electrical connector.
@@ -115,4 +115,3 @@ No design or project files exist for this article.
 - Which compressor is in the car now, and when it was fitted.
 - Pressures, vent temperature and clutch gap.
 - Whether the belt, tensioner and idler I bought on July 15 were fitted.
-- The number on the original compressor.

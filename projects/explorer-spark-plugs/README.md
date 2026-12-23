@@ -76,9 +76,9 @@ I didn't write down each step, so this is **a reference procedure**. I did take 
 7. **Remove the coil bolt and lift the coil out** with a slight twist. Look for a torn boot, cracks, oil or water in the well. Clean the well out before the plug is loose.
 8. **Remove the plug.** Turn it slowly by hand. If it binds, stop, work it back and forth, and don't force it.
 9. **Look at the old plug** and keep the plugs in order. A plug that looks different from the rest points to a problem in that cylinder.
-10. **Check the gap on the new plug.** It should be 0.049 to 0.053 in. Don't pry against the centre electrode.
+10. **Check the gap on the new plug.** It should be 0.049 to 0.053 in. Don't pry against the centre electrode. I didn't record the gap on mine.
 11. **Start the new plug by hand,** with only the socket and extension. It should turn freely for several threads.
-12. **Tighten it with a torque wrench** to 12 ft-lb (16 N·m). Too much can strip the threads in the head.
+12. **Tighten it with a torque wrench** to 12 ft-lb (16 N·m). Too much can strip the threads in the head. I didn't record the torque I used.
 13. **Refit the coil,** its bolt and the connector. The connector should click, and then the red lock slides in. Tug the connector lightly.
 14. **Do the rest one at a time,** so the coils and connectors can't be mixed up.
 15. **Uncover the intake and count your rags.** Refit the manifold, tube, clamps and air flow sensor connector.
@@ -106,7 +106,6 @@ No design or project files exist for this article.
 
 ## Not recorded
 
-- The gap and the torque I used.
 - Whether I replaced the manifold gasket and the PCV valve.
 - What the old plugs looked like.
 - How the lock went missing, and the date I fitted the new connector.

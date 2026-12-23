@@ -81,7 +81,7 @@ Use the separate lamp diffuser file. It is 99.6 mm across, saved two days after 
    *May 13, 2022. The board labels. VIN, GND and D13 are together at the USB end.*
 
 8. Join the two bases with four M3 screws. Set the diffuser on, then the cover.
-9. Install [WLED](https://install.wled.me/) and set it for 16 WS281x LEDs on GPIO 13. Set the current limit to suit your USB supply and start at low brightness.
+9. Install [WLED](https://install.wled.me/) and set it for 16 WS281x LEDs on GPIO 13. Set the current limit to suit your USB supply and start at low brightness. I didn't record the current the lamp draws or the rating of the USB supply. I used an ordinary cheap one.
 
 My notes say I also connected it to Alexa.
 
@@ -111,7 +111,6 @@ The same print files are on [Printables](https://www.printables.com/model/226037
 
 ## Not recorded
 
-- The current the lamp draws, and the rating of the USB supply. I used an ordinary cheap one.
 - The WLED version and settings.
 - Screw lengths, and the nozzle temperature for the black parts.
 - Any measurement of the printed parts.

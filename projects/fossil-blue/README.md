@@ -128,7 +128,7 @@ It holds on securely, so I left it. If I go back to it, I'd look for an uneven g
 
 ## Close it up
 
-I repaired the bracelet with pins that matched the size of the old ones. The caseback gasket came from a multi-size pack of coloured gaskets. I also checked the bezel and the stem. For your own watch, compare the broken bracelet joint with a good one, and measure the pins and the caseback gasket before you order any.
+I repaired the bracelet with pins that matched the size of the old ones. The caseback gasket came from a multi-size pack of coloured gaskets. I didn't record the size of the pins or the gasket. I also checked the bezel and the stem. For your own watch, compare the broken bracelet joint with a good one, and measure the pins and the caseback gasket before you order any.
 
 The caseback says 50 m. I have no record of a pressure test since I opened it, so I wouldn't trust it in water.
 
@@ -155,7 +155,6 @@ This repair has no design files. These are the documents and the clip behind the
 ## Not recorded
 
 - The press dies I used for the crystal, and its final height.
-- The sizes of the bracelet pins and the caseback gasket.
 - The brand of the new cell, and the voltage of the old one.
 - What stops the bezel from turning.
 - A timing check or a pressure test.

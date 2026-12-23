@@ -66,7 +66,7 @@ def build(base):
     work = TEMP / "work"
     clear(work)
     try:
-        convert.convert(SRC, work)
+        convert.convert(SRC, work, convert.MOVED)
     except convert.ConvertError as e:
         raise SystemExit("The articles have problems:\n  " + "\n  ".join(e.problems))
     shutil.copytree(HERE / "hugo", work, dirs_exist_ok=True)

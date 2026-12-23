@@ -18,10 +18,6 @@ These are my tools and materials, by type of work. Individual projects list the 
 
 - [Leatherwork tools and materials](leatherwork.md) — Measuring, cutting, punching, stitching and edge finishing.
 
-## Sewing
-
-- [Sewing tools](sewing.md) — Machine, feet, bobbins, cutting and measuring.
-
 ## Automotive
 
 - [Automotive tools and materials](automotive.md) — Scan tools, electrical checks, lifting, tires, sockets and service tools.

@@ -24,7 +24,7 @@ homeDescription = "Repairs to cars, electronics, watches and toys, with what fix
 home = ["focus-idle", "samsung-fridge-cooling", "mr2-dash-leds", "sony-handycam", "tomy-atomic-pinball", "mr2-shifter-cables"]
 homeFiles = ["folded-card-holders", "mr2-tie-down", "grid-and-bin-storage"]
 # Articles whose tile is a drawing. It is shown whole, on white.
-drawings = ["explorer-belt", "retro-gaming", "shed-shelves", "voltbike-bracket"]
+drawings = ["explorer-belt", "retro-gaming", "shed-shelves"]
 
 # A better tile photo than the article's first one.
 [params.covers]

@@ -220,6 +220,33 @@ class Refuses(Base):
 
 
 @unittest.skipUnless((REAL / "README.md").is_file(), "public checkout not on this PC")
+class Moved(Base):
+    def go(self, text):
+        self.put("../moved.toml", text)
+        return c.convert(self.src, self.out, self.src / "../moved.toml")
+
+    ENTRY = '[[page]]\nfrom = "projects/old"\nto = "projects/belt#fit-it--check"\nname = "Old belt"\n'
+
+    def test_forwards_to_a_heading(self):
+        front, _ = self.go(self.ENTRY)["content/moved/projects-old.md"]
+        self.assertEqual(front["url"], "/projects/old/")
+        self.assertEqual(front["to"], "../belt/#fit-it--check")
+        self.assertEqual(front["toUrl"], "/projects/belt/")
+
+    def test_nothing_moved(self):
+        self.assertFalse([p for p in self.go("# none\n") if "moved" in p])
+
+    def test_stops_on_a_bad_entry(self):
+        for old, new, says in (("projects/belt#fit-it--check", "projects/nope", "isn't there"),
+                               ("projects/belt#fit-it--check", "projects/belt#nope", "heading that isn't there"),
+                               ("projects/old", "projects/shelf", "still a page")):
+            with self.assertRaises(c.ConvertError) as e:
+                self.go(self.ENTRY.replace(old, new))
+            self.assertIn(says, "\n".join(e.exception.problems))
+        with self.assertRaises(c.ConvertError):
+            self.go(self.ENTRY * 2)
+
+
 class RealArticles(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

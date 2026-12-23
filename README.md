@@ -25,7 +25,7 @@ Newest first in each group. The year is when I finished the work or published th
 
 **Ford Explorer**
 
-- [Explorer fog lamp](projects/explorer-fog-lamp/README.md): replacing a broken lamp assembly (2026)
+- [Explorer fog lamp](projects/explorer-fog-lamp/README.md): why I'd buy the Ford one and not the cheaper TYC (2026)
 - [Explorer engine-bay odour](projects/explorer-odour/README.md): tracing an exhaust-like smell to a coolant hose (2026)
 - [Explorer drive belt](projects/explorer-belt/README.md): replacing the original belt at 200,300 km (2026)
 - [Explorer oil and filter change](projects/explorer-oil-change/README.md): what the 3.5 L V6 takes, the checks before it and a reference procedure (2026)
@@ -70,12 +70,9 @@ Newest first in each group. The year is when I finished the work or published th
 - [Electronics tool holder](projects/tool-holder/README.md): modular under-shelf cradle with a drawer (2026)
 - [Multiboard accessories](projects/multiboard/README.md): parametric box, cylinder and Gridfinity shelf (2024)
 - [Grid and Bin Storage](projects/grid-and-bin-storage/README.md): parametric drawer grid and bins (2022)
-- [Statue head stands](projects/statue-stands/README.md): interlocking stands for 1/6-scale heads (2022)
+- [Four small prints](projects/small-3d-prints/README.md): statue head stands, spool clip, Voltbike bracket and charger stand (2022)
 - [Elegoo Uno tray](projects/uno-tray/README.md): holds an Uno R3 and a breadboard together (2022)
-- [Filament spool clip](projects/spool-clip/README.md): keeps rolls steady on an old DVD shelf (2022)
 - [Small parts dividers](projects/drawer-dividers/README.md): for Craftsman and Princess Auto drawers (2022)
-- [Voltbike light bracket](projects/voltbike-bracket/README.md): replacement front light mount (2022)
-- [Wireless charger stand](projects/charger-retainer/README.md): ring-shaped retainer for a charging pad (2022)
 
 ### Shop and home
 
@@ -85,8 +82,7 @@ Newest first in each group. The year is when I finished the work or published th
 ### Leather and Cricut
 
 - [Leather passport wallet](projects/leather-passport-wallet/README.md): four stitched pieces, with patterns and printed templates (2026)
-- [MR2 Turbo shirt](projects/mr2-shirt-layouts/README.md): yellow iron-on vinyl, with the layout sizes (2024)
-- [Corvette Stingray shirt](projects/corvette-layout/README.md): white transfer laid out in Design Space (2024)
+- [MR2 and Corvette shirts](projects/mr2-shirt-layouts/README.md): one-colour iron-on vinyl, with the layout sizes (2024)
 - [Leather belt and keeper](projects/leather-belt-and-keeper/README.md): 38 mm belt with a removable buckle, hole layout and keeper form (2024)
 - [Ford key-fob case](projects/ford-fob/README.md): wet-formed leather with raised button symbols, designed 2023 to 2024
 - [Leather bi-fold wallets](projects/leather-bifold-wallets/README.md): two layouts with cut files and paper patterns (2023)
@@ -102,7 +98,6 @@ The procedures are methods I use across projects. The tools pages list what I wo
 | Modelling and 3D printing | [Procedures](bench/README.md#modelling-and-3d-printing) | [Tools](tools/modelling-and-3d-printing.md) |
 | Cricut and vinyl | [Procedures](bench/README.md#cricut-and-vinyl) | [Tools](tools/cricut-and-vinyl.md) |
 | Leatherwork | [Procedures](bench/README.md#leatherwork) | [Tools](tools/leatherwork.md) |
-| Sewing | None yet | [Tools](tools/sewing.md) |
 | Automotive | [Procedures](bench/README.md#automotive) | [Tools](tools/automotive.md) |
 | Watchmaking | [Procedures](bench/README.md#watchmaking) | [Tools](tools/watchmaking.md) |
 | Shop and restoration | [Procedures](bench/README.md#shared-shop-and-restoration) | [Tools](tools/woodworking-and-general-shop.md) |

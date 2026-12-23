@@ -103,11 +103,13 @@ The 6-pin plug and its audio lead are only for the amplifier. With the amplifier
 | Accessory | S11-7 | S11-9 | 15 A RAD & CIG |
 | Ground | S10-7 | S11-10 | |
 
+S10-8 is red. One of my sheets says blue-green, but the other sheet and Toyota say red.
+
 3. Connect the head unit's speaker outputs to the 8-pin plug, and the 8-pin plug to the S10 speaker wires. Match the pins in the diagram above.
 4. Insulate every pin you didn't use.
 5. *Reference:* before you connect the head unit, turn the key on and check for 12 V at R1-3 and R1-9. R1-3 should stay live with the key off, and R1-9 shouldn't.
 
-The amplifier turn-on wire also feeds the antenna relay and, on cars that have it, the rear woofer amplifier. The new stereo didn't raise my power antenna, so I gave the antenna its own switch in [step 6](#6-add-a-power-antenna-switch).
+The amplifier turn-on wire also feeds the antenna relay and, on cars that have it, the rear woofer amplifier. I didn't record whether my car has the factory rear woofer and its own amplifier. The new stereo didn't raise my power antenna, so I gave the antenna its own switch in [step 6](#6-add-a-power-antenna-switch).
 
 ### 4. Fit the rear speakers
 
@@ -124,7 +126,7 @@ The amplifier turn-on wire also feeds the antenna relay and, on cars that have i
 3. Bolt the mount to the body through its three tabs, and plug in the speaker.
 4. Check that the trim clears before you press it home.
 
-These are the design dimensions from Fusion v4:
+The fitted mounts were done by November 8, two days before I saved v4, so they may be a slightly earlier version. I didn't record their material or print settings. These are the design dimensions from Fusion v4:
 
 | Part of the mount | Design dimension |
 | --- | --- |
@@ -144,7 +146,7 @@ I modified this black ring so its bolt holes line up with both the new 6.5 inch 
 
 1. Take off the door trim and the old speaker. *Reference:* peel the plastic sheet back carefully so you can seal it again.
 2. Hold the new speaker against the ring and mark where its screws land. The old speaker needed a 5¼ inch space, 2⅛ inches deep.
-3. Make the new speaker holes in the ring, and leave the three door tabs as they are.
+3. Make the new speaker holes in the ring, and leave the three door tabs as they are. I didn't record the sizes or positions of the new holes.
 4. Bolt the ring to the door with the factory holes and fit the speaker. Then wind the window all the way down before the trim goes on.
 
 The tweeters share the door speaker's wires, so nothing extra is needed for them.
@@ -171,7 +173,7 @@ The new stereo didn't trigger the power antenna, so I added a switch for it. My 
 
 The switch stays in when you press it, and the antenna goes up. The antenna goes down when you press the switch again or turn the car off. You can't leave it up by accident, because the accessory power goes off with the key.
 
-I didn't write down which fuse I used, so I can't give you a full wiring diagram. *Reference:* find the antenna trigger wire in the Toyota diagram for your car, and put a fuse in both slots of the tap.
+I didn't write down which fuse I used or its rating, so I can't give you a full wiring diagram. *Reference:* find the antenna trigger wire in the Toyota diagram for your car, and put a fuse in both slots of the tap. For R1-7, the antenna wire, my sheet says black-red and Toyota's CD player diagram says green-black. Check the pin on your car.
 
 ## The amplifier
 
@@ -201,9 +203,7 @@ I checked the pins, fuses and the three links on this page against the Toyota di
 | Question | Sources | What to go by |
 | --- | --- | --- |
 | Speaker colours | The labels say S10-1 is blue and S10-5 is light green. The colour column and Toyota have them the other way round. The other three pairs are the same | Toyota and the table on this page |
-| S10-8, battery | One of my sheets says blue-green. The other says red | Red. Toyota shows red |
 | S11-7 | My wire list calls it the antenna. My bypass list calls it accessory | Accessory. Toyota shows it fed by the RAD & CIG fuse |
-| R1-7, antenna | My sheet says black-red. Toyota's CD player diagram says green-black | Check the pin on your car |
 
 ## Files
 
@@ -221,9 +221,6 @@ The Fusion file also has this flat ring sized for the 6.5 inch speaker: 142 mm o
 
 - The exact date the Sony went in, and how it is mounted in the dash. Photos show the old radio still there on November 3, 2025 and the Sony working on January 14, 2026.
 - The part number for the antenna switch, which fuse feeds it and its rating, and the date the Toyota switch went in.
-- The sizes and positions of the new holes in the door mounts.
 - How the front left and rear right wires were fixed.
-- The material and print settings for the rear mounts. The fitted ones were done by November 8, two days before I saved v4, so they may be a slightly earlier version.
-- Whether my car has the factory rear woofer and its own amplifier.
 
 Related: [Tracing low-voltage wiring](../../bench/tracing-low-voltage-wiring.md) · [Test-fitting printed parts](../../bench/test-fitting-printed-parts.md) · [MR2 dash LEDs](https://github.com/sjcundy/weekendmaker/blob/main/projects/mr2-dash-leds/README.md)

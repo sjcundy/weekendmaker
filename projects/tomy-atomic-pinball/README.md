@@ -100,7 +100,7 @@ Both inputs of the 1.5 V buck come from the isolated side. This lets its return 
 
 An earlier attempt to run the game from a 700 mA AC adapter failed. My notes put that down to the motor. A motor draws a surge of current as it starts, well above what it uses once it's turning. If the supply can't deliver that surge, its voltage drops and the game won't run, even though the voltage looks right with nothing connected.
 
-So choose the 3 V converter and the USB supply by the current they can give at startup, with room to spare. I never measured the motor's surge or running current, so I can't give you a number. Measure yours on a bench supply first.
+So choose the 3 V converter and the USB supply by the current they can give at startup, with room to spare. I never measured the motor's surge or running current, so I can't give you a number. Measure yours on a bench supply first. I didn't record the makes and ratings of the adapter’s modules.
 
 ### Power it up in this order
 
@@ -168,7 +168,6 @@ I could have replaced the original electronics with a custom PCB or soldered the
 ## Not recorded
 
 - The current the game draws, at startup or while running.
-- The makes and ratings of the adapter’s modules, and which converter board feeds which supply.
 - The value of C5 on the sound board. It has no marking, and 100 pF is an estimate.
 - Which pad each white lamp wire belongs to. The lamp works with the mapping I used.
 - How long each polishing step took, and whether I sanded.

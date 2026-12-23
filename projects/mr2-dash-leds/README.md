@@ -23,10 +23,12 @@ The most useful things to have before starting are a list of the lamps on the di
 | Lamp | Socket | Quantity | Toyota bulb | Feed (LED +) | Return (LED −) |
 | --- | --- | ---: | --- | --- | --- |
 | Gauge backlight | T10 wedge (194), 3.4 W, green cap | 4 | 83109-24020 | Meter B8, green | Meter B9, to dimmer |
-| Heater and A/C panel | T4.2 neo-wedge, 1.4 W, green | 2 | 90981-11014, [see below](#where-the-records-disagree) | Connector A pin 1 and B pin 18, green | A pin 4 and B pin 8, green-orange |
+| Heater and A/C panel | T4.2 neo-wedge, 1.4 W, green | 2 | 90981-11014, see the note under this table | Connector A pin 1 and B pin 18, green | A pin 4 and B pin 8, green-orange |
 | Ashtray | T4.2 neo-wedge, 1.4 W, clear | 1 | 90981-11014 | Pin 1, green | Pin 2, green-orange |
 | Cigarette lighter | T3 neo-wedge, 1.4 W, green | 1 | 84999-10250 | Pin 2, green | Pin 1, green-orange |
 | Hazard switch | Likely 3 mm | 1 | Not listed in my records | Pin 2, green | Pin 3, green-orange |
+
+**Heater and A/C panel:** my panel has two lamps. Wiring diagram page 90 draws one on each connector and the overall diagram draws four, so count the holders in yours. My workbook gives bulb 90981-11014. The parts list gives 84999-10090, two of them. Match the base to your old bulb before ordering.
 
 The factory radio and the fog light switch also return through the dimmer where they are fitted. In my workbook the bulbs above, without the hazard lamp, add up to about 19 W.
 
@@ -41,6 +43,8 @@ The factory radio and the fog light switch also return through the dimmer where 
 | 3 | G-O, green with orange | Return from all the dimmed lamps |
 
 One sheet of the diagrams labels the short wire from the meter to pin 3 as green instead of green-orange. Go by the pin number there.
+
+My workbook gives the dimmer as part 84119-60010. The parts list gives 84119-17010, replaced by 84119-60020. Ask the dealer with your chassis details.
 
 ![Cream three-blade dimmer connector behind the MR2 dash trim, with the knob on a cutting mat.](media/dimmer-connector.webp)
 
@@ -61,12 +65,14 @@ These are the lamps in the meter by position. The repair manual and the wiring d
 | Door | T5 | A5 (C5) | A4 (C4) |
 | Right turn | T5 | B11 (A11) | B1 (A1) |
 | Left turn | T5 | B12 (A12) | B1 (A1) |
-| High beam | T5, [see below](#where-the-records-disagree) | C10 (B10) | B1 (A1) |
+| High beam | T5, see the note under this table | C10 (B10) | B1 (A1) |
 | Check engine | T5 | B5 (A5) | C8 (B8) |
 | ABS | T5 | B5 (A5) | C9 (B9) |
 | Alternator | T5 | C6 (B6) | C7 (B7) |
 | Low oil pressure | T5 | B5 (A5) | C3 (B3) |
 | Oil level | T5 | B5 (A5) | C4 (B4) |
+
+**High beam:** the pinout shows a T5 position. My workbook lists a clear T10, 99132-12034, but the pinout's fifth T10 is low fuel. Look at the holder.
 
 ![Back of the MR2 gauge cluster showing two large and five small twist-in lamp holders on the printed circuit.](media/cluster-back.webp)
 
@@ -87,6 +93,8 @@ This is what I ordered for the job. The sizes match the sockets above, but I did
 | [WLJH T5 (74)](https://www.amazon.ca/dp/B07S8BTXC9) | Green | 20 | Oct 18, 2025 | Turn signals or other green indicators |
 
 The heater panel, cigarette lighter and ashtray LEDs in the car are green. I remember those. I don't remember the hazard lamp, but I think it was the smaller type. That agrees with the 3 mm LED holder I used for the hazard position on the test fixture, so 3 mm is likely.
+
+**Ignition cylinder:** my workbook gives bulb 84999-10250 (T3) and the parts list gives 90981-11014 (T4.2). Match the old bulb.
 
 ![Green neo-wedge lamp, green lamp on two long metal legs, grey lamp holder and a small bare bulb.](media/led-beside-bulb.webp)
 
@@ -157,11 +165,6 @@ The mockup had 21 lamps on the dimmed wire: 11 T5, 5 T10, 2 for the heater panel
 | Question | What each source says | What I would go by |
 | --- | --- | --- |
 | How many dimmed lamps? | Mockup notes: 21. Wiring diagrams: the four gauge lamps, heater panel, ashtray, lighter and hazard switch. | 9 in my car |
-| Heater panel lamps | My workbook: 2. Wiring diagram page 90 draws one on each connector. The overall diagram draws four. | My panel has two. Count the holders in yours. |
-| Heater panel bulb number | Workbook: 90981-11014. Parts list: 84999-10090, two of them. | Match the base to your old bulb before ordering |
-| Ignition cylinder bulb | Workbook: 84999-10250 (T3). Parts list: 90981-11014 (T4.2). | Match the old bulb |
-| High beam indicator | Pinout: a T5 position. Workbook: a clear T10, 99132-12034. The pinout's fifth T10 is low fuel. | Look at the holder |
-| Dimmer part number | Workbook: 84119-60010. Parts list: 84119-17010, replaced by 84119-60020. | Ask the dealer with your chassis details |
 
 ## How it has held up
 

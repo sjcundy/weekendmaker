@@ -90,7 +90,7 @@ I used the fob itself, wrapped in plastic wrap to keep the water out. The raised
 
 ### 3. Wet form the front and back
 
-1. Cut two pieces well over the outline size. I cut my parts on the Cricut, but don't have a note on whether I cut the outline before or after forming.
+1. Cut two pieces well over the outline size. I didn't record the size of mine. I cut my parts on the Cricut, but don't have a note on whether I cut the outline before or after forming.
 2. Soak the leather. I soak mine just until air bubbles appear.
 3. Lay a piece over the form and press it down tight around the edge, so it leaves a flat border at least 6 mm wide.
 4. For the front, work the leather around the button symbols. *Reference:* use a smooth modelling tool or the rounded end of a brush, not your fingernails.
@@ -158,6 +158,5 @@ Mine is still good, and the buttons work through the leather. I don't have a rec
 
 - The date I finished it.
 - The file for the button symbols, and how the model was fixed to the fob.
-- The size of the oversized pieces and the leather weight.
 - The exact dye and edge finish, and the thread size.
 - Whether the outline was cut before or after forming, and the Cricut settings.

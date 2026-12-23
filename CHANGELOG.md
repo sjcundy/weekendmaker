@@ -10,3 +10,6 @@
 - Added STEP files for the angled wallet, cube lamp, seven lightboxes, Uno tray, key fob mould and shed.
 - Corrected the Explorer spark plug and drain plug torque, the lightbox LED count, the lead-free hot plate setting and the belt length note. Added Canadian advice on A/C refrigerants.
 - Gave every article and bench guide a clearer title, and rewrote the home page. Page addresses haven't changed.
+- Combined the MR2 and Corvette shirts into one page, and four small 3D prints into another. The old website addresses open the new pages.
+- Shortened the Explorer fog lamp page, and took down the sewing tools page until there is a sewing project.
+- Moved notes about missing or conflicting details beside the step they affect, on 24 pages.

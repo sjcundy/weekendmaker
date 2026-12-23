@@ -1,37 +1,45 @@
-# 91 MR2 Turbo T-shirt: one-colour iron-on vinyl layout
+# MR2 and Corvette iron-on shirts on a Cricut: layout sizes and line widths
 
-I made a black T-shirt with a yellow vinyl MR2 on the front. It says TOYOTA across the top, with the emblem, a Mk2 MR2 and "91 MR2 TURBO" below. I laid it out in Cricut Design Space, cut it on my Cricut Maker 3, and it was finished by December 30, 2024.
+I made two black T-shirts with one-colour iron-on car designs in 2024, a white Corvette Stingray in September and a yellow MR2 Turbo by the end of December. I laid both out in Cricut Design Space, cut them on a Cricut Maker 3 and pressed them with an EasyPress 3.
 
-The car came from a free image online. I used standard iron-on vinyl and a Cricut EasyPress. I didn't write down the brand or the press settings. This page has the layout, how the saved artwork compares with the shirt, and the steps for this kind of transfer from the makers' guides.
+There is no artwork to download, because the drawings and logos aren't mine. What you can use is the layout sizes, and what I learned about turning a line drawing into something that works on a dark shirt.
 
 ![Black T-shirt with yellow vinyl TOYOTA lettering, the Toyota emblem, an MR2 and the words 91 MR2 TURBO.](media/finished-shirt.webp)
 
-*December 30, 2024. The finished shirt.*
+*December 30, 2024. The finished MR2 shirt.*
 
 ## Applies to
 
-- **Project:** one colour of heat transfer vinyl on a dark T-shirt.
-- **Cutter:** Cricut Maker 3. The layout should cut on any cutter that takes an SVG and is wide enough.
-- **Files:** none of the artwork is mine to share, so you'll need your own car drawing and lettering. The sizes below will help you lay it out.
+- **Project:** one colour of iron-on vinyl on a dark T-shirt.
+- **Cutter:** I used a Cricut Maker 3. The same layout should work on any cutter that takes an SVG and is wide enough. *Reference:* a 12 inch mat cuts about 11.5 inches (292 mm) wide.
+- **Artwork:** you need your own car drawing and lettering, with the right to use them.
 
-## Parts, materials and tools
+## Corvette shirt: turning an outline into a solid car
 
-"Bought" means it is in my orders from before the shirt was finished. It doesn't prove I used it on this one.
+The drawing I started from was an outline. On the shirt, the car is the other way around.
 
-| Item | Details | Status |
+![The saved layout on the Cricut grid, with the heading, crossed flags, the car outline and the script inside a square selection box.](media/corvette-layout.webp)
+
+*The saved layout, from August 31, 2024. The car is black lines only.*
+
+![Black T-shirt with a white transfer showing the Corvette heading, crossed flags, a Corvette and the Stingray script.](media/corvette-shirt.webp)
+
+*September 23, 2024. The finished shirt. The car is solid white, and the lines are gaps where the shirt shows through.*
+
+| Part | Saved layout | Shirt |
 | --- | --- | --- |
-| Cricut Maker 3 | Bought September 2023 | Used to cut it |
-| Cricut Design Space | Two saved projects, "MR2 T-Shirt" and "MR2 T-Shirt - 1" | Used |
-| Inkscape 1.3.2 | The three SVGs were saved with it on November 28, 2024 | Used |
-| Black T-shirt | Brand and size not recorded. I had bought Gildan and Bella+Canvas shirts | Used |
-| Yellow iron-on vinyl | Standard type, brand not recorded. I had bought Siser EasyWeed | Used |
-| Cricut EasyPress 3, 9 × 9 in, and mat | Bought March 2024 | Used to press it |
-| T-shirt ruler guide set | August 2024 | Bought |
-| Weeding tools | November 30, 2024 | Bought |
+| Heading, flags and script | Solid | Solid white |
+| Car body and tires | Outline only | Solid white |
+| Car outlines | Solid lines | Gaps in the white |
+| Windows and wheel centres | Outline only | Black shirt |
 
-## The layout
+If you cut an outline drawing as it is, you get thin white lines and not the car on my shirt. Make the body the solid shape and cut the lines out of it. The grille and wheels have the finest detail, so test those first. I don't have the final cut file, and I didn't record how I made the change.
 
-I measured these from the photo. The shirt is being held at a slight angle, so allow a few percent either way. TOYOTA is the widest line, so everything is given as a share of it.
+**Size:** the layout is about 28 × 28 cm (11 × 11 in). That comes from the grid in the screenshot, and I'm assuming each square is 1 cm. From memory the print was roughly 10 in wide, which is close.
+
+## MR2 shirt: size of each piece
+
+I measured these from the photo at the top. The shirt is at a slight angle, so allow a few percent either way. TOYOTA is the widest line, so everything is a share of it.
 
 | Part, top to bottom | Width | If TOYOTA is 250 mm |
 | --- | ---: | ---: |
@@ -42,70 +50,43 @@ I measured these from the photo. The shirt is being held at a slight angle, so a
 | MR2 | 49% | 122 mm |
 | TURBO, under MR2 | 48% | 120 mm |
 
-The 250 mm is only an example. I haven't measured the real print. *Reference:* a 12 inch mat cuts about 11.5 inches (292 mm) wide.
+The 250 mm is only an example. I haven't measured the real print.
 
-### The artwork I have saved
+**Watch the line widths when you shrink a drawing.** My saved MR2 drawing is all thin lines, roughly 2 mm wide at 338 mm. At 240 mm they are under 1.5 mm. The TURBO outline goes from about 1.5 mm to about 1 mm, which is easy to lift by accident. The car on the shirt isn't that drawing. It is mostly solid.
 
-| Piece | Saved size | On this shirt? |
-| --- | ---: | --- |
-| MR2 lettering | 210.92 × 46.92 mm | It looks like the same lettering |
-| Turbo lettering | 188.99 × 25.48 mm | It looks like the same outline lettering |
-| MR2 car drawing | 338.39 × 139.69 mm | **No.** It is an outline with multi-spoke wheels and a deeper front bumper. The shirt has a solid car with five-spoke wheels |
+## Before you cut
 
-I haven't found files for the shirt's car, the TOYOTA line, the emblem or the "91".
+1. Look at the layers after you upload each SVG. **My TURBO file has a picture hidden behind the cut path.** Delete the picture and keep the path, or it can come in as an extra layer.
+2. Resize each piece. My saved MR2 and TURBO files don't match each other, and TURBO comes in about 22 mm narrower.
+3. Set everything to one colour, line it up and use **Attach**. Otherwise Design Space moves the pieces around to save vinyl.
+4. Print it on paper at full size and hold it against the shirt. The [Cricut proofing page](../../bench/cricut-fit-proof-and-cut.md) covers this.
+5. Put the vinyl on the mat with the shiny liner down and turn **Mirror** on. Without it the words come out backwards.
+6. Test cut the finest detail in a corner. The vinyl should lift and the liner shouldn't be cut through.
 
-## Steps
+## Weeding and pressing
 
-*Reference: these are from [Cricut's iron-on guide](https://help.cricut.com/hc/en-us/articles/21543386984983-Value-Iron-On-Instructions) and Siser's guides, not notes from the day.*
+*Reference: this is from the makers' guides, because I didn't write down my settings.*
 
-### 1. Lay it out
+Follow [Cricut's iron-on guide](https://help.cricut.com/hc/en-us/articles/21543386984983-Value-Iron-On-Instructions) and the directions for your own vinyl and fabric. For its EasyWeed vinyl, Siser gives 305 °F (about 150 °C), medium pressure and 10 to 15 seconds in a heat press. For a [Cricut EasyPress](https://www.siserna.com/how-to-apply-siser-htv-with-cricut-easypress/) it says to go hotter, about 335 °F.
 
-1. Upload each SVG to Design Space and look at the layers. **My Turbo file has a picture hidden behind the cut path.** Delete the picture and keep the path, or it can come in as an extra layer.
-2. Resize each piece. The saved sizes don't work together: at their saved sizes TURBO is about 22 mm narrower than MR2, and on the shirt they are the same width.
-3. Set everything to one colour, line it up, select it all and use **Attach**. Otherwise Design Space moves the pieces around to save vinyl.
-4. Print it on paper at full size and hold it against the shirt.
-
-### 2. Cut and weed
-
-1. Put the vinyl on the mat with the shiny liner **down**.
-2. Turn **Mirror** on. Without it the words come out backwards.
-3. Pick the setting for your vinyl and do a small test cut in a corner. The vinyl should lift and the liner shouldn't be cut through.
-4. Cut it, then pull away everything that isn't part of the design. Do the thin TURBO outline last and slowly.
-
-The saved TURBO outline is about 1.5 mm thick at 189 mm wide. At 120 mm wide it is closer to 1 mm, which is easy to lift by accident.
-
-### 3. Press it
-
-1. Press the empty shirt for 2 or 3 seconds to dry and flatten it.
-2. Centre the design with the liner up.
-3. Press it. Siser gives 305 °F (about 150 °C), medium pressure and 10 to 15 seconds for EasyWeed in a heat press. For a [Cricut EasyPress](https://www.siserna.com/how-to-apply-siser-htv-with-cricut-easypress/) it says to go hotter, about 335 °F. Use the numbers for your own vinyl and fabric.
-4. A 9 × 9 inch press doesn't cover a design this size in one go. Overlap each press a little.
-5. Peel the liner. If a piece lifts, put the liner back and press again for a few seconds.
+My press is 9 × 9 in, which doesn't cover a design this size in one go. Overlap each press a little. If a piece lifts when you peel the liner, put the liner back and press again for a few seconds.
 
 ## What I learned
 
-- **Save the final layout with the project.** The three SVGs aren't the full shirt, and one of them isn't even on it. A dated picture of the Design Space canvas would have answered most of my questions.
-- **Check the line widths before you shrink a drawing.** The saved car is all thin lines, roughly 2 mm wide at full size. Shrink it to 240 mm and they are under 1.5 mm. The car on the shirt is mostly solid.
-
-## How I checked it
-
-I compared the three SVGs with the shirt photo and read their sizes from the files. The photo shows the vinyl flat and complete on December 30, 2024. I haven't recorded how it has held up in the wash.
+Save the final layout with the project. Neither folder has the file I cut from. A dated picture of the Design Space canvas is the only reason I can give the Corvette's size.
 
 ## Files
 
-There are no files to download. The names and logos belong to Toyota, and I don't have a licence to share the drawings.
+There are no files to download.
 
 | File | Format | Revision | What it is for |
 | --- | --- | --- | --- |
 | mr2_profile.svg | SVG | November 28, 2024 | Left out: third party. Traced car drawing, artist not recorded. [Toyota's MR2 page](https://pressroom.toyota.com/historic-vehicles/mr2/) has photos of the car |
 | text_mr2.svg | SVG | November 28, 2024 | Left out: third party. Traced MR2 logo, which is [Toyota's](https://pressroom.toyota.com/historic-vehicles/mr2/) |
 | turbo.svg | SVG | November 28, 2024 | Left out: third party. Traced Turbo badge, also [Toyota's](https://pressroom.toyota.com/historic-vehicles/mr2/), with a source picture inside |
+| Corvette car, script, emblem and heading artwork | SVG, PNG and JPEG | August 31, 2024 | Left out: third party. The logos are [Chevrolet's](https://www.chevrolet.com/) and the drawings are other people's, with no recorded licence |
+| Corvette layout screenshot | PNG | August 31, 2024 | Left out: third party, the same [Chevrolet](https://www.chevrolet.com/) and other artwork. The layout is [shown above](media/corvette-layout.webp) |
 
-## Not recorded
+The Toyota and MR2 names and logos belong to Toyota, and the Corvette and Stingray ones to General Motors. The Corvette was traced from a drawing by zargil. The MR2 came from a free image online, and I didn't record who made it or the other Corvette pieces. I have no recorded licence to share any of it.
 
-- Which site the car image came from, and the font for the "91".
-- The vinyl brand, blade, cut setting, and press time, temperature and pressure.
-- The shirt size and the measured size of the print.
-- What was different between the two saved Cricut projects.
-
-Related: [Proofing a Cricut cut](../../bench/cricut-fit-proof-and-cut.md) · [Cricut and vinyl tools](../../tools/cricut-and-vinyl.md)
+Related: [Cricut and vinyl tools](../../tools/cricut-and-vinyl.md)

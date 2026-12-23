@@ -29,7 +29,7 @@ This is the oval bracket that holds the sun visor in my 1991 Toyota MR2. I start
 | Screw recess | 9.2 mm at the face, narrowing at a 35° included angle | The original screw head is 8.9 mm wide and 3.7 mm high |
 | Post outside diameter | 13.2 mm | The opening behind the mount |
 | Post angle | Leans 15° from square | The angle of the visor rod |
-| Rod socket | 7.0 mm at the end of the post, opening to about 8.6 mm at the face | The visor rod. I didn't record its diameter. |
+| Rod socket | 7.0 mm at the end of the post, opening to about 8.6 mm at the face | The visor rod. I didn't record its diameter or the clearance I ended up with. |
 | Fillet where the post meets the base | 4.5 mm radius | Must clear the edge of the opening |
 
 The base sketch in Fusion is 61.5 × 35.9 mm. Rounding the edges brings the finished part down to 60.6 × 35.0 mm.
@@ -125,5 +125,4 @@ The second v2 plate holds the same part standing on its edge, so I left it out.
 ## Not recorded
 
 - PAHT-CF print settings and orientation for v5.
-- The diameter of the visor rod, and the clearance I ended up with.
 - Which side of the car it is on, and the date it was fitted.

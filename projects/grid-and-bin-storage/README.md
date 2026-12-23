@@ -58,7 +58,7 @@ Each short bin is half of the taller height plus 2.75 mm, to make up for the ove
 
 1. Measure the inside of the drawer and divide the width and depth by 55 mm to see how many cells fit. Check the inside height against the bin table.
 2. Print one small grid and one 1×1 bin first. Check that you are happy with the play at the base. If you aren't, change `clearance` in the Fusion file.
-3. Pick a grid. The single-piece grids are the later version. The separate-cell plates print the same area as loose 55 mm squares, which you can use to fill odd spaces.
+3. Pick a grid. The single-piece grids are the later version. Their files are dated after the drawer in the photos was done, so I think the photos show the separate cells. The separate-cell plates print the same area as loose 55 mm squares, which you can use to fill odd spaces.
 4. Slice the bins with the saved settings below. They print open side up.
 
    | Saved Cura setting | Value |
@@ -109,6 +109,5 @@ I also posted these on [Printables](https://www.printables.com/model/183379-para
 
 ## Not recorded
 
-- Which grid version is in the photos. The single-piece files are dated after the drawer was done, so I think it has the separate cells.
 - The measured size of the drawer, a printed grid or a stack of bins.
 - How much glue I used, or how long it took to set.

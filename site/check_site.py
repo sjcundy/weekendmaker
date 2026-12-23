@@ -22,7 +22,7 @@ class Page(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.links, self.loads, self.ids, self.imgs, self.meta = [], [], [], [], {}
         self.h1 = 0
-        self.lang = self.title = ""
+        self.lang = self.title = self.moved = ""
         self.stack, self.words, self.heads = [], [], []
         self.feed(text)
 
@@ -52,6 +52,8 @@ class Page(HTMLParser):
             self.loads += [x.split()[0] for x in a["srcset"].split(", ")]
         if tag == "img":
             self.imgs.append(a)
+        if tag == "meta" and (a.get("http-equiv") or "").lower() == "refresh":
+            self.moved = a["content"].partition("url=")[2]
         if tag == "meta":
             self.meta[a.get("name") or a.get("property")] = a.get("content")
 
@@ -132,6 +134,14 @@ def check(root, src, base):
         for i in p.imgs:
             if "alt" not in i:
                 say(f"photo without alt text: {i.get('src')}")
+        if p.moved:  # an old address that forwards
+            got = find(urljoin(where[f], p.moved))
+            if p.moved not in p.links:
+                say("forwards without a link to the new page")
+            if got not in pages or pages[got].moved:
+                say(f"forwards to something that isn't a page: {p.moved}")
+            elif p.meta.get("canonical") != where[got]:
+                say("names the wrong page as the current one")
         for k in ("description", "og:title", "og:description", "og:image", "og:image:alt"):
             if not p.meta.get(k):
                 say(f"no {k}")
@@ -148,7 +158,7 @@ def check(root, src, base):
         if need not in files:
             problems.append(f"missing {need}")
     listed = set(re.findall(r"<loc>([^<]+)</loc>", files["sitemap.xml"].read_text(encoding="utf-8"))) if "sitemap.xml" in files else set()
-    want = {where[f] for f in pages if f not in ("404.html", "search/index.html")}
+    want = {where[f] for f, p in pages.items() if f not in ("404.html", "search/index.html") and not p.moved}
     problems += [f"sitemap: {'missing' if u in want else 'extra'} {u}" for u in sorted(want ^ listed)]
 
     compared = 0
@@ -166,7 +176,8 @@ def check(root, src, base):
                 n = next((k for k, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
                 problems.append(f"{out}: words differ from the article near: {' '.join(a[max(0, n - 4):n + 6])} | {' '.join(b[max(0, n - 4):n + 6])}")
     size = sum(p.stat().st_size for p in files.values())
-    return problems, f"{len(pages)} pages, {links} local links, photos and files, {compared} pages compared word for word, {size / 1048576:.0f} MB"
+    moved = sum(bool(p.moved) for p in pages.values())
+    return problems, f"{len(pages)} pages ({moved} of them forward), {links} local links, photos and files, {compared} pages compared word for word, {size / 1048576:.0f} MB"
 
 
 def report(root, src, base):

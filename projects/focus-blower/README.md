@@ -14,7 +14,7 @@ The fan switch had already been replaced once, with one I bought in September 20
 
 | Item | Details | Status |
 | --- | --- | --- |
-| Heat-shrink solder-seal butt connectors | Wirefy. The kits I have are red for 22 to 18 AWG, blue for 16 to 14 AWG and yellow for 12 to 10 AWG | Used. I didn't note the size |
+| Heat-shrink solder-seal butt connectors | Wirefy. The kits I have are red for 22 to 18 AWG, blue for 16 to 14 AWG and yellow for 12 to 10 AWG | Used. I didn't note the connector size or the wire size |
 | Fan switch | Sold for the 2000 to 2013 Focus as a replacement for Ford YS4Z-18578-AB, $24.18. Ordered September 7, 2025 | Fitted before this fault, date not recorded. Not part of this repair |
 | Electrical tape | Around each wire and joint separately | Used |
 | Heat source | Hot enough to melt the solder ring and shrink the sleeve | I didn't note which one |
@@ -80,7 +80,6 @@ No design or project files exist for this article.
 ## Not recorded
 
 - Which wires had shorted, by colour or pin.
-- The connector size and wire size.
 - The trim removal steps and screw sizes.
 - Photos of the failed joints or the repair.
 - The date the replacement switch was fitted, and what was wrong with the one before it.

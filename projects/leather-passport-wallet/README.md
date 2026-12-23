@@ -14,7 +14,7 @@ This page has the pattern with sizes, the cut files, the printed templates and t
 
 ## Applies to
 
-- **Passport:** the model uses an 88 × 125 mm booklet with 0.35 mm of clearance.
+- **Passport:** the model uses an 88 × 125 mm booklet with 0.35 mm of clearance. I didn't record a fit check with a passport.
 - **Cards:** the model uses North American business cards, 88.9 × 50.8 mm. Each pocket is 68 mm between stitch lines, so a 54 mm bank card should also go in. Try one in the paper version.
 - **Leather:** the model allows for 1.6 mm (4 oz).
 - **Printed templates:** the longest is 221 mm, so check that it fits your printer.
@@ -154,4 +154,3 @@ Edit `passport_width` (88 mm), `passport_length` (125 mm), `business_card_width`
 - The leather weight, the thread size, the glue and the exact dye.
 - The Cricut material setting and number of passes.
 - The order I sewed it in and how long it took.
-- A fit check with a passport.

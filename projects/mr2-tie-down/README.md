@@ -54,7 +54,7 @@ The 6.5 mm hole and 6.8 mm slot are clearance for M6 hardware.
 | Main bracket | 0.074 in cold-rolled mild steel (A36/1008), four bends, from [SendCutSend](https://sendcutsend.com) | Fitted |
 | Angle bracket | Same steel, one bend | Fitted |
 | Finish | Gloss yellow powder coat, listed on my first order | The fitted bracket is yellow |
-| Two blind rivets | The model uses [McMaster-Carr 97519A020](https://www.mcmaster.com/97519A020/), zinc-plated, for a 1/8 in hole | Fitted. The brand I used isn't recorded. |
+| Two blind rivets | The model uses [McMaster-Carr 97519A020](https://www.mcmaster.com/97519A020/), zinc-plated, for a 1/8 in hole | Fitted. The brand and grip length I used aren't recorded. |
 | Front bolt and rear nut | A flanged hex bolt at the eye and a nut at the fork | Fitted. Sizes not recorded. |
 
 You need a blind rivet tool, and a socket for the bolt and nut. A 10 mm socket fits the Toyota nut in the table above.
@@ -70,7 +70,7 @@ I placed two SendCutSend orders for these two parts. The first was on May 2, 202
 5. **Fit it to the car.** *Reference, general practice:* work with the ignition off, and keep the bar and your tools away from the battery terminals. Metal across the two terminals is a direct short.
 6. **Set the fork first,** around the J-bolt at the back, then lower the angle over the front edge of the battery. Bolt the eye to the front mount.
 7. **Tighten evenly until the battery can't move.** *Reference:* stop there. Overtightening can bow the bar or crack the battery case. I didn't record a torque.
-8. **Check the clearances.** The bar must not touch either terminal or cable clamp, and the closed lid must not press on it.
+8. **Check the clearances.** The bar must not touch either terminal or cable clamp, and the closed lid must not press on it. I didn't record the clearance to the terminals on mine.
 
 ## Where the records disagree
 
@@ -110,5 +110,3 @@ The two current STEP files came from the saved v19 model. I haven't compared the
 ## Not recorded
 
 - What changed between the two orders, and the finish on the second.
-- Rivet brand and grip length, the bolt and nut sizes, and any torque.
-- The finished bracket's measured size and its clearance to the terminals.

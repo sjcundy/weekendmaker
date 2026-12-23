@@ -9,8 +9,12 @@
 {{- if eq .Kind "404" }}
 <meta name="robots" content="noindex">
 {{- else }}
-<link rel="canonical" href="{{ .Permalink }}">
-<meta property="og:url" content="{{ .Permalink }}">
+{{- $url := .Permalink }}{{ with .Params.toUrl }}{{ $url = . | absURL }}{{ end }}
+{{- with .Params.to }}
+<meta http-equiv="refresh" content="0; url={{ . }}">
+{{- end }}
+<link rel="canonical" href="{{ $url }}">
+<meta property="og:url" content="{{ $url }}">
 {{- end }}
 <meta property="og:site_name" content="WeekendMaker">
 <meta property="og:locale" content="en_CA">

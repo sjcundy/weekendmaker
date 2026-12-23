@@ -121,7 +121,7 @@ The first pockets were 4.30 mm and the magnets were loose. I printed a coupon wi
 | **4.15 mm** | **Fits in both directions. This is what I used.** |
 | 4.10 mm | Would need tapping in |
 
-All the pockets are 2.20 mm deep for a 2 mm magnet.
+All the pockets are 2.20 mm deep for a 2 mm magnet. Only the base is recorded as reprinted, so the drawer in the photos may have 4.15 mm or 4.30 mm pockets.
 
 ### 7. Print the rest and put it together
 
@@ -253,4 +253,3 @@ If you draw your own, you need one base, one each of inserts A to D, two cups an
 ## Not recorded
 
 - Print time and filament weight.
-- Whether the drawer in the photos has 4.15 mm or 4.30 mm magnet pockets. Only the base is recorded as reprinted.

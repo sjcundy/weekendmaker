@@ -67,7 +67,7 @@ There is no torque value in this job, because nothing is unbolted if the tension
 I inspected the tensioner and pulleys at this point and found them good. I didn't take measurements. These are the checks I would repeat:
 
 - **Tensioner arm:** it should move smoothly through its travel and spring back firmly, with no sticking or knocking.
-- **Tensioner pulley:** spin it by hand. It should turn quietly and not wobble.
+- **Tensioner pulley:** spin it by hand. It should turn quietly and not wobble. My note also says I inspected an idler pulley, but the owner's manual diagram shows a tensioner and no separate idler. Look at your own engine before ordering pulleys.
 - **Alternator:** it should turn smoothly without grinding or side play.
 - **A/C compressor pulley:** the outer pulley should turn freely with the A/C off.
 - **Pulley grooves:** clean out packed rubber and grit. Look for chips that would cut a new belt.
@@ -78,7 +78,6 @@ I inspected the tensioner and pulleys at this point and found them good. I didn'
 | Question | What each source says | What I would go by |
 | --- | --- | --- |
 | Was the belt overdue? | My repair note calls it a Ford item due at 160,000 km or 96 months, so about 40,000 km late. Another line in my schedule says no fixed interval was found. The owner's manual says inspect at 160,000 km and replace at 240,000 km. | The owner's manual. At 200,300 km mine was past the first inspection and not past the replacement distance. |
-| Is there an idler pulley? | My note says I inspected the tensioner and idler pulleys. The owner's manual diagram shows a tensioner and no separate idler. | The diagram for the routing. Look at your own engine before ordering pulleys. |
 
 ## How I checked it and how it is holding up
 

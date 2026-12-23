@@ -12,7 +12,7 @@ The sizes and steps below are from my plan. The finished shelves match it at 89 
 
 - **Space:** an 8 × 12 ft shed with open wall studs. The 89 inch length is what is left of 8 ft after two 3½ inch walls, so I think the shelves run across the 8 ft end. Measure yours first.
 - **Shelf:** 89 × 36 inches, three of them. The shelf heights aren't in the plan.
-- **Load:** not worked out. The plan calls the shelves "heavy duty", but it has no load calculation, so don't treat that as a rating.
+- **Load:** not worked out. The plan calls the shelves "heavy duty", but it has no load calculation, so don't treat that as a rating. I didn't record what the load on mine weighs, or whether the shelves have sagged.
 
 ## Parts, materials and tools
 
@@ -114,6 +114,5 @@ I compared the plan, both cut drawings and the receipt, and added up the cuts ag
 
 - The shelf heights.
 - Where the wood for the ledgers came from, since 18 studs don't cover them.
-- What the load weighs, and whether the shelves have sagged.
 
 Related: [Shelf layout and trial fit](../../bench/woodworking-shelf-layout-and-fit.md) · [Woodworking tools](../../tools/woodworking-and-general-shop.md)

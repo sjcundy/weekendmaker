@@ -41,7 +41,7 @@ Each cylinder is 42 mm tall inside the design and comes with a closed or an open
 
 *The three parts, from the September 2024 design.*
 
-These are the parameters in version 18 of the design.
+These are the parameters in version 18 of the design. I haven't printed from version 18, so test one holder first. The photos and the print files are from September 2024.
 
 | Parameter | Value | What it does |
 | --- | --- | --- |
@@ -89,7 +89,7 @@ A tool narrower than 46 mm still needs a box at least 46 mm wide, because the tw
    | Plate | Textured PEI |
 
 4. Print one and check that both bolts line up with the board and sit flush in their recesses.
-5. Try it with the tool in it before you print more.
+5. Try it with the tool in it before you print more. I haven't done a load test, so I don't have a weight limit for these.
 
 ![Empty blue holders bolted to a gold board, with the flush T-bolt heads showing above each one.](media/printed-holders-empty.webp)
 
@@ -134,6 +134,4 @@ I also posted these on [MakerWorld](https://makerworld.com/en/models/643847-mult
 
 ## Not recorded
 
-- Any load test. I don't have a weight limit for these.
 - Which filament the blue holders in the photos were printed in.
-- A print from version 18. I haven't made one, so test one holder first. The photos and the print files are from September 2024.

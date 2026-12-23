@@ -22,6 +22,7 @@ import re
 import shutil
 import sys
 import tempfile
+import tomllib
 from pathlib import Path
 from urllib.parse import quote, unquote
 
@@ -31,6 +32,7 @@ SKIP_DIRS = {".git", ".github"}
 SITE_DIR = "site"  # this folder, when it sits beside the articles in the public repository
 HERE = Path(__file__).resolve().parent
 ARTICLES = HERE.parent if (HERE.parent / "README.md").is_file() else HERE.parent / "github" / "weekendmaker-public"
+MOVED = HERE / "hugo" / "data" / "moved.toml"  # old addresses and where they go now
 STATIC_NAMES = {"LICENSE": "LICENSE.txt", "LICENSE-MIT": "LICENSE-MIT.txt"}
 
 FENCE = re.compile(r"^\s*(`{3,}|~{3,})")
@@ -142,8 +144,9 @@ def read_notes(lines, folder):
 
 
 class Site:
-    def __init__(self, src):
+    def __init__(self, src, moved=None):
         self.src = Path(src).resolve()
+        self.moved = tomllib.loads(Path(moved).read_text(encoding="utf-8")).get("page", []) if moved else []
         self.problems = []
         self.files, self.dirs = set(), {""}
         for root, dirs, names in os.walk(self.src):
@@ -304,6 +307,32 @@ class Site:
                     if n in ids or main[n - 1].lstrip().startswith(("|", "-", "*"))), len(main) + 1)
         return self.body("README.md", start + 1, end, page_url)[1]
 
+    def forwards(self, pages):
+        """A small page at each old address that opens the new one."""
+        out, live = {}, {front.get("url", "/").strip("/") for front, _ in pages.values()}
+        for m in self.moved:
+            old, (new, _, frag) = m["from"].strip("/"), m["to"].partition("#")
+            f = next((x for x in (f"{new}/README.md", f"{new}.md") if x in self.text), None)
+            where = f"moved.toml: {old}"
+            if old in live:
+                self.problems.append(f"{where}: is still a page, or is listed twice")
+            elif not f:
+                self.problems.append(f"{where}: goes to a page that isn't there: {m['to']}")
+            elif frag and frag not in self.anchor[f].values():
+                self.problems.append(f"{where}: goes to a heading that isn't there: {m['to']}")
+            else:
+                to = posixpath.relpath("/" + self.url(f), "/" + old) + "/" + (f"#{frag}" if frag else "")
+                title = next(front["title"] for front, _ in pages.values() if front.get("source") == f)
+                out[f"content/moved/{old.replace('/', '-')}.md"] = ({
+                    "title": f"{m['name']}: this page moved", "url": f"/{old}/", "layout": "moved", "to": to,
+                    "toUrl": "/" + self.url(f), "toTitle": title, "description": f"This page is now part of: {title}",
+                    "sitemap": {"disable": True}, "build": {"list": "never"}}, [])
+            live.add(old)
+        if out:
+            out["content/moved/_index.md"] = (
+                {"title": "Moved pages", "url": "/moved/", "build": {"render": "never", "list": "never"}}, [])
+        return out
+
     # Writing ------------------------------------------------------------------
     def pages(self):
         """{content path: (front matter, lines)} for the whole site."""
@@ -348,6 +377,7 @@ class Site:
         if any(p.startswith("content/project-notes/") for p in out):  # no list page for the extra notes
             out["content/project-notes/_index.md"] = (
                 {"title": "Project notes", "url": "/project-notes/", "build": {"render": "never", "list": "never"}}, [])
+        out.update(self.forwards(out))
         return out
 
     def write(self, out):
@@ -393,14 +423,14 @@ class Site:
             raise ConvertError(self.problems)
 
 
-def convert(src, out):
-    """Convert src into out. Nothing appears at out unless every page passes."""
+def convert(src, out, moved=None):
+    """Convert src into out. Nothing appears at out unless every page passes. moved is the list of old addresses."""
     src, out = Path(src).resolve(), Path(out).resolve()
     if out == src or src in out.parents or out in src.parents:
         raise ConvertError(["The output folder can't be inside or around the articles."])
     if out.exists() and any(out.iterdir()) and not (out / MARKER).is_file():
         raise ConvertError([f"{out} has files this script didn't make, so it was left alone."])
-    site = Site(src)
+    site = Site(src, moved)
     with tempfile.TemporaryDirectory(prefix="wm-convert-") as tmp:
         work = Path(tmp) / "site"
         pages = site.write(work)
@@ -421,9 +451,9 @@ def main():
     try:
         if a.check:
             with tempfile.TemporaryDirectory(prefix="wm-check-") as tmp:
-                pages = Site(a.source).write(Path(tmp) / "site")
+                pages = Site(a.source, MOVED).write(Path(tmp) / "site")
         else:
-            pages = convert(a.source, a.output)
+            pages = convert(a.source, a.output, MOVED)
     except ConvertError as e:
         print(f"FAIL: {len(e.problems)} problem(s)")
         print("\n".join("  " + p for p in e.problems))
