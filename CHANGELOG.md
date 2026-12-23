@@ -20,3 +20,4 @@
 - Added the fuel pressure regulator part number to the 1997 Firebird idle page.
 - Corrected the drive belt photo caption on the 2003 Focus A/C page to say which pulley is the compressor.
 - Updated three repair pages: a new LCD flex cable fixed the white screen on the Sony Handycam, the Samsung fridge page has the replacement dates and a rating label photo, and the piano-playing Santa page explains the loose black wire.
+- Added which divider to try in each Craftsman cabinet, and photos of the cabinets, the whole Multiboard and the white drawer bins.

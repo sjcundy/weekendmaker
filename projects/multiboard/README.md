@@ -71,6 +71,10 @@ The file also keeps the sizes I worked out for my own tools. I made each holder 
 
 A tool narrower than 46 mm still needs a box at least 46 mm wide, because the two bolts set the width of the plate.
 
+![Gold honeycomb board clipped to a black cart, with hand tools and glue sticks in blue holders and a white spray bottle.](media/whole-board.webp)
+
+*September 2024. The whole board on my cart. The Elmer's glue stick is at the left, the Bambu one at the bottom right, and the deburring tool at the bottom left.*
+
 ## Print and fit one
 
 1. Measure the tool's width and depth, or its diameter, and its length.

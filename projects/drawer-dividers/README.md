@@ -11,9 +11,14 @@ I pick up small parts cabinets now and then, and they don't always come with the
 | Cabinet | File to try |
 | --- | --- |
 | Princess Auto Powerfist 12-drawer parts cabinet | Princess Auto v2 |
-| Craftsman system with nine large drawers, or Craftsman 30-drawer organizer | Craftsman small or medium. I didn't record which size goes with which cabinet, so measure the drawer |
+| Craftsman 30-drawer organizer | Craftsman small |
+| Craftsman system with nine large drawers | Craftsman medium, going by the drawer widths. I haven't confirmed it |
 
 The cabinets may have changed since 2022. Measure your drawer before you print.
+
+![Black Craftsman cabinet with thirty small labelled drawers, stacked on one with wide drawers.](media/craftsman-cabinets.webp)
+
+*May 22, 2026. The 30-drawer organizer, with the top row of the nine-drawer one below it.*
 
 ## Design dimensions
 
@@ -69,5 +74,5 @@ I also posted them on [Printables](https://www.printables.com/model/183369-small
 
 ## Not recorded
 
-- Which of the two Craftsman cabinets the drawers in the photo came from. By their proportions, I think they take the medium and small dividers.
+- A test of the medium divider in the nine-drawer cabinet. The small drawer in the first photo has the same label as one in my 30-drawer organizer, so I know where that one goes. The large drawers are about twice as wide as the small ones, and so is the medium divider.
 - The size of the slots in each drawer, and how much clearance the dividers have.

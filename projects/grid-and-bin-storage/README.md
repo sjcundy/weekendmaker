@@ -58,7 +58,7 @@ Each short bin is half of the taller height plus 2.75 mm, to make up for the ove
 
 1. Measure the inside of the drawer and divide the width and depth by 55 mm to see how many cells fit. Check the inside height against the bin table.
 2. Print one small grid and one 1×1 bin first. Check that you are happy with the play at the base. If you aren't, change `clearance` in the Fusion file.
-3. Pick a grid. The single-piece grids are the later version. Their files are dated after the drawer in the photos was done, so I think the photos show the separate cells. The separate-cell plates print the same area as loose 55 mm squares, which you can use to fill odd spaces.
+3. Pick a grid. The single-piece grids are the later version. Their files are dated after the drawer with the black grid was done, so I think its photos show the separate cells. The separate-cell plates print the same area as loose 55 mm squares, which you can use to fill odd spaces.
 4. Slice the bins with the saved settings below. They print open side up.
 
    | Saved Cura setting | Value |
@@ -80,6 +80,10 @@ Each short bin is half of the taller height plus 2.75 mm, to make up for the ove
 ![Black four by eight cell grid on the bottom of a wooden drawer, with a bottle of glue behind it.](media/glued-grid.webp)
 
 *April 13, 2022. A 4 × 8 cell grid in the drawer, with the glue.*
+
+![White printed bins of several sizes in a white drawer, holding sunglasses, pencils, rubber bands and paper clips.](media/white-bins.webp)
+
+*May 14, 2022. White bins in another desk drawer, with the labels on their ledges. I blurred the cards in the wallet.*
 
 ## What I learned
 
