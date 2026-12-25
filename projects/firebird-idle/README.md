@@ -87,14 +87,14 @@ I haven't given a fuel pressure figure because the two I have don't agree. One s
 The mechanic did this work on September 2, 2026. I don't have an invoice, so the details are short.
 
 - **Fuel pressure regulator:** replaced. This is the repair that cleared the symptoms.
-- **Heater hoses:** replaced because of their age. They were presumed original, so about 29 years old, and they weren't leaking.
+- **Heater hoses:** replaced. One had been leaking in May 2026, where an earlier repair had used generic hose that wasn't routed properly. I cut out the damaged part, joined in a new piece with a coupler and tightened it with a worm clamp. That kept the car going until the mechanic fitted the new hose on this visit.
 
 ## Parts
 
 | Part | Number | Status |
 | --- | --- | --- |
 | Fuel pressure regulator | ACDelco 217-3295 (GM 19236424) | Fitted by the mechanic |
-| Heater hoses | Not recorded | Fitted by the mechanic |
+| Heater hose | GM hose, number not recorded | Ordered May 12, 2026. Fitted by the mechanic |
 | EGR valve | GM Genuine 214-5083 (GM 17113381), $92.06 | Delivered August 13, 2026. Not fitted by the mechanic, and I have no record of it going in since |
 
 My notes list a different EGR valve, 17113382, for the automatic transmission. Match the valve to the transmission before ordering.

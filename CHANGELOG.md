@@ -26,3 +26,4 @@
 - Updated the bench guides: the soldering handles have swapped sides, the bent hot air nozzles are confirmed to fit, and the microscope light is in the setup steps. Took out notes that only covered my record keeping.
 - Added my own steps to the ASUS Vivobook battery page, with the screw positions, the new battery's part number, moving the cable over, and a photo of the new battery fitted.
 - Added to the Sony Handycam page that the clock cell comes out with its holder left on the board, with a photo of the new cell.
+- Corrected the 1997 Firebird idle page: a heater hose had been leaking, and I patched it until the mechanic fitted a new one.
