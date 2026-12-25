@@ -161,7 +161,7 @@ Pin 4 charges the backup cell. While the cable was loose the cell wasn't chargin
 2. **Test it.** Set the clock, then remove both the adapter and the battery. Mine held the date with the battery fitted, but reset within about 10 seconds with both removed.
 3. **Open the right cabinet** with all power disconnected.
 4. **Read the marking on the cell.** Mine was a Sanyo ML621.
-5. **Fit a new ML621 in the same direction.** Don't use a CR-type cell, because the camera charges this one. Don't charge it from an outside supply.
+5. **Swap the cell.** Lift the old one out with tweezers and leave the holder on the board. Fit a new ML621 in the same direction. Don't use a CR-type cell, because the camera charges this one. Don't charge it from an outside supply.
 6. **Charge the new cell in the camera,** then set the clock and repeat the test.
 
 ![Coin cell in its beige holder on the CF-111 board, marked ML621.](media/current-09.webp)
@@ -176,7 +176,11 @@ Pin 4 charges the backup cell. While the cable was loose the cell wasn't chargin
 
 *December 1. Access for the clock cell.*
 
-Sony lists the cell as BT901 and the holder as BH801. It says to replace them together, and that a holder can't be reused once it has been removed from the board. A parts shop listed the holder as no longer made. The cell looked like it would come out with the holder left in place, so I bought bare cells.
+![New coin cell held in tweezers above a grey mat, with the old cell and a small clear case beside it.](media/new-cell.webp)
+
+*December 14. The new ML621 in the tweezers. The old one is on the mat, and the spare is in its case.*
+
+Sony lists the cell as BT901 and the holder as BH801. It says to replace them together, and that a holder can't be reused once it has been removed from the board. A parts shop listed the holder as no longer made. The cell comes out with the holder left on the board, so I bought bare cells and didn't touch the holder.
 
 *Reference:* Sony warns that the wrong type of battery can explode, so match the ML621 marking. The camera's guide says the cell goes flat after about 3 months without the battery or adapter connected.
 
