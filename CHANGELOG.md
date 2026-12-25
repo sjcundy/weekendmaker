@@ -24,3 +24,4 @@
 - Updated the tools pages to match what I have now: took out tools I've returned or no longer use, named the inkjet printer, added the microscope light and moved the model tool kit to the general shop page.
 - Added photos to the card holder, passport wallet, Ford key fob and Fossil Blue pages, including the first version of the fob case. Corrected the opening date on the ESQ page.
 - Updated the bench guides: the soldering handles have swapped sides, the bent hot air nozzles are confirmed to fit, and the microscope light is in the setup steps. Took out notes that only covered my record keeping.
+- Added my own steps to the ASUS Vivobook battery page, with the screw positions, the new battery's part number, moving the cable over, and a photo of the new battery fitted.
