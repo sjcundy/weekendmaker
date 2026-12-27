@@ -67,6 +67,7 @@ Newest first in each group. The year is when I finished the work or published th
 
 ### 3D printing
 
+- [Walkie-talkie box](projects/walkie-talkie-box/README.md): hinged box for three Motorola T210TP radios and their charger (2026)
 - [Electronics tool holder](projects/tool-holder/README.md): modular under-shelf cradle with a drawer (2026)
 - [Multiboard accessories](projects/multiboard/README.md): parametric box, cylinder and Gridfinity shelf (2024)
 - [Grid and Bin Storage](projects/grid-and-bin-storage/README.md): parametric drawer grid and bins (2022)

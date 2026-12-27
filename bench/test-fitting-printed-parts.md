@@ -21,6 +21,7 @@ These are for PLA with a 0.4 mm nozzle on my Bambu Lab X1 Carbon, with the slice
 | Printed insert that lifts out of a tray | 0.3 mm on each side | Tool holder inserts, 46.4 mm wide in a 47 mm space |
 | Drawer in a printed base | 0.5 mm gap | Tool holder drawer |
 | Magnet, 4 × 2 mm | 4.15 mm pocket, 2.20 mm deep | Facing up and facing sideways |
+| 3 mm steel pin, hole printed on its side | 3.3 mm hole to grip, 3.7 mm hole to turn | Hinges on my [walkie-talkie box](../projects/walkie-talkie-box/README.md). Its latch turns in a 3.5 mm hole |
 | TPU foot in a PLA recess | Same size as the recess, 12.0 mm | 11.8 mm was a bit loose |
 
 Holes print small on my printer. A 22 mm hole measured 21.8 mm and a 12 × 10 mm slot measured 11.8 × 9.8 mm. That is why a tool needs 0.2 mm just to go in.
