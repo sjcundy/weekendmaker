@@ -13,7 +13,7 @@ Most of the trial and error was in the latch. The first one held when I shook it
 - **Radio:** Motorola TALKABOUT T210TP, the black and red three-pack. Mine measure 112.5 mm long without the antenna, 54.5 mm wide and 32 mm thick. Check yours against the [fit table](#sizes-and-fits), and leave the belt clips off. I didn't allow for them.
 - **Charger:** the plug-in charger with the double micro-USB cable that came with the radios.
 - **Printer:** the tray and lid are each 174.4 × 216.4 mm, so you need a bed of at least 220 mm one way. I used a Bambu Lab X1 Carbon with a 0.4 mm nozzle.
-- **Colours:** the white artwork is set 0.6 mm into the lid beside the black, so it needs a printer that can change colours within a layer. On a one-colour printer, print the lid in one colour.
+- **Colours:** the white artwork is set 0.6 mm into the lid beside the black, so it needs a printer that can change colours within a layer. On a one-colour printer, print the lid in one colour. The artwork is flush with the lid, so it won't show.
 
 ## Parts, materials and tools
 
@@ -122,6 +122,9 @@ The CAD model was made with AI help. My son came up with the concept. I measured
 | --- | --- | --- |
 | [walkie-talkie-box-tray.3mf](files/walkie-talkie-box-tray.3mf) | 3MF | The tray |
 | [walkie-talkie-box-lid.3mf](files/walkie-talkie-box-lid.3mf) | 3MF | The lid, with the logo and text |
+| [walkie-talkie-box-lid-one-colour.stl](files/walkie-talkie-box-lid-one-colour.stl) | STL | The lid as one solid, for a one-colour printer |
+| [walkie-talkie-box-lid-black.stl](files/walkie-talkie-box-lid-black.stl) | STL | The black part of the lid. Load it together with the white part, as one object |
+| [walkie-talkie-box-lid-white.stl](files/walkie-talkie-box-lid-white.stl) | STL | The white artwork, for the black part |
 | [walkie-talkie-box-latch.3mf](files/walkie-talkie-box-latch.3mf) | 3MF | The latch, with the 0.9 mm lip |
 | [walkie-talkie-box-fit-test.3mf](files/walkie-talkie-box-fit-test.3mf) | 3MF | One pocket, to try a radio in |
 | [walkie-talkie-box-pin-and-logo-test.3mf](files/walkie-talkie-box-pin-and-logo-test.3mf) | 3MF | The two pin holes, and a small sample of the white artwork |
@@ -130,13 +133,13 @@ The CAD model was made with AI help. My son came up with the concept. I measured
 | [walkie-talkie-box-lid.step](files/walkie-talkie-box-lid.step) | STEP | The lid, with each white piece as its own solid |
 | [walkie-talkie-box-latch.step](files/walkie-talkie-box-latch.step) | STEP | The latch |
 
-Print from the 3MF files, which are already the right way up. The STEP parts sit the way they do in the closed box, so the lid and latch would need turning first.
+Print from the 3MF or STL files, which are already the right way up. You only need one version of the lid. I printed mine from the 3MF, and the STL lids have only been checked in the slicer. The STEP parts sit the way they do in the closed box, so the lid and latch would need turning first.
 
 ![Closed black box from above, with the white logo, WALKIE-TALKIES and Motorola TALKABOUT T210TP on the lid.](media/lid.webp)
 
 *The lid, before the latch went on.*
 
-The 3MF and STEP files only fit this radio. For a different one, open the Fusion file and change these parameters:
+The 3MF, STL and STEP files only fit this radio. For a different one, open the Fusion file and change these parameters:
 
 | Parameter | Now | What it is |
 | --- | --- | --- |
