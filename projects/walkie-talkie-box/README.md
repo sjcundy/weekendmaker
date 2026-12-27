@@ -125,11 +125,27 @@ The CAD model was made with AI help. My son came up with the concept. I measured
 | [walkie-talkie-box-latch.3mf](files/walkie-talkie-box-latch.3mf) | 3MF | The latch, with the 0.9 mm lip |
 | [walkie-talkie-box-fit-test.3mf](files/walkie-talkie-box-fit-test.3mf) | 3MF | One pocket, to try a radio in |
 | [walkie-talkie-box-pin-and-logo-test.3mf](files/walkie-talkie-box-pin-and-logo-test.3mf) | 3MF | The two pin holes, and a small sample of the white artwork |
+| [walkie-talkie-box.f3d](files/walkie-talkie-box.f3d) | Fusion | The whole design, to edit. The test pieces and stand-ins for the radios are in it too, hidden |
+| [walkie-talkie-box-tray.step](files/walkie-talkie-box-tray.step) | STEP | The tray, to edit in any CAD program |
+| [walkie-talkie-box-lid.step](files/walkie-talkie-box-lid.step) | STEP | The lid, with each white piece as its own solid |
+| [walkie-talkie-box-latch.step](files/walkie-talkie-box-latch.step) | STEP | The latch |
+
+Print from the 3MF files, which are already the right way up. The STEP parts sit the way they do in the closed box, so the lid and latch would need turning first.
 
 ![Closed black box from above, with the white logo, WALKIE-TALKIES and Motorola TALKABOUT T210TP on the lid.](media/lid.webp)
 
 *The lid, before the latch went on.*
 
-These files are for this radio only. A different one needs a new model.
+The 3MF and STEP files only fit this radio. For a different one, open the Fusion file and change these parameters:
+
+| Parameter | Now | What it is |
+| --- | --- | --- |
+| `wt_rad_l` | 112.5 mm + `wt_ant_l` | Radio length. Change the 112.5, which is the body without the antenna |
+| `wt_rad_w` | 54.5 mm | Radio width |
+| `wt_rad_t` | 32 mm | Radio thickness |
+| `wt_ant_l`, `wt_ant_w`, `wt_ant_t` | 53.5, 15 and 14 mm | Antenna length, width and thickness |
+| `wt_ptt_0`, `wt_ptt_1` | 40 and 94 mm | Where the button recess starts and ends, from the end away from the antenna |
+
+The model was tried with a radio 55 mm wide and 33 mm thick, and every part resized without errors. I haven't printed a resized box, so print the fit test first. The lid text stays where it is when the box changes size, so check that too.
 
 This is a home project and Motorola has nothing to do with it. The names on the lid only say what's in the box. The write-up, photos and files are mine and licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). That doesn't cover Motorola's names.

@@ -28,3 +28,4 @@
 - Added to the Sony Handycam page that the clock cell comes out with its holder left on the board, with a photo of the new cell.
 - Corrected the 1997 Firebird idle page: a heater hose had been leaking, and I patched it until the mechanic fitted a new one.
 - Added a 3D printed box for three walkie-talkies, with its print files, and its pin hole sizes on the 3D print clearances page.
+- Added the Fusion design and STEP files to the walkie-talkie box page, with the sizes to change for a different radio.
