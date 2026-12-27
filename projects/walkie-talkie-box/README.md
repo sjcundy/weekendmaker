@@ -135,6 +135,8 @@ The CAD model was made with AI help. My son came up with the concept. I measured
 
 Print from the 3MF or STL files, which are already the right way up. You only need one version of the lid. I printed mine from the 3MF, and the STL lids have only been checked in the slicer. The STEP parts sit the way they do in the closed box, so the lid and latch would need turning first.
 
+I also posted the box on [Printables](https://www.printables.com/model/1981804-box-for-three-motorola-t210tp-walkie-talkies), [MakerWorld](https://makerworld.com/en/models/3938135-box-for-three-motorola-t210tp-walkie-talkies) and [Thangs](https://thangs.com/designer/sjcundy/3d-model/Box%20for%20Three%20Motorola%20T210TP%20Walkie-Talkies-1689612).
+
 ![Closed black box from above, with the white logo, WALKIE-TALKIES and Motorola TALKABOUT T210TP on the lid.](media/lid.webp)
 
 *The lid, before the latch went on.*
