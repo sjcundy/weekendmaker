@@ -7,8 +7,10 @@
 
 # Projects
 ["projects/arcbot"]
-photo = "projects/arcbot/media/bare-board.webp"
-alt = "Front and back of the blue ARCBOT 2030 circuit board before assembly."
+photo = "projects/arcbot/media/humidity.webp"
+alt = "Blue ARCBOT running, with HUMIDITY 52% on its screen and three LEDs lit."
+tile = [180, 30, 1460, 1095]
+preview = [40, 70, 1840, 966]
 ["projects/explorer-belt"]
 drawing = true
 crop = [40, 200, 1410, 560]
