@@ -2,6 +2,10 @@
 
 I made a couple of sci-fi-inspired temperature, humidity and sit/stand timer boxes for a Christmas gift exchange in 2024. I wanted practice making a custom PCB in Fusion. I made the sensor, display, buttons and LEDs removable so the parts could be reused. The resistors stay soldered to the board.
 
+![Blue ARCBOT on a grey mat. The screen reads HUMIDITY 52%, with one white, one green and one blue LED lit.](media/humidity.webp)
+
+*December 28, 2026. The first prototype, still working. It's missing the two printed buttons and their cover, so you can see the bare switches at the back.*
+
 ![Blue and red 3D printed gift boxes with gold ribbon. The red one is open with an ARCBOT inside, and its lid is propped in front to show the round gold twist lock.](media/gift-boxes.webp)
 
 *November 18, 2024. The two gift boxes, with the red one open. The lid in front shows the twist lock on its underside.*
@@ -17,7 +21,7 @@ I made a couple of sci-fi-inspired temperature, humidity and sit/stand timer box
 | Sketch | 1.0.1, October 29, 2024 |
 | Electronics (schematic and board) | v17 |
 | Enclosure | r4 v1 |
-| Controller | Arduino **Nano**. The sketch and the board label say Uno, but the board is laid out for a Nano. |
+| Controller | Arduino **Nano**. The sketch and the board label say Uno, but the board is laid out for a Nano. The one in my prototype has a USB-C port. |
 | Power | 5 V through the Arduino's USB port |
 
 Use these three versions as a set.
@@ -41,7 +45,8 @@ This is for one unit.
 | JST-XH header, 3-pin | 1 | DHT22 |
 | JST-XH header, 4-pin | 1 | Display |
 | Female headers for the Nano | 1 set | |
-| M3 heat-set inserts and countersunk screws | See note | The enclosure is designed for them. I didn't record the count or length. |
+| M3 heat-set inserts | 8 | Four in the top of the body and four in the bottom |
+| M3 countersunk screws | 8 | Four through the top plate and four through the base. I didn't record the length, so check it against the plate and your inserts. |
 | PETG filament | | The saved print file has every part set to grey PETG |
 
 I used Fusion for the board and enclosure, Bambu Studio and an X1 Carbon for the printing, and the Arduino IDE for the sketch. You also need a soldering iron and a way to crimp JST-XH plugs.
@@ -82,12 +87,21 @@ I didn't keep notes for each step. The order below follows my files. Steps marke
    *Plate 2: the display cover, button cover, two buttons and eight LED clips.*
 
 3. **Test the fit before soldering.** Check that the buttons move freely and that the display opening and USB port line up. [Test-fitting printed parts](../../bench/test-fitting-printed-parts.md)
+
+   ![Back of the blue prototype, showing a USB-C port in its slot, two bare push switches and the eight LEDs.](media/back.webp)
+
+   *The back of the prototype. The USB port has to line up with the slot. The two switches sit under the printed buttons on a finished unit.*
+
 4. **Solder the nine resistors, the JST-XH headers and the Nano headers.** R9 is the 10 kΩ one.
 5. **Check it before connecting power.** *Reference:* compare the Nano's pin labels with the board, check for a short between 5 V and ground, and check the polarity of each LED lead. [Board bring-up](../../bench/electronics-board-bring-up.md)
 6. **Install the libraries.** In the Arduino IDE, add [DHT sensor library](https://github.com/adafruit/DHT-sensor-library), [Adafruit GFX](https://github.com/adafruit/Adafruit-GFX-Library) and [Adafruit SSD1306](https://github.com/adafruit/Adafruit_SSD1306).
 7. **Upload the sketch** with the board type set to Arduino Nano.
 8. **Connect the display, sensor, buttons, tilt switch and LEDs.** At power-up the display shows BOOTING and the LEDs light one at a time, then flash three times. If the display isn't found, the sketch stops there and nothing lights.
 9. **Try each mode and the tilt reset,** then close the enclosure.
+
+   ![Base of the prototype with ARCBOT2030, an NFC symbol and XMAS 2024 in white. Three corners have screws and one hole is empty.](media/base.webp)
+
+   *The base, with a screw at each corner. This one is missing a screw and that hole is damaged.*
 
 ### Print settings
 
@@ -117,16 +131,22 @@ These are design dimensions.
 | Clearance | 0.2 mm |
 | M3 insert holes | 4.6 mm across, 5.7 mm deep |
 | LED clips | 8 mm body, 9.5 mm cap |
-| USB opening | 7.6 × 4.5 mm |
+| USB opening | 12.3 × 4.7 mm |
 | Recess in the base | 25 mm across, sized for an NFC tag |
 
 ## How it works
 
-- **Power button:** turns the display and LEDs on and off.
+- **Power button:** turns the display and LEDs on and off. When you turn it off, it says GOODBYE, the LEDs go out one at a time, then they flash three times.
 - **Mode button:** steps through temperature, humidity, stand time, and a cycle mode that shows each one for 10 seconds.
 - **Tilt it** to restart the timer.
 
 It starts in cycle mode with a 30-minute timer. The timer counts down in minutes and stays at 0 until you tilt the box.
+
+If you turn it back on with the power button in cycle mode, BOOTING stays on the display for about 10 seconds. The LEDs finish first and go dark, so it can look stuck. Give it a few seconds and the first reading comes up.
+
+![Three views of the prototype: TEMPERATURE 22C / 72F with two green LEDs, STAND TIME 29 min with every LED lit, and GOODBYE with a sleepy face as the LEDs go out.](media/screens.webp)
+
+*Temperature, stand time and shutting down.*
 
 ### What the lights mean
 
@@ -162,6 +182,17 @@ Early versions of the sketch used different parts. Versions 3 and 4 used a 16 ×
 
 The October 29, 2024 sketch note says I revised the documentation and circuit design to match what I had built. It doesn't say what changed.
 
+## How it's holding up
+
+I plugged in the first prototype on December 28, 2026 and went through every mode. The display, sensor, both buttons, the tilt switch and all eight LEDs still work.
+
+| What I did | What it showed |
+| --- | --- |
+| Temperature | 22 °C / 72 °F, both green LEDs |
+| Humidity | 52%, green and blue. Later 50%, both green |
+| Stand time | 29 minutes, all six coloured LEDs |
+| Tilted the box | The timer went back to 30 minutes |
+
 ## Limits
 
 - The temperature and humidity readings come straight from the DHT22 and haven't been calibrated.
@@ -190,9 +221,3 @@ Left out:
 - **Original Fusion electronics archive (v17):** private. It contains personal computer details. The schematic and board above are from the same version.
 
 The schematic and board include symbols and footprints from Autodesk's component libraries. Those keep their own terms.
-
-## Not recorded
-
-- Brand of each part, and the wire and connector lengths
-- The screw count and sizes
-- Test results for an individual unit

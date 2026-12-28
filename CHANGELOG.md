@@ -30,3 +30,4 @@
 - Added a 3D printed box for three walkie-talkies, with its print files, and its pin hole sizes on the 3D print clearances page.
 - Added the Fusion design and STEP files to the walkie-talkie box page, with the sizes to change for a different radio.
 - Added STL lids to the walkie-talkie box page, for one colour and for two.
+- Added photos of the first ARCBOT running, its screw and insert count and how it's holding up. Corrected the USB opening in the case to 12.3 × 4.7 mm.
