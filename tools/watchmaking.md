@@ -13,13 +13,14 @@ These are the tools and supplies I keep for watch work. Much of the case kit arr
 | 373 (SR916SW) cell | The new cell in the [blue Fossil](https://github.com/sjcundy/weekendmaker/blob/main/projects/fossil-blue/README.md) |
 | Silicone gasket grease | The ESQ's original gasket, which I cleaned and reused |
 | Ultrasonic cleaner | The ESQ's caseback and the Fossil's bezel, off the watch |
+| Screw-type link remover from the Ohuhu kit | [Sizing the bracelet](../bench/watchmaking-portable-bench.md#size-a-bracelet) on my Lucky Fours Stardust on December 26, 2026 |
 
 ## Case and crystal
 
 | Tool | Size or contents | Status |
 | --- | --- | --- |
 | Screw-type case press | 20 dies | Used on the ESQ back and the Fossil crystal. Choose a die that supports the case or crystal at its edge |
-| Ohuhu watch repair kit | 192 pieces | On hand |
+| Ohuhu watch repair kit | 192 pieces | Link remover used on the Stardust bracelet. The rest is on hand |
 | Casing cushions | 3. One for movements and dials, one for cases and one spare | Received |
 | Dial protectors | 5 thin shims that go under the hands when you lift them | Received |
 | Bergeon 4040-P movement holder | Adjustable | Received |

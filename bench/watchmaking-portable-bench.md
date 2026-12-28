@@ -2,7 +2,7 @@
 
 I use this for a first look at a watch, basic quartz work and keeping a watch clean between sessions. The tools are on the [watchmaking tools](../tools/watchmaking.md) page. Two finished jobs show most of it on a real watch: the [ESQ battery and case clean](https://github.com/sjcundy/weekendmaker/blob/main/projects/esq-battery/README.md) and the [blue Fossil crystal](https://github.com/sjcundy/weekendmaker/blob/main/projects/fossil-blue/README.md).
 
-These are my bench notes. **Used** marks what I've done on one of those watches. The rest is general practice that I haven't tested myself.
+These are my bench notes. **Used** marks what I've done on one of those watches, or on the bracelet in [Size a bracelet](#size-a-bracelet). The rest is general practice that I haven't tested myself.
 
 ## Set up
 
@@ -56,6 +56,25 @@ Pegwood and plastic don't conduct, so either one is safe near a cell. Metal twee
 5. Keep gasket grease away from movement oils. Throw out a pot that has grit in it or has separated.
 
 On the ESQ I cleaned the original gasket, found it in good condition, greased it and put it back (used).
+
+## Size a bracelet
+
+I sized the bracelet on my Lucky Fours Stardust with the screw-type link remover from my Ohuhu watch repair kit (used). Its links are held by split pins. I took out three links, two from one side of the clasp and one from the other.
+
+![Two hands holding a screw-type link remover on a silver watch bracelet, with its thin tip against the side of one link.](media/bracelet-link-remover.webp)
+
+*The link sits flat in the tool and the tip lines up with the pin. Turning the screw pushes the pin out of the other side.*
+
+1. Put the watch on and see how loose it is before you take anything out.
+2. *Reference:* look for small arrows inside the bracelet. They usually show which way the pins come out. If there are none, look for the split end of the pin and push from the other end.
+3. Sit the link in the tool with the tip lined up on the pin, then turn the screw slowly. *Reference:* if it goes tight and the pin doesn't move, stop and line it up again, because the tip can bend.
+4. Take the link out and keep its pins with it.
+5. Join the bracelet again with a split pin. *Reference:* put it in against the arrow, solid end first, until it's level with the edge of the link.
+6. Try it on before you take out more. I took out two links, tried it, and then took out one more.
+7. *Reference:* keep the two sides as even as you can, so the clasp sits under the middle of your wrist. With an odd number, one side loses an extra link. Use the clasp's own adjustment for the last bit, if it has one.
+8. Bag the spare links and pins and label them with the watch's name.
+
+This is for split pins only. Some bracelets use screws, or a pin with a small loose collar that is easy to lose.
 
 ## Clean the case
 
