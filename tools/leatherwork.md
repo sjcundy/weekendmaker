@@ -21,6 +21,7 @@ These are the tools and supplies I have for leather. **Used** means a project pa
 | Tandy wing divider | For marking a line at a set distance from an edge | On hand |
 | OWDEN swivel knife | 2 blade sizes, 10 mm handle | On hand |
 | Leather marking pen | | On hand |
+| Hand & Sew radius guide | Clear, for marking rounded corners | On hand |
 
 ## Stitching
 
@@ -32,6 +33,7 @@ These are the tools and supplies I have for leather. **Used** means a project pa
 | Positioning needles | 20, for holding two layers in line | On hand |
 | FASTTOBUY stitching pony | | On hand |
 | Flat wallet pliers and leather clips | 10 clips | On hand |
+| Clamps | Two Irwin Quick-Grip and two 6 in Powerfist bar clamps | On hand |
 | OWDEN awl set | 4 in 1 | On hand |
 | Tandy scratch awl | Bought in June 2024. The one I used on the 2023 card holders is older | On hand |
 | Craftool thread cutter | | On hand |
@@ -52,7 +54,7 @@ These are the tools and supplies I have for leather. **Used** means a project pa
 | XOOL revolving punch pliers | Several hole sizes | On hand |
 | OWDEN oblong punches | 19 sizes and a nylon pad | On hand |
 | Harfington oval punch | 6 × 25 mm, for a belt slot | On hand |
-| OWDEN belt end punches | One half-round set and one V-shaped set | On hand |
+| OWDEN belt end punches | Half-round: 32, 37 and 42 mm. V-shaped: 30, 35 and 40 mm | On hand |
 
 ## Work surfaces
 
@@ -85,7 +87,7 @@ These are the tools and supplies I have for leather. **Used** means a project pa
 
 | Tool | Size or contents | Status |
 | --- | --- | --- |
-| Imzay leather tooling kit | 304 pieces | On hand |
+| Imzay leather tooling kit | 304 pieces | Mostly replaced with separate tools |
 | Craftool basic tool set | 7 pieces | On hand |
 | OWDEN modelling tools | Small, medium and large | On hand |
 
@@ -93,7 +95,7 @@ These are the tools and supplies I have for leather. **Used** means a project pa
 
 | Item | Use | Status |
 | --- | --- | --- |
-| 3M half-face respirator with pink filters | *Reference:* check that the filter suits what you're spraying. Dust filters alone are only for water-based mist. Alcohol-based dye, such as Fiebing's, needs organic vapour and particulate filters | On hand, in the photo |
+| 3M 6503QL half-face respirator with 2097 filters | For water-based mist, such as Eco-Flo dye and Resolene. *Reference:* 3M says the 2097 is not for protection against organic vapour. **Alcohol-based dye, such as Fiebing's, needs organic vapour and particulate filters** | On hand, in the photo |
 | Medicom Vulcan nitrile gloves | Keeping dye off my hands | On hand, in the photo |
 
 ## Supplies
@@ -104,23 +106,28 @@ These are the tools and supplies I have for leather. **Used** means a project pa
 
 | Supply | Size |
 | --- | --- |
-| HILELIFE waxed thread | 0.8 mm, 150D |
+| HILELIFE waxed thread | 0.8 mm, 150D, in white, brown and black |
 | John James harness needles | Size 2 (002), blunt |
 | Owden hand sewing needles | 2 sizes |
 | Heavy-duty snaps | 15 mm (5/8 in) |
 | Mardatt Chicago screws | M5, in 4, 5, 6, 8, 10 and 12 mm |
 | Double-cap rivets | 4 colours |
-| Seiwa Tokonole burnishing gum | Clear, 120 g and 500 g |
+| Seiwa Tokonole burnishing gum | Clear, 500 g |
 | Fiebing's leather dye | Black, 4 oz. **Highly flammable:** keep it away from flames, heaters and sparks, above all when spraying |
-| Eco-Flo leather dye, 4.4 fl oz | Coal black, evening blue, dark mahogany and deep violet |
-| Eco-Flo leather dye, 2 fl oz | Scarlet red, sunshine yellow and forest green |
+| Fiebing's Low VOC leather dye | Walnut, 32 oz, and dark brown, 4 oz. **Also highly flammable,** by its label |
+| Eco-Flo leather dye, 32 fl oz | Coal black |
+| Eco-Flo leather dye, 4.4 fl oz | Coal black, evening blue, dark mahogany, deep violet and forest green |
+| Eco-Flo leather dye, 2 fl oz | Sunshine yellow |
 | Fiebing's LeatherColors | Saddle tan, 2.2 fl oz |
 | Fiebing's Resolene | Large bottle. A clear acrylic top coat, and [the one I use now](../bench/leatherwork-pattern-and-test-cut.md#stamp-dye-finish-and-glue) |
 | Fiebing's Leather Sheen | 4 fl oz |
 | Fiebing's Leather Balm with Atom Wax | Neutral, 4 fl oz |
 | Fiebing's Pro Resist | 4 fl oz. *Reference:* keeps dye or antique finish off part of a design |
+| Fiebing's Vintage Gel | Black, 8 oz. *Reference:* an antique gel that darkens stamped detail |
+| Fiebing's Leather Lotion | 8 oz |
 | Leather Honey conditioner | |
-| Fiebing's Leathercraft Cement | Water-based glue |
+| Fiebing's Leathercraft Cement | Water-based glue, 4 oz |
+| Tanner's Bond tape | Double-sided, for holding pieces in place |
 | Glue spreaders | 5 |
 
 For the spacing and stitch line I use with the 4 mm chisels, see [the sizes I use](../bench/leatherwork-pattern-and-test-cut.md#the-sizes-i-use).
