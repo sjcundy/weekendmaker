@@ -93,7 +93,7 @@ These are the tools and supplies I have for leather. **Used** means a project pa
 
 | Item | Use | Status |
 | --- | --- | --- |
-| 3M half-face respirator with pink filters | *Reference:* check that the filter suits what you're spraying. A dust filter doesn't stop solvent vapour | On hand, in the photo |
+| 3M half-face respirator with pink filters | *Reference:* check that the filter suits what you're spraying. Dust filters alone are only for water-based mist. Alcohol-based dye, such as Fiebing's, needs organic vapour and particulate filters | On hand, in the photo |
 | Medicom Vulcan nitrile gloves | Keeping dye off my hands | On hand, in the photo |
 
 ## Supplies
@@ -111,15 +111,16 @@ These are the tools and supplies I have for leather. **Used** means a project pa
 | Mardatt Chicago screws | M5, in 4, 5, 6, 8, 10 and 12 mm |
 | Double-cap rivets | 4 colours |
 | Seiwa Tokonole burnishing gum | Clear, 120 g and 500 g |
-| Fiebing's leather dye | Black, 4 oz |
+| Fiebing's leather dye | Black, 4 oz. **Highly flammable:** keep it away from flames, heaters and sparks, above all when spraying |
 | Eco-Flo leather dye, 4.4 fl oz | Coal black, evening blue, dark mahogany and deep violet |
 | Eco-Flo leather dye, 2 fl oz | Scarlet red, sunshine yellow and forest green |
 | Fiebing's LeatherColors | Saddle tan, 2.2 fl oz |
-| Fiebing's Resolene | Large bottle. *Reference:* a clear acrylic top coat |
+| Fiebing's Resolene | Large bottle. A clear acrylic top coat, and [the one I use now](../bench/leatherwork-pattern-and-test-cut.md#stamp-dye-finish-and-glue) |
 | Fiebing's Leather Sheen | 4 fl oz |
 | Fiebing's Leather Balm with Atom Wax | Neutral, 4 fl oz |
 | Fiebing's Pro Resist | 4 fl oz. *Reference:* keeps dye or antique finish off part of a design |
 | Leather Honey conditioner | |
+| Fiebing's Leathercraft Cement | Water-based glue |
 | Glue spreaders | 5 |
 
 For the spacing and stitch line I use with the 4 mm chisels, see [the sizes I use](../bench/leatherwork-pattern-and-test-cut.md#the-sizes-i-use).

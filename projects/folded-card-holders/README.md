@@ -135,6 +135,8 @@ I wet formed the pocket, so the leather was damp when it went on the mould. I so
 
 ### 7. Bevel and burnish the edges (10 minutes)
 
+This is the order on my 2023 sheet. I now bevel, dye and then burnish. *Reference:* burnishing gum can stop dye from soaking in.
+
 I allowed 5 minutes for edging and 5 for burnishing. Finish the edges you can't reach after sewing first: the cut-out on the pocket and the cut-out on the top flap.
 
 *Reference:* round the edges with a beveler, dampen them or add a burnishing gum, and rub until smooth.
@@ -147,7 +149,7 @@ I made swatches first. Eight pieces of the same undyed leather, one for each col
 
 *August 6, 2023. Swatches with a stamped mark and a scribed border.*
 
-My sheet lists dye, then leather lotion, then Leather Sheen, in that order. When I dye by hand I use one coat. With an airbrush I make light passes until I get the colour I want. *Reference,* from the [Eco-Flo guide](https://tandyleather.com/blogs/leathercraft-library/eco-flo-leathercraft-dyeing-finishing-guide): use the dye on natural vegetable-tanned leather, apply it with a brush, dauber or sprayer, let it dry completely, buff off the loose colour and seal with a top finish. It isn't meant for suede.
+My sheet lists dye, then leather lotion, then Leather Sheen, in that order. I now use Resolene as the top coat, in the [order on my leather bench page](../../bench/leatherwork-pattern-and-test-cut.md#stamp-dye-finish-and-glue). When I dye by hand I use one coat. With an airbrush I make light passes until I get the colour I want. *Reference,* from the [Eco-Flo guide](https://tandyleather.com/blogs/leathercraft-library/eco-flo-leathercraft-dyeing-finishing-guide): use the dye on natural vegetable-tanned leather, apply it with a brush, dauber or sprayer, let it dry completely, buff off the loose colour and seal with a top finish. It isn't meant for suede.
 
 ### 9. Fit the front snap post, then sew (60 minutes)
 

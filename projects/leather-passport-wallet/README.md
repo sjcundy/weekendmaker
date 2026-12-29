@@ -96,15 +96,19 @@ The word TOP on the shell file is mirrored and sits in a box near the middle. It
 
 ### 4. Mark and punch the holes
 
+If you are adding a stamp, press it first ([step 5](#5-stamp-and-dye)) and let the leather dry before you punch.
+
 1. Punch the 1.5 mm start hole at mid-height on each piece.
 2. Mark the line 3 mm in from the edge.
-3. Work outward from the start hole with a 4 mm chisel, on every piece.
+3. Work outward from the start hole with a 4 mm chisel, on every piece. With diamond chisels, punch the shell from the front and the three inside pieces from the back, so the slanted slits line up.
 4. Lay each sleeve on the shell and check that the holes meet. The rounded corners are where they will drift.
 5. Punch the 65 mm divider row through both card pieces.
 
 ### 5. Stamp and dye
 
 My wallet has a design pressed into the cover, the card side and the passport sleeve. *Reference:* dampen vegetable-tanned leather evenly, press the stamp, and let it dry before dyeing. Do this while the pieces are still flat and separate.
+
+After dyeing, let the pieces dry fully and buff them. Then rub both sides with a white cloth before you glue anything, because dye that comes off inside could mark a passport. The [order I use now](../../bench/leatherwork-pattern-and-test-cut.md#stamp-dye-finish-and-glue) has the finish and glue too.
 
 ### 6. Finish the pocket openings
 
@@ -134,6 +138,7 @@ Mine is still good. I don't have a recorded test, so these are suggested checks:
 2. Close the wallet with the passport and cards in it. It should lie flat and not spring open.
 3. Hold it upside down. The cards shouldn't fall out.
 4. Look at the four corners for holes that pulled out of line.
+5. Rub the inside and outside with a white cloth. Then leave a sheet of white paper in the passport sleeve overnight. If either one picks up colour, buff it again before you put a passport in.
 
 ## Files
 

@@ -23,7 +23,7 @@ These are methods I can use across projects. The project write-ups give the part
 
 ## Leatherwork
 
-- [Preparing and test-cutting a leather pattern](leatherwork-pattern-and-test-cut.md) has my stitch line, hole and spacing sizes, the cardstock test and the time each step takes.
+- [Preparing and test-cutting a leather pattern](leatherwork-pattern-and-test-cut.md) has my stitch line, hole and spacing sizes, the cardstock test, the order I stamp, dye, finish and glue in, and the time each step takes.
 
 ## Automotive
 
