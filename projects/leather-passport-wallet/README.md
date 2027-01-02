@@ -112,7 +112,7 @@ After dyeing, let the pieces dry fully and buff them. Then rub both sides with a
 
 ### 6. Finish the pocket openings
 
-*Reference:* bevel and burnish the straight edge of the passport sleeve, the card base and the card top now. They sit in the middle of the wallet and are hard to reach later.
+Burnishing comes after dye, not before. *Reference:* bevel the straight edge of the passport sleeve, the card base and the card top before you dye them in step 5. Once the dye is dry and buffed, burnish those edges, while the pieces are still separate. They sit in the middle of the wallet and are hard to reach later.
 
 ### 7. Sew the card divider
 
@@ -129,6 +129,12 @@ Lay the card top on the base with the rounded corners matched. Sew the 65 mm row
 ### 9. Finish the outside edge
 
 The card end is three layers, about 4.8 mm in 1.6 mm leather. The passport end is two. *Reference:* sand the layers flush and bevel both sides. Then dye the edge with Eco-Flo, let it dry, and burnish it with Tokonole.
+
+### 10. Rub test and top coat
+
+This is how I finish now. I have no record of a top coat on this wallet.
+
+Rub every face and edge with a white cloth until it stays clean. Then open the wallet flat and put the top coat on last, [as on my leather bench page](../../bench/leatherwork-pattern-and-test-cut.md#stamp-dye-finish-and-glue). Let it dry fully before you fold or load it.
 
 ## Check it
 

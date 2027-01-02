@@ -130,6 +130,8 @@ Dye the two halves and the strap before you glue them. *Reference:* glue holds b
 
 Mine are dark and rounded. For black edges I most likely used Fiebing's black dye. For any other colour I use Eco-Flo, then burnish with Tokonole. I don't have a note on which one this case got. *Reference:* sand and bevel before you colour the edge.
 
+I now finish with a white-cloth rub test and a top coat as the very last step ([my current order](../../bench/leatherwork-pattern-and-test-cut.md#stamp-dye-finish-and-glue)). I have no record of a top coat on this case.
+
 ### 8. Fit the strap
 
 The three holes line up on one screw. The 20 mm space makes the small loop through the case, and the 80 mm space makes the long loop for the key ring. I worked that out from the hole spacing and the photos.

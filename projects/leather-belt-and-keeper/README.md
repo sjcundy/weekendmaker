@@ -137,7 +137,7 @@ The form is 42.5 mm wide for a 38 mm belt. It is 10 mm thick to leave room for t
 
 ### 7. Finish the leather
 
-My belt is black on the front and the edges. *Reference:* bevel the edges, dye, let it dry, buff, seal, then burnish the edges. Do this before the buckle goes on.
+My belt is black on the front and the edges. *Reference:* bevel the edges, dye, let it dry, buff, then burnish the edges. Rub it with a white cloth and put the top coat on last ([my current order](../../bench/leatherwork-pattern-and-test-cut.md#stamp-dye-finish-and-glue)). Do this before the buckle goes on.
 
 ### 8. Put it together
 

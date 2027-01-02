@@ -1,5 +1,9 @@
 # Changelog
 
+## January 2027
+
+- Updated the leather bench page to my current order, with the top coat last, and the leather project and tools pages to match.
+
 ## December 2026
 
 - First public version: project articles, bench procedures and tools pages.

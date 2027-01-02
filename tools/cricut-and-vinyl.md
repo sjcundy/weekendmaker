@@ -4,6 +4,8 @@ I use a Cricut for vinyl, stencils, printed labels and leather patterns. **Used*
 
 [All workshop tools](README.md) · [Proofing a Cricut cut or printed label](../bench/cricut-fit-proof-and-cut.md)
 
+For leather I cut smooth side up on transfer tape, mark the stitch line first, and punch the holes by hand. The [leather bench page](../bench/leatherwork-pattern-and-test-cut.md#cut-and-mark-the-leather) has the method.
+
 ## Cutting and printing
 
 | Tool | Details | Status |

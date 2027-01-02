@@ -119,7 +119,7 @@ These are the tools and supplies I have for leather. **Used** means a project pa
 | Eco-Flo leather dye, 4.4 fl oz | Coal black, evening blue, dark mahogany, deep violet and forest green |
 | Eco-Flo leather dye, 2 fl oz | Sunshine yellow |
 | Fiebing's LeatherColors | Saddle tan, 2.2 fl oz |
-| Fiebing's Resolene | Large bottle. A clear acrylic top coat, and [the one I use now](../bench/leatherwork-pattern-and-test-cut.md#stamp-dye-finish-and-glue) |
+| Fiebing's Resolene | Large bottle. A clear acrylic top coat. **Used:** mixed 50/50 with water and airbrushed over Eco-Flo and Fiebing's dye, [as the last step](../bench/leatherwork-pattern-and-test-cut.md#stamp-dye-finish-and-glue) |
 | Fiebing's Leather Sheen | 4 fl oz |
 | Fiebing's Leather Balm with Atom Wax | Neutral, 4 fl oz |
 | Fiebing's Pro Resist | 4 fl oz. *Reference:* keeps dye or antique finish off part of a design |

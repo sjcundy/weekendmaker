@@ -95,7 +95,7 @@ The inside has a gap between the pockets so the wallet can close. It is 18 mm on
 
 - Printed templates, or a cutting machine that takes SVG files
 - Knife, ruler and cutting mat
-- 4 mm stitching chisels if the holes aren't cut by machine
+- 4 mm stitching chisels
 - Two F-clamps with flat pads, and a right-angle jig to line up the corners
 - Two harness needles
 - Airbrush for the dye, or a dauber
@@ -183,6 +183,8 @@ Start with the pocket that ends up furthest back.
 ### 8. Finish the edges
 
 The sides are up to four layers thick, about 6.4 mm in 1.6 mm leather. Mine are black. *Reference:* sand the layers flush, bevel, colour, then burnish.
+
+I now finish with a white-cloth rub test and a top coat as the very last step ([my current order](../../bench/leatherwork-pattern-and-test-cut.md#stamp-dye-finish-and-glue)). I have no record of a top coat on these wallets.
 
 ![Closed brown wallet with white stitching beside an open blue card box.](media/six-pocket-closed.webp)
 
